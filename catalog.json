@@ -1,0 +1,1200 @@
+{
+ "format": 1,
+ "stories": [
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
+    "illustration": "Mlungisi Dlamini, Ingrid Schechter",
+    "narration": "Yumi Okano",
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "translation": "Hiroshi Tada"
+   },
+   "id": 3,
+   "jlpt": 5,
+   "license": "CC BY NC 3.0",
+   "mediaSha256": "f8a057bb213ab8429a3d6796e2c36273dc2c6083bb21cbe5cd61251782076959",
+   "mediaSize": 684164,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "This dress is long.",
+     "image": "02.jpg",
+     "ruby": "この{服|ふく}は{長|なが}い。",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "服",
+       "word": 580
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "長い",
+       "word": 479
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "この服は長い。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "This jersey is big.",
+     "image": "03.jpg",
+     "ruby": "このジャージは{大|おお}きい。",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "ジャージ",
+       "word": 1064960
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "大きい",
+       "word": 99
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "このジャージは大きい。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "This bag is big.",
+     "image": "04.jpg",
+     "ruby": "このバックは{大|おお}きい。",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "バック",
+       "word": 3154
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "大きい",
+       "word": 99
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "このバックは大きい。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "This belt is...",
+     "image": "05.jpg",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "ベルト",
+       "word": 3301
+      },
+      {
+       "text": "は……"
+      }
+     ],
+     "text": "このベルトは……"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "This hat is small.",
+     "image": "06.jpg",
+     "ruby": "この{帽|ぼう}{子|し}は{小|ちい}さい。",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "帽子",
+       "word": 600
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "小さい",
+       "word": 398
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "この帽子は小さい。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "The socks are short.",
+     "image": "07.jpg",
+     "ruby": "この{靴|くつ}{下|した}は{短|みじか}い。",
+     "segments": [
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "靴下",
+       "word": 221
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "短い",
+       "word": 636
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "この靴下は短い。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "But these shoes are new.",
+     "image": "08.jpg",
+     "ruby": "でもこの{靴|くつ}は{新|あたら}しい。",
+     "segments": [
+      {
+       "text": "でも",
+       "word": 434
+      },
+      {
+       "text": "この",
+       "word": 263
+      },
+      {
+       "text": "靴",
+       "word": 220
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "新しい",
+       "word": 21
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "でもこの靴は新しい。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "... they fit well.",
+     "image": "09.jpg",
+     "segments": [
+      {
+       "text": "……"
+      },
+      {
+       "text": "ぴったり",
+       "word": 3204
+      },
+      {
+       "text": "だ。"
+      }
+     ],
+     "text": "……ぴったりだ。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "長いです",
+      "短いです",
+      "小さいです"
+     ],
+     "optionsEn": [
+      "it is long",
+      "it is short",
+      "it is small"
+     ],
+     "prompt": "服はどうですか。",
+     "promptEn": "How is the dress?",
+     "ruby": {
+      "小さいです": "{小|ちい}さいです",
+      "服はどうですか。": "{服|ふく}はどうですか。",
+      "短いです": "{短|みじか}いです",
+      "長いです": "{長|なが}いです"
+     },
+     "why": {
+      "小さいです": "Small was the hat. The page says この服は長い: \"this dress is long.\"",
+      "短いです": "Short were the socks. The page says この服は長い: \"this dress is long.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "大きいです",
+      "小さいです",
+      "新しいです"
+     ],
+     "optionsEn": [
+      "it is big",
+      "it is small",
+      "it is new"
+     ],
+     "prompt": "ジャージはどうですか。",
+     "promptEn": "How is the jersey?",
+     "ruby": {
+      "大きいです": "{大|おお}きいです",
+      "小さいです": "{小|ちい}さいです",
+      "新しいです": "{新|あたら}しいです"
+     },
+     "why": {
+      "小さいです": "Small was the hat. The page says このジャージは大きい: \"this jersey is big.\"",
+      "新しいです": "New were the shoes. The page says このジャージは大きい: \"this jersey is big.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "いいえ、小さいです",
+      "はい、大きいです"
+     ],
+     "optionsEn": [
+      "no, it is small",
+      "yes, it is big"
+     ],
+     "prompt": "帽子は大きいですか。",
+     "promptEn": "Is the hat big?",
+     "ruby": {
+      "いいえ、小さいです": "いいえ、{小|ちい}さいです",
+      "はい、大きいです": "はい、{大|おお}きいです",
+      "帽子は大きいですか。": "{帽|ぼう}{子|し}は{大|おお}きいですか。"
+     },
+     "why": {
+      "はい、大きいです": "Big were the jersey and the bag. The page says この帽子は小さい: \"this hat is small.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "短いです",
+      "長いです",
+      "大きいです"
+     ],
+     "optionsEn": [
+      "they are short",
+      "they are long",
+      "they are big"
+     ],
+     "prompt": "靴下はどうですか。",
+     "promptEn": "How are the socks?",
+     "ruby": {
+      "大きいです": "{大|おお}きいです",
+      "短いです": "{短|みじか}いです",
+      "長いです": "{長|なが}いです",
+      "靴下はどうですか。": "{靴|くつ}{下|した}はどうですか。"
+     },
+     "why": {
+      "大きいです": "Big were the jersey and the bag. The page says この靴下は短い: \"the socks are short.\"",
+      "長いです": "Long was the dress. The page says この靴下は短い: \"the socks are short.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "靴",
+      "服",
+      "帽子"
+     ],
+     "optionsEn": [
+      "the shoes",
+      "the dress",
+      "the hat"
+     ],
+     "prompt": "新しいのは何ですか。",
+     "promptEn": "What is new?",
+     "ruby": {
+      "帽子": "{帽|ぼう}{子|し}",
+      "新しいのは何ですか。": "{新|あたら}しいのは{何|なん}ですか。",
+      "服": "{服|ふく}",
+      "靴": "{靴|くつ}"
+     },
+     "why": {
+      "帽子": "The hat is small, not new. The page says でもこの靴は新しい: \"but these shoes are new.\"",
+      "服": "The dress is long, not new. The page says でもこの靴は新しい: \"but these shoes are new.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "ぴったりです",
+      "大きいです",
+      "小さいです"
+     ],
+     "optionsEn": [
+      "they fit well",
+      "they are big",
+      "they are small"
+     ],
+     "prompt": "さいごに、靴はどうですか。",
+     "promptEn": "In the end, how are the shoes?",
+     "ruby": {
+      "さいごに、靴はどうですか。": "さいごに、{靴|くつ}はどうですか。",
+      "大きいです": "{大|おお}きいです",
+      "小さいです": "{小|ちい}さいです"
+     },
+     "why": {
+      "大きいです": "The last page says ぴったりだ: \"they fit well.\"",
+      "小さいです": "The last page says ぴったりだ: \"they fit well.\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0003",
+   "title": "学校の制服",
+   "titleEn": "School clothes",
+   "titleRuby": "{学|がっ}{校|こう}の{制|せい}{服|ふく}"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
+    "illustration": "Bronwen Heath, Ingrid Schechter",
+    "narration": "Yumi Okano",
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "translation": "dohliam"
+   },
+   "id": 9,
+   "jlpt": 5,
+   "license": "CC BY NC 3.0",
+   "mediaSha256": "0f953128e6a23c87c0d320d79436893eafd7e414fddaef562de40fbe58a6ff75",
+   "mediaSize": 838127,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "Where is my cat?",
+     "image": "02.jpg",
+     "segments": [
+      {
+       "text": "わたし",
+       "word": 713
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "ネコちゃん",
+       "word": 508
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "どこ",
+       "word": 456
+      },
+      {
+       "text": "？"
+      }
+     ],
+     "text": "わたしのネコちゃんはどこ？"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "Is it under the bed?",
+     "image": "03.jpg",
+     "ruby": "ベッドの{下|した}にいるの？",
+     "segments": [
+      {
+       "text": "ベッド",
+       "word": 593
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "下",
+       "word": 298
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "ベッドの下にいるの？"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "Is it on top of the cupboard?",
+     "image": "04.jpg",
+     "ruby": "とだなの{上|うえ}にいるの？",
+     "segments": [
+      {
+       "text": "とだな",
+       "word": 4766
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "上",
+       "word": 76
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "とだなの上にいるの？"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "Is it behind the couch?",
+     "image": "05.jpg",
+     "ruby": "ソファーの{後|うし}ろにいるの？",
+     "segments": [
+      {
+       "text": "ソファー",
+       "word": 2720
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "後ろ",
+       "word": 77
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "ソファーの後ろにいるの？"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "Is it next to the bin?",
+     "image": "06.jpg",
+     "ruby": "ごみ{箱|はこ}のとなりにいるの？",
+     "segments": [
+      {
+       "text": "ごみ箱",
+       "word": 1005010
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "となり",
+       "word": 464
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "ごみ箱のとなりにいるの？"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "Is it inside the basket?",
+     "image": "07.jpg",
+     "ruby": "かごの{中|なか}にいるの？",
+     "segments": [
+      {
+       "text": "かご",
+       "word": 1980
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "中",
+       "word": 478
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "かごの中にいるの？"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "Is it outside the house?",
+     "image": "08.jpg",
+     "ruby": "{家|いえ}の{外|そと}にいるの？",
+     "segments": [
+      {
+       "text": "家",
+       "word": 47
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "外",
+       "word": 363
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "の？"
+      }
+     ],
+     "text": "家の外にいるの？"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "Here it is!",
+     "image": "09.jpg",
+     "segments": [
+      {
+       "text": "ここ",
+       "word": 251
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いた",
+       "word": 71
+      },
+      {
+       "text": "！"
+      }
+     ],
+     "text": "ここにいた！"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "ネコ",
+      "犬",
+      "本"
+     ],
+     "optionsEn": [
+      "a cat",
+      "a dog",
+      "a book"
+     ],
+     "prompt": "この子は何を探していますか。",
+     "promptEn": "What is this child looking for?",
+     "ruby": {
+      "この子は何を探していますか。": "この{子|こ}は{何|なに}を{探|さが}していますか。",
+      "本": "{本|ほん}",
+      "犬": "{犬|いぬ}"
+     },
+     "why": {
+      "本": "There is no book in this story. The first page asks わたしのネコちゃんはどこ: \"where is my cat?\"",
+      "犬": "There is no dog in the story. The first page asks わたしのネコちゃんはどこ: \"where is my cat?\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "ベッドの下",
+      "ソファーの後ろ",
+      "家の外"
+     ],
+     "optionsEn": [
+      "under the bed",
+      "behind the couch",
+      "outside the house"
+     ],
+     "prompt": "はじめに、どこを見ましたか。",
+     "promptEn": "Where did the child look first?",
+     "ruby": {
+      "はじめに、どこを見ましたか。": "はじめに、どこを{見|み}ましたか。",
+      "ソファーの後ろ": "ソファーの{後|うし}ろ",
+      "ベッドの下": "ベッドの{下|した}",
+      "家の外": "{家|いえ}の{外|そと}"
+     },
+     "why": {
+      "ソファーの後ろ": "That came later. The first place is ベッドの下にいるの: \"is it under the bed?\"",
+      "家の外": "That was the last place the child looked. The first is ベッドの下にいるの: \"is it under the bed?\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "上",
+      "下",
+      "中"
+     ],
+     "optionsEn": [
+      "on top",
+      "under it",
+      "inside it"
+     ],
+     "prompt": "とだなのどこを見ましたか。",
+     "promptEn": "Where on the cupboard did the child look?",
+     "ruby": {
+      "とだなのどこを見ましたか。": "とだなのどこを{見|み}ましたか。",
+      "上": "{上|うえ}",
+      "下": "{下|した}",
+      "中": "{中|なか}"
+     },
+     "why": {
+      "下": "Under was the bed. The page says とだなの上にいるの: \"is it on top of the cupboard?\"",
+      "中": "Inside was the basket. The page says とだなの上にいるの: \"is it on top of the cupboard?\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "後ろ",
+      "上",
+      "となり"
+     ],
+     "optionsEn": [
+      "behind it",
+      "on top of it",
+      "next to it"
+     ],
+     "prompt": "ソファーのどこを見ましたか。",
+     "promptEn": "Where by the couch did the child look?",
+     "ruby": {
+      "ソファーのどこを見ましたか。": "ソファーのどこを{見|み}ましたか。",
+      "上": "{上|うえ}",
+      "後ろ": "{後|うし}ろ"
+     },
+     "why": {
+      "となり": "Next to was the bin. The page says ソファーの後ろにいるの: \"is it behind the couch?\"",
+      "上": "On top was the cupboard. The page says ソファーの後ろにいるの: \"is it behind the couch?\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "はい、見ました",
+      "いいえ、見ませんでした"
+     ],
+     "optionsEn": [
+      "yes, they did",
+      "no, they didn't"
+     ],
+     "prompt": "かごの中を見ましたか。",
+     "promptEn": "Did the child look inside the basket?",
+     "ruby": {
+      "いいえ、見ませんでした": "いいえ、{見|み}ませんでした",
+      "かごの中を見ましたか。": "かごの{中|なか}を{見|み}ましたか。",
+      "はい、見ました": "はい、{見|み}ました"
+     },
+     "why": {
+      "いいえ、見ませんでした": "The child did. One page asks かごの中にいるの: \"is it inside the basket?\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "はい、いました",
+      "いいえ、いませんでした"
+     ],
+     "optionsEn": [
+      "yes, it was",
+      "no, it wasn't"
+     ],
+     "prompt": "さいごに、ネコはいましたか。",
+     "promptEn": "In the end, was the cat there?",
+     "why": {
+      "いいえ、いませんでした": "The last page says ここにいた: \"here it is!\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0009",
+   "title": "わたしのネコちゃんはどこ？",
+   "titleEn": "Where is my cat?"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
+    "illustration": "Wiehan de Jager",
+    "narration": "Yumi Okano",
+    "text": "Letta Machoga",
+    "translation": "Tetsuya Okabe"
+   },
+   "id": 87,
+   "jlpt": 5,
+   "license": "CC BY 3.0",
+   "mediaSha256": "b54735f891146758c279b2736856acfc1f22efecf4c26ea0cebdc8c49114dec1",
+   "mediaSize": 508963,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "I like to read.",
+     "image": "02.jpg",
+     "ruby": "{本|ほん}が{読|よ}みたいな。",
+     "segments": [
+      {
+       "text": "本",
+       "word": 609
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "読みたい",
+       "word": 689
+      },
+      {
+       "text": "な。"
+      }
+     ],
+     "text": "本が読みたいな。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "Who can I read to?",
+     "image": "03.jpg",
+     "ruby": "{誰|だれ}に{読|よ}んであげようかな？",
+     "segments": [
+      {
+       "text": "誰",
+       "word": 394
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "読んで",
+       "word": 689
+      },
+      {
+       "text": "あげよう",
+       "word": 1177
+      },
+      {
+       "text": "かな？"
+      }
+     ],
+     "text": "誰に読んであげようかな？"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "My sister is asleep.",
+     "image": "04.jpg",
+     "ruby": "{妹|いもうと}は{寝|ね}ている。",
+     "segments": [
+      {
+       "text": "妹",
+       "word": 68
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "寝ている",
+       "word": 509
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "妹は寝ている。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "Who can I read to?",
+     "image": "05.jpg",
+     "ruby": "{誰|だれ}に{読|よ}んであげようかな？",
+     "segments": [
+      {
+       "text": "誰",
+       "word": 394
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "読んで",
+       "word": 689
+      },
+      {
+       "text": "あげよう",
+       "word": 1177
+      },
+      {
+       "text": "かな？"
+      }
+     ],
+     "text": "誰に読んであげようかな？"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "My mother and grandmother are busy.",
+     "image": "06.jpg",
+     "ruby": "お{母|かあ}さんとお{婆|ばあ}ちゃんは{忙|いそが}しそう。",
+     "segments": [
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "お婆ちゃん",
+       "word": 2009460
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "忙しそう",
+       "word": 55
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "お母さんとお婆ちゃんは忙しそう。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "Who can I read to?",
+     "image": "07.jpg",
+     "ruby": "{誰|だれ}に{読|よ}んであげようかな？",
+     "segments": [
+      {
+       "text": "誰",
+       "word": 394
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "読んで",
+       "word": 689
+      },
+      {
+       "text": "あげよう",
+       "word": 1177
+      },
+      {
+       "text": "かな？"
+      }
+     ],
+     "text": "誰に読んであげようかな？"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "My father and grandfather are busy.",
+     "image": "08.jpg",
+     "ruby": "お{父|とう}さんとお{爺|じい}ちゃんも{忙|いそが}しそう。",
+     "segments": [
+      {
+       "text": "お父さん",
+       "word": 117
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "お爺ちゃん",
+       "word": 2007470
+      },
+      {
+       "text": "も"
+      },
+      {
+       "text": "忙しそう",
+       "word": 55
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "お父さんとお爺ちゃんも忙しそう。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "Who can I read to? I can read to myself!",
+     "image": "09.jpg",
+     "ruby": "{誰|だれ}に{読|よ}んであげようかな？{自|じ}{分|ぶん}に{読|よ}んであげればいいんだ。",
+     "segments": [
+      {
+       "text": "誰",
+       "word": 394
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "読んで",
+       "word": 689
+      },
+      {
+       "text": "あげよう",
+       "word": 1177
+      },
+      {
+       "text": "かな？"
+      },
+      {
+       "text": "自分",
+       "word": 305
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "読んで",
+       "word": 689
+      },
+      {
+       "text": "あげれば",
+       "word": 1177
+      },
+      {
+       "text": "いい",
+       "word": 44
+      },
+      {
+       "text": "んだ。"
+      }
+     ],
+     "text": "誰に読んであげようかな？自分に読んであげればいいんだ。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "本を読みたい",
+      "寝たい",
+      "遊びたい"
+     ],
+     "optionsEn": [
+      "wants to read a book",
+      "wants to sleep",
+      "wants to play"
+     ],
+     "prompt": "この子は何がしたいですか。",
+     "promptEn": "What does this child want to do?",
+     "ruby": {
+      "この子は何がしたいですか。": "この{子|こ}は{何|なに}がしたいですか。",
+      "寝たい": "{寝|ね}たい",
+      "本を読みたい": "{本|ほん}を{読|よ}みたい",
+      "遊びたい": "{遊|あそ}びたい"
+     },
+     "why": {
+      "寝たい": "It is the little sister who is asleep. The child says 本が読みたいな: \"I want to read.\"",
+      "遊びたい": "Nobody plays in this story. The child says 本が読みたいな: \"I want to read.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "寝ています",
+      "本を読んでいます",
+      "食べています"
+     ],
+     "optionsEn": [
+      "she is sleeping",
+      "she is reading a book",
+      "she is eating"
+     ],
+     "prompt": "妹は何をしていますか。",
+     "promptEn": "What is the little sister doing?",
+     "ruby": {
+      "妹は何をしていますか。": "{妹|いもうと}は{何|なに}をしていますか。",
+      "寝ています": "{寝|ね}ています",
+      "本を読んでいます": "{本|ほん}を{読|よ}んでいます",
+      "食べています": "{食|た}べています"
+     },
+     "why": {
+      "本を読んでいます": "The child is the one who wants to read. The page says 妹は寝ている: \"my sister is asleep.\"",
+      "食べています": "Nobody eats in the story. The page says 妹は寝ている: \"my sister is asleep.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "忙しそうです",
+      "寝ています",
+      "本を読んでいます"
+     ],
+     "optionsEn": [
+      "they look busy",
+      "they are sleeping",
+      "they are reading a book"
+     ],
+     "prompt": "お母さんとお婆ちゃんはどうですか。",
+     "promptEn": "How are mother and grandmother?",
+     "ruby": {
+      "お母さんとお婆ちゃんはどうですか。": "お{母|かあ}さんとお{婆|ばあ}ちゃんはどうですか。",
+      "寝ています": "{寝|ね}ています",
+      "忙しそうです": "{忙|いそが}しそうです",
+      "本を読んでいます": "{本|ほん}を{読|よ}んでいます"
+     },
+     "why": {
+      "寝ています": "That is the little sister. The page says お母さんとお婆ちゃんは忙しそう: they look busy.",
+      "本を読んでいます": "They have no time to read. The page says お母さんとお婆ちゃんは忙しそう: they look busy."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "はい、忙しそうです",
+      "いいえ、寝ています",
+      "いいえ、本を読んでいます"
+     ],
+     "optionsEn": [
+      "yes, they look busy",
+      "no, they are sleeping",
+      "no, they are reading a book"
+     ],
+     "prompt": "お父さんとお爺ちゃんも忙しそうですか。",
+     "promptEn": "Do father and grandfather look busy too?",
+     "ruby": {
+      "いいえ、寝ています": "いいえ、{寝|ね}ています",
+      "いいえ、本を読んでいます": "いいえ、{本|ほん}を{読|よ}んでいます",
+      "お父さんとお爺ちゃんも忙しそうですか。": "お{父|とう}さんとお{爺|じい}ちゃんも{忙|いそが}しそうですか。",
+      "はい、忙しそうです": "はい、{忙|いそが}しそうです"
+     },
+     "why": {
+      "いいえ、寝ています": "The page says お父さんとお爺ちゃんも忙しそう. も means \"too\": they look busy too.",
+      "いいえ、本を読んでいます": "The page says お父さんとお爺ちゃんも忙しそう. も means \"too\": they look busy too."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "自分に",
+      "妹に",
+      "お母さんに",
+      "お父さんに"
+     ],
+     "optionsEn": [
+      "to themself",
+      "to the little sister",
+      "to mother",
+      "to father"
+     ],
+     "prompt": "最後に、この子は誰に本を読みますか。",
+     "promptEn": "In the end, who does the child read to?",
+     "ruby": {
+      "お母さんに": "お{母|かあ}さんに",
+      "お父さんに": "お{父|とう}さんに",
+      "妹に": "{妹|いもうと}に",
+      "最後に、この子は誰に本を読みますか。": "{最|さい}{後|ご}に、この{子|こ}は{誰|だれ}に{本|ほん}を{読|よ}みますか。",
+      "自分に": "{自|じ}{分|ぶん}に"
+     },
+     "why": {
+      "お母さんに": "Mother looks busy. On the last page the child says 自分に読んであげればいいんだ: \"I can read to myself.\"",
+      "お父さんに": "Father looks busy too. On the last page the child says 自分に読んであげればいいんだ: \"I can read to myself.\"",
+      "妹に": "The little sister is asleep. On the last page the child says 自分に読んであげればいいんだ: \"I can read to myself.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "四回",
+      "一回",
+      "二回"
+     ],
+     "optionsEn": [
+      "four times",
+      "once",
+      "twice"
+     ],
+     "prompt": "「誰に読んであげようかな？」と何回言いますか。",
+     "promptEn": "How many times does the child say \"Who can I read to?\"",
+     "ruby": {
+      "「誰に読んであげようかな？」と何回言いますか。": "「{誰|だれ}に{読|よ}んであげようかな？」と{何|なん}{回|かい}{言|い}いますか。",
+      "一回": "{一|いっ}{回|かい}",
+      "二回": "{二|に}{回|かい}",
+      "四回": "{四|よん}{回|かい}"
+     },
+     "why": {
+      "一回": "The child asks it again and again: on pages 2, 4, 6 and 8. That is four times.",
+      "二回": "The child asks it on pages 2, 4, 6 and 8. That is four times."
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0087",
+   "title": "本を読むのが好き！",
+   "titleEn": "I like to read!",
+   "titleRuby": "{本|ほん}を{読|よ}むのが{好|す}き！"
+  }
+ ]
+}
