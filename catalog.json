@@ -7,6 +7,673 @@
     "image": "01.jpg"
    },
    "credits": {
+    "illustration": "Catherine Groenewald",
+    "narration": "Yumi Okano",
+    "text": "Cornelius Gulere",
+    "translation": "Tomoyo Okuda"
+   },
+   "id": 1,
+   "jlpt": 5,
+   "license": "CC BY 3.0",
+   "mediaSha256": "e7b15226fad0f2920f7b07e869c17cf68428510a52ff73a3f58c9d132c8389aa",
+   "mediaSize": 761315,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "His hoe was too short.",
+     "image": "02.jpg",
+     "ruby": "かれのくわは{短|みじか}すぎた。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "くわ",
+       "word": 1247180
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "短",
+       "word": 636
+      },
+      {
+       "text": "すぎた",
+       "word": 795
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれのくわは短すぎた。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "His doorway was too low.",
+     "image": "03.jpg",
+     "ruby": "かれの{戸|と}{口|ぐち}は{低|ひく}すぎた。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "戸口",
+       "word": 1267000
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "低",
+       "word": 560
+      },
+      {
+       "text": "すぎた",
+       "word": 795
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれの戸口は低すぎた。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "His bed was too short.",
+     "image": "04.jpg",
+     "ruby": "かれのベッドは{短|みじか}すぎた。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "ベッド",
+       "word": 593
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "短",
+       "word": 636
+      },
+      {
+       "text": "すぎた",
+       "word": 795
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれのベッドは短すぎた。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "His bicycle was too short.",
+     "image": "05.jpg",
+     "ruby": "かれの{自|じ}{転|てん}{車|しゃ}は{低|ひく}すぎた。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "自転車",
+       "word": 301
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "低",
+       "word": 560
+      },
+      {
+       "text": "すぎた",
+       "word": 795
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれの自転車は低すぎた。"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "This man was too tall!",
+     "image": "06.jpg",
+     "ruby": "かれはとにかく{背|せ}が{高|たか}すぎたのだ！",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とにかく",
+       "word": 3001
+      },
+      {
+       "text": "背",
+       "word": 344
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "高",
+       "word": 378
+      },
+      {
+       "text": "すぎた",
+       "word": 795
+      },
+      {
+       "text": "のだ！"
+      }
+     ],
+     "text": "かれはとにかく背が高すぎたのだ！"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "He made a very long hoe handle.",
+     "image": "07.jpg",
+     "ruby": "だからかれはとっての{長|なが}いくわを{作|つく}った。",
+     "segments": [
+      {
+       "text": "だから",
+       "word": 850
+      },
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とって",
+       "word": 5673
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "長い",
+       "word": 479
+      },
+      {
+       "text": "くわ",
+       "word": 1247180
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "作った",
+       "word": 417
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "だからかれはとっての長いくわを作った。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "He made very high door frames.",
+     "image": "08.jpg",
+     "ruby": "かれはとても{高|たか}いドアのフレームを{作|つく}った。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "高い",
+       "word": 378
+      },
+      {
+       "text": "ドア",
+       "word": 443
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "フレーム",
+       "word": 1112320
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "作った",
+       "word": 417
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれはとても高いドアのフレームを作った。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "He made a very long bed.",
+     "image": "09.jpg",
+     "ruby": "かれはとても{長|なが}いベッドを{作|つく}った。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "長い",
+       "word": 479
+      },
+      {
+       "text": "ベッド",
+       "word": 593
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "作った",
+       "word": 417
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれはとても長いベッドを作った。"
+    },
+    {
+     "audio": "10.mp3",
+     "en": "He bought a very high bicycle.",
+     "image": "10.jpg",
+     "ruby": "かれはとても{背|せ}の{高|たか}い{自|じ}{転|てん}{車|しゃ}を{買|か}った。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "背",
+       "word": 344
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "高い",
+       "word": 378
+      },
+      {
+       "text": "自転車",
+       "word": 301
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買った",
+       "word": 149
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれはとても背の高い自転車を買った。"
+    },
+    {
+     "audio": "11.mp3",
+     "en": "He sat on a very high chair. He ate with a very long fork.",
+     "image": "11.jpg",
+     "ruby": "かれはとても{高|たか}い{椅|い}{子|す}に{座|すわ}った。かれはとても{長|なが}いフォークで{食|た}べた。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "高い",
+       "word": 378
+      },
+      {
+       "text": "椅子",
+       "word": 54
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "座った",
+       "word": 343
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "長い",
+       "word": 479
+      },
+      {
+       "text": "フォーク",
+       "word": 578
+      },
+      {
+       "text": "で"
+      },
+      {
+       "text": "食べた",
+       "word": 392
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれはとても高い椅子に座った。かれはとても長いフォークで食べた。"
+    },
+    {
+     "audio": "12.mp3",
+     "en": "He left his house and lived in a big forest. He lived for many years.",
+     "image": "12.jpg",
+     "ruby": "かれは{自|じ}{分|ぶん}の{家|いえ}を{出|で}て{広|ひろ}い{森|もり}に{住|す}んだ。そしてそこに{何|なん}{年|ねん}も{住|す}んだ。",
+     "segments": [
+      {
+       "text": "かれ",
+       "word": 783
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "自分",
+       "word": 305
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "家",
+       "word": 47
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "出て",
+       "word": 435
+      },
+      {
+       "text": "広い",
+       "word": 574
+      },
+      {
+       "text": "森",
+       "word": 975
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "住んだ",
+       "word": 341
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "そして",
+       "word": 2708
+      },
+      {
+       "text": "そこに"
+      },
+      {
+       "text": "何年",
+       "word": 1189250
+      },
+      {
+       "text": "も"
+      },
+      {
+       "text": "住んだ",
+       "word": 341
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "かれは自分の家を出て広い森に住んだ。そしてそこに何年も住んだ。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "くわとベッド",
+      "戸口と自転車",
+      "椅子とフォーク"
+     ],
+     "optionsEn": [
+      "his hoe and his bed",
+      "his doorway and his bicycle",
+      "his chair and his fork"
+     ],
+     "prompt": "かれの何が短すぎましたか。",
+     "promptEn": "What of his was too short?",
+     "ruby": {
+      "かれの何が短すぎましたか。": "かれの{何|なに}が{短|みじか}すぎましたか。",
+      "戸口と自転車": "{戸|と}{口|ぐち}と{自|じ}{転|てん}{車|しゃ}",
+      "椅子とフォーク": "{椅|い}{子|す}とフォーク"
+     },
+     "why": {
+      "戸口と自転車": "Those were too low: かれの戸口は低すぎた and かれの自転車は低すぎた. The short ones were かれのくわ and かれのベッド.",
+      "椅子とフォーク": "He only gets a chair and a fork later. The pages say かれのくわは短すぎた and かれのベッドは短すぎた."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "かれは背が高すぎたから",
+      "ベッドがとても古かったから",
+      "かれの家が小さかったから"
+     ],
+     "optionsEn": [
+      "because he was too tall",
+      "because the bed was very old",
+      "because his house was small"
+     ],
+     "prompt": "どうしてかれのベッドは短すぎましたか。",
+     "promptEn": "Why was his bed too short?",
+     "ruby": {
+      "かれの家が小さかったから": "かれの{家|いえ}が{小|ちい}さかったから",
+      "かれは背が高すぎたから": "かれは{背|せ}が{高|たか}すぎたから",
+      "どうしてかれのベッドは短すぎましたか。": "どうしてかれのベッドは{短|みじか}すぎましたか。",
+      "ベッドがとても古かったから": "ベッドがとても{古|ふる}かったから"
+     },
+     "why": {
+      "かれの家が小さかったから": "The story never says his house was small. It says かれはとにかく背が高すぎたのだ: \"he was simply too tall.\"",
+      "ベッドがとても古かったから": "The story never says the bed was old. It says かれはとにかく背が高すぎたのだ: \"he was simply too tall.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "とっての長いくわ",
+      "背の高い自転車",
+      "短いベッド"
+     ],
+     "optionsEn": [
+      "a hoe with a long handle",
+      "a tall bicycle",
+      "a short bed"
+     ],
+     "prompt": "かれは何を作りましたか。",
+     "promptEn": "What did he make?",
+     "ruby": {
+      "かれは何を作りましたか。": "かれは{何|なに}を{作|つく}りましたか。",
+      "とっての長いくわ": "とっての{長|なが}いくわ",
+      "短いベッド": "{短|みじか}いベッド",
+      "背の高い自転車": "{背|せ}の{高|たか}い{自|じ}{転|てん}{車|しゃ}"
+     },
+     "why": {
+      "短いベッド": "His bed was the problem because it was short; he made とても長いベッド, \"a very long bed.\"",
+      "背の高い自転車": "He bought the bicycle: かれはとても背の高い自転車を買った. He made とっての長いくわ."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "買いました",
+      "作りました",
+      "売りました"
+     ],
+     "optionsEn": [
+      "he bought it",
+      "he made it",
+      "he sold it"
+     ],
+     "prompt": "かれは背の高い自転車をどうしましたか。",
+     "promptEn": "What did he do about the tall bicycle?",
+     "ruby": {
+      "かれは背の高い自転車をどうしましたか。": "かれは{背|せ}の{高|たか}い{自|じ}{転|てん}{車|しゃ}をどうしましたか。",
+      "作りました": "{作|つく}りました",
+      "売りました": "{売|う}りました",
+      "買いました": "{買|か}いました"
+     },
+     "why": {
+      "作りました": "He made the hoe, the door frame and the bed, but the page says 自転車を買った: \"he bought the bicycle.\"",
+      "売りました": "The page says かれはとても背の高い自転車を買った: \"he bought a very tall bicycle.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "とても長いフォーク",
+      "とても短いフォーク",
+      "手"
+     ],
+     "optionsEn": [
+      "a very long fork",
+      "a very short fork",
+      "his hands"
+     ],
+     "prompt": "かれは何で食べましたか。",
+     "promptEn": "What did he eat with?",
+     "ruby": {
+      "かれは何で食べましたか。": "かれは{何|なに}で{食|た}べましたか。",
+      "とても短いフォーク": "とても{短|みじか}いフォーク",
+      "とても長いフォーク": "とても{長|なが}いフォーク",
+      "手": "{手|て}"
+     },
+     "why": {
+      "とても短いフォーク": "Everything he got was long or tall. The page says とても長いフォークで食べた: \"he ate with a very long fork.\"",
+      "手": "The page says かれはとても長いフォークで食べた: \"he ate with a very long fork.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "広い森",
+      "自分の家",
+      "大きい町"
+     ],
+     "optionsEn": [
+      "in a big forest",
+      "in his own house",
+      "in a big town"
+     ],
+     "prompt": "さいごに、かれはどこに住みましたか。",
+     "promptEn": "Where did he live in the end?",
+     "ruby": {
+      "さいごに、かれはどこに住みましたか。": "さいごに、かれはどこに{住|す}みましたか。",
+      "大きい町": "{大|おお}きい{町|まち}",
+      "広い森": "{広|ひろ}い{森|もり}",
+      "自分の家": "{自|じ}{分|ぶん}の{家|いえ}"
+     },
+     "why": {
+      "大きい町": "There is no town in the story. The last page says 広い森に住んだ: \"he lived in a big forest.\"",
+      "自分の家": "He left it: かれは自分の家を出て広い森に住んだ, \"he left his house and lived in a big forest.\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0001",
+   "title": "とても背の高い男がいた",
+   "titleEn": "A very tall man",
+   "titleRuby": "とても{背|せ}の{高|たか}い{男|おとこ}がいた"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
     "illustration": "Sandy Campbell",
     "narration": "Yumi Okano",
     "text": "Jenny Katz",

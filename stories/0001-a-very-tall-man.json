@@ -1,0 +1,533 @@
+{
+  "id": 1,
+  "title": "とても背の高い男がいた",
+  "titleEn": "A very tall man",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0001",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Cornelius Gulere",
+    "illustration": "Catherine Groenewald",
+    "translation": "Tomoyo Okuda",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "かれのくわは短すぎた。",
+      "en": "His hoe was too short.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "の",
+        [
+          "くわ",
+          "鍬"
+        ],
+        "は",
+        [
+          "短",
+          "短い"
+        ],
+        [
+          "すぎた",
+          "過ぎる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "かれの戸口は低すぎた。",
+      "en": "His doorway was too low.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "の",
+        [
+          "戸口",
+          "戸口"
+        ],
+        "は",
+        [
+          "低",
+          "低い"
+        ],
+        [
+          "すぎた",
+          "過ぎる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "かれのベッドは短すぎた。",
+      "en": "His bed was too short.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "の",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "は",
+        [
+          "短",
+          "短い"
+        ],
+        [
+          "すぎた",
+          "過ぎる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "かれの自転車は低すぎた。",
+      "en": "His bicycle was too short.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "の",
+        [
+          "自転車",
+          "自転車"
+        ],
+        "は",
+        [
+          "低",
+          "低い"
+        ],
+        [
+          "すぎた",
+          "過ぎる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "かれはとにかく背が高すぎたのだ！",
+      "en": "This man was too tall!",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とにかく",
+          "とにかく"
+        ],
+        [
+          "背",
+          "背"
+        ],
+        "が",
+        [
+          "高",
+          "高い"
+        ],
+        [
+          "すぎた",
+          "過ぎる"
+        ],
+        "のだ！"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "だからかれはとっての長いくわを作った。",
+      "en": "He made a very long hoe handle.",
+      "words": [
+        [
+          "だから",
+          "だから"
+        ],
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とって",
+          "取っ手"
+        ],
+        "の",
+        [
+          "長い",
+          "長い"
+        ],
+        [
+          "くわ",
+          "鍬"
+        ],
+        "を",
+        [
+          "作った",
+          "作る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "かれはとても高いドアのフレームを作った。",
+      "en": "He made very high door frames.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "高い",
+          "高い"
+        ],
+        [
+          "ドア",
+          "ドア"
+        ],
+        "の",
+        [
+          "フレーム",
+          "フレーム"
+        ],
+        "を",
+        [
+          "作った",
+          "作る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "かれはとても長いベッドを作った。",
+      "en": "He made a very long bed.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "長い",
+          "長い"
+        ],
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "を",
+        [
+          "作った",
+          "作る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "10.jpg",
+      "audio": "10.mp3",
+      "text": "かれはとても背の高い自転車を買った。",
+      "en": "He bought a very high bicycle.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "背",
+          "背"
+        ],
+        "の",
+        [
+          "高い",
+          "高い"
+        ],
+        [
+          "自転車",
+          "自転車"
+        ],
+        "を",
+        [
+          "買った",
+          "買う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "audio": "11.mp3",
+      "text": "かれはとても高い椅子に座った。かれはとても長いフォークで食べた。",
+      "en": "He sat on a very high chair. He ate with a very long fork.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "高い",
+          "高い"
+        ],
+        [
+          "椅子",
+          "椅子"
+        ],
+        "に",
+        [
+          "座った",
+          "座る"
+        ],
+        "。",
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "長い",
+          "長い"
+        ],
+        [
+          "フォーク",
+          "フォーク"
+        ],
+        "で",
+        [
+          "食べた",
+          "食べる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "12.jpg",
+      "audio": "12.mp3",
+      "text": "かれは自分の家を出て広い森に住んだ。そしてそこに何年も住んだ。",
+      "en": "He left his house and lived in a big forest. He lived for many years.",
+      "words": [
+        [
+          "かれ",
+          "彼"
+        ],
+        "は",
+        [
+          "自分",
+          "自分"
+        ],
+        "の",
+        [
+          "家",
+          "家"
+        ],
+        "を",
+        [
+          "出て",
+          "出る"
+        ],
+        [
+          "広い",
+          "広い"
+        ],
+        [
+          "森",
+          "森"
+        ],
+        "に",
+        [
+          "住んだ",
+          "住む"
+        ],
+        "。",
+        [
+          "そして",
+          "そして"
+        ],
+        "そこに",
+        [
+          "何年",
+          "何年"
+        ],
+        "も",
+        [
+          "住んだ",
+          "住む"
+        ],
+        "。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "かれの何が短すぎましたか。",
+      "promptEn": "What of his was too short?",
+      "options": [
+        "くわとベッド",
+        "戸口と自転車",
+        "椅子とフォーク"
+      ],
+      "optionsEn": [
+        "his hoe and his bed",
+        "his doorway and his bicycle",
+        "his chair and his fork"
+      ],
+      "answer": 0,
+      "why": {
+        "戸口と自転車": "Those were too low: かれの戸口は低すぎた and かれの自転車は低すぎた. The short ones were かれのくわ and かれのベッド.",
+        "椅子とフォーク": "He only gets a chair and a fork later. The pages say かれのくわは短すぎた and かれのベッドは短すぎた."
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "どうしてかれのベッドは短すぎましたか。",
+      "promptEn": "Why was his bed too short?",
+      "options": [
+        "かれは背が高すぎたから",
+        "ベッドがとても古かったから",
+        "かれの家が小さかったから"
+      ],
+      "optionsEn": [
+        "because he was too tall",
+        "because the bed was very old",
+        "because his house was small"
+      ],
+      "answer": 0,
+      "why": {
+        "ベッドがとても古かったから": "The story never says the bed was old. It says かれはとにかく背が高すぎたのだ: \"he was simply too tall.\"",
+        "かれの家が小さかったから": "The story never says his house was small. It says かれはとにかく背が高すぎたのだ: \"he was simply too tall.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "かれは何を作りましたか。",
+      "promptEn": "What did he make?",
+      "options": [
+        "とっての長いくわ",
+        "背の高い自転車",
+        "短いベッド"
+      ],
+      "optionsEn": [
+        "a hoe with a long handle",
+        "a tall bicycle",
+        "a short bed"
+      ],
+      "answer": 0,
+      "why": {
+        "背の高い自転車": "He bought the bicycle: かれはとても背の高い自転車を買った. He made とっての長いくわ.",
+        "短いベッド": "His bed was the problem because it was short; he made とても長いベッド, \"a very long bed.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "かれは背の高い自転車をどうしましたか。",
+      "promptEn": "What did he do about the tall bicycle?",
+      "options": [
+        "買いました",
+        "作りました",
+        "売りました"
+      ],
+      "optionsEn": [
+        "he bought it",
+        "he made it",
+        "he sold it"
+      ],
+      "answer": 0,
+      "why": {
+        "作りました": "He made the hoe, the door frame and the bed, but the page says 自転車を買った: \"he bought the bicycle.\"",
+        "売りました": "The page says かれはとても背の高い自転車を買った: \"he bought a very tall bicycle.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "かれは何で食べましたか。",
+      "promptEn": "What did he eat with?",
+      "options": [
+        "とても長いフォーク",
+        "とても短いフォーク",
+        "手"
+      ],
+      "optionsEn": [
+        "a very long fork",
+        "a very short fork",
+        "his hands"
+      ],
+      "answer": 0,
+      "why": {
+        "とても短いフォーク": "Everything he got was long or tall. The page says とても長いフォークで食べた: \"he ate with a very long fork.\"",
+        "手": "The page says かれはとても長いフォークで食べた: \"he ate with a very long fork.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "さいごに、かれはどこに住みましたか。",
+      "promptEn": "Where did he live in the end?",
+      "options": [
+        "広い森",
+        "自分の家",
+        "大きい町"
+      ],
+      "optionsEn": [
+        "in a big forest",
+        "in his own house",
+        "in a big town"
+      ],
+      "answer": 0,
+      "why": {
+        "自分の家": "He left it: かれは自分の家を出て広い森に住んだ, \"he left his house and lived in a big forest.\"",
+        "大きい町": "There is no town in the story. The last page says 広い森に住んだ: \"he lived in a big forest.\""
+      }
+    }
+  ],
+  "readings": {
+    "何で食べ": "{何|なに}で{食|た}べ"
+  }
+}
