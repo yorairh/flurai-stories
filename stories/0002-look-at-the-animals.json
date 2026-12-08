@@ -1,0 +1,307 @@
+{
+  "id": 2,
+  "title": "動物たちを見てごらん",
+  "titleEn": "Look at the animals",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0002",
+  "license": "CC BY NC 3.0",
+  "credits": {
+    "text": "Jenny Katz",
+    "illustration": "Sandy Campbell",
+    "translation": "Tamami Y",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "動物たちを見てごらん。",
+      "en": "Look at the animals.",
+      "words": [
+        [
+          "動物たち",
+          "動物"
+        ],
+        "を",
+        [
+          "見て",
+          "見る"
+        ],
+        [
+          "ごらん",
+          "ごらん"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "うしが「モー」とないている。",
+      "en": "The cow says, \"Moo.\"",
+      "words": [
+        [
+          "うし",
+          "牛"
+        ],
+        "が「モー」と",
+        [
+          "ないている",
+          "鳴く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "やぎが「メー、メー」とないている。",
+      "en": "The goat says, \"Meh, meh.\"",
+      "words": [
+        [
+          "やぎ",
+          "やぎ"
+        ],
+        "が「メー、メー」と",
+        [
+          "ないている",
+          "鳴く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "うまが「ヒヒーン」とないている。",
+      "en": "The horse says, \"Neigh.\"",
+      "words": [
+        [
+          "うま",
+          "馬"
+        ],
+        "が「ヒヒーン」と",
+        [
+          "ないている",
+          "鳴く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "ぶたが「ブーブー」とないている。",
+      "en": "The pig says, \"Grunt.\"",
+      "words": [
+        [
+          "ぶた",
+          "豚"
+        ],
+        "が「ブーブー」と",
+        [
+          "ないている",
+          "鳴く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "にわとりが「コッコッ」とないている。",
+      "en": "The chicken says, \"Cluck.\"",
+      "words": [
+        [
+          "にわとり",
+          "鶏"
+        ],
+        "が「コッコッ」と",
+        [
+          "ないている",
+          "鳴く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "いぬが「ワン」とほえている。",
+      "en": "The dog says, \"Woof.\"",
+      "words": [
+        [
+          "いぬ",
+          "犬"
+        ],
+        "が「ワン」と",
+        [
+          "ほえている",
+          "吠える"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "農夫が「しーっ！」と言っている。",
+      "en": "The farmer says, \"Shhh!\"",
+      "words": [
+        [
+          "農夫",
+          "農夫"
+        ],
+        "が「",
+        [
+          "しーっ",
+          "しーっ"
+        ],
+        "！」と",
+        [
+          "言っている",
+          "言う"
+        ],
+        "。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "うしはなんとないていますか。",
+      "promptEn": "What does the cow say?",
+      "options": [
+        "「モー」",
+        "「メー、メー」",
+        "「ブーブー」",
+        "「ワン」"
+      ],
+      "optionsEn": [
+        "\"Moo\"",
+        "\"Meh, meh\"",
+        "\"Grunt\"",
+        "\"Woof\""
+      ],
+      "answer": 0,
+      "why": {
+        "「メー、メー」": "That is the goat: やぎが「メー、メー」とないている.",
+        "「ブーブー」": "That is the pig: ぶたが「ブーブー」とないている.",
+        "「ワン」": "That is the dog: いぬが「ワン」とほえている."
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "「ヒヒーン」となくのはだれですか。",
+      "promptEn": "Who says \"Neigh\"?",
+      "options": [
+        "うま",
+        "ぶた",
+        "やぎ",
+        "にわとり"
+      ],
+      "optionsEn": [
+        "the horse",
+        "the pig",
+        "the goat",
+        "the chicken"
+      ],
+      "answer": 0,
+      "why": {
+        "ぶた": "The pig says ブーブー: ぶたが「ブーブー」とないている.",
+        "やぎ": "The goat says メー、メー: やぎが「メー、メー」とないている.",
+        "にわとり": "The chicken says コッコッ: にわとりが「コッコッ」とないている."
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "「コッコッ」となくのはだれですか。",
+      "promptEn": "Who says \"Cluck\"?",
+      "options": [
+        "にわとり",
+        "いぬ",
+        "うし",
+        "うま"
+      ],
+      "optionsEn": [
+        "the chicken",
+        "the dog",
+        "the cow",
+        "the horse"
+      ],
+      "answer": 0,
+      "why": {
+        "いぬ": "The dog barks ワン: いぬが「ワン」とほえている.",
+        "うし": "The cow says モー: うしが「モー」とないている.",
+        "うま": "The horse says ヒヒーン: うまが「ヒヒーン」とないている."
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "いぬはなにをしていますか。",
+      "promptEn": "What is the dog doing?",
+      "options": [
+        "「ワン」とほえている",
+        "「ブーブー」とないている",
+        "「しーっ！」と言っている"
+      ],
+      "optionsEn": [
+        "barking \"Woof\"",
+        "saying \"Grunt\"",
+        "saying \"Shhh!\""
+      ],
+      "answer": 0,
+      "why": {
+        "「ブーブー」とないている": "That is the pig. The dog's page says いぬが「ワン」とほえている: \"the dog barks, woof.\"",
+        "「しーっ！」と言っている": "That is the farmer. The dog's page says いぬが「ワン」とほえている: \"the dog barks, woof.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "やぎは「メー」と何回ないていますか。",
+      "promptEn": "How many times does the goat say \"Meh\"?",
+      "options": [
+        "二回",
+        "一回",
+        "三回"
+      ],
+      "optionsEn": [
+        "twice",
+        "once",
+        "three times"
+      ],
+      "answer": 0,
+      "why": {
+        "一回": "The page says やぎが「メー、メー」とないている: \"meh\" twice.",
+        "三回": "The page says やぎが「メー、メー」とないている: \"meh\" twice, not three times."
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "さいごに「しーっ！」と言っているのはだれですか。",
+      "promptEn": "Who says \"Shhh!\" at the end?",
+      "options": [
+        "農夫",
+        "いぬ",
+        "ぶた",
+        "うし"
+      ],
+      "optionsEn": [
+        "the farmer",
+        "the dog",
+        "the pig",
+        "the cow"
+      ],
+      "answer": 0,
+      "why": {
+        "いぬ": "The dog barks ワン. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\"",
+        "ぶた": "The pig says ブーブー. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\"",
+        "うし": "The cow says モー. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\""
+      }
+    }
+  ]
+}

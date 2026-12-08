@@ -7,6 +7,365 @@
     "image": "01.jpg"
    },
    "credits": {
+    "illustration": "Sandy Campbell",
+    "narration": "Yumi Okano",
+    "text": "Jenny Katz",
+    "translation": "Tamami Y"
+   },
+   "id": 2,
+   "jlpt": 5,
+   "license": "CC BY NC 3.0",
+   "mediaSha256": "f3361a26b99443872d0acf21083efabf4b2ce0b8074460b083f4ee810502d07d",
+   "mediaSize": 1471824,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "Look at the animals.",
+     "image": "02.jpg",
+     "ruby": "{動|どう}{物|ぶつ}たちを{見|み}てごらん。",
+     "segments": [
+      {
+       "text": "動物たち",
+       "word": 448
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "見て",
+       "word": 647
+      },
+      {
+       "text": "ごらん",
+       "word": 4169
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "動物たちを見てごらん。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "The cow says, \"Moo.\"",
+     "image": "03.jpg",
+     "segments": [
+      {
+       "text": "うし",
+       "word": 1823
+      },
+      {
+       "text": "が「モー」と"
+      },
+      {
+       "text": "ないている",
+       "word": 480
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "うしが「モー」とないている。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "The goat says, \"Meh, meh.\"",
+     "image": "04.jpg",
+     "segments": [
+      {
+       "text": "やぎ",
+       "word": 1303200
+      },
+      {
+       "text": "が「メー、メー」と"
+      },
+      {
+       "text": "ないている",
+       "word": 480
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "やぎが「メー、メー」とないている。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "The horse says, \"Neigh.\"",
+     "image": "05.jpg",
+     "segments": [
+      {
+       "text": "うま",
+       "word": 1836
+      },
+      {
+       "text": "が「ヒヒーン」と"
+      },
+      {
+       "text": "ないている",
+       "word": 480
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "うまが「ヒヒーン」とないている。"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "The pig says, \"Grunt.\"",
+     "image": "06.jpg",
+     "segments": [
+      {
+       "text": "ぶた",
+       "word": 1457390
+      },
+      {
+       "text": "が「ブーブー」と"
+      },
+      {
+       "text": "ないている",
+       "word": 480
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "ぶたが「ブーブー」とないている。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "The chicken says, \"Cluck.\"",
+     "image": "07.jpg",
+     "segments": [
+      {
+       "text": "にわとり",
+       "word": 1252990
+      },
+      {
+       "text": "が「コッコッ」と"
+      },
+      {
+       "text": "ないている",
+       "word": 480
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "にわとりが「コッコッ」とないている。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "The dog says, \"Woof.\"",
+     "image": "08.jpg",
+     "segments": [
+      {
+       "text": "いぬ",
+       "word": 65
+      },
+      {
+       "text": "が「ワン」と"
+      },
+      {
+       "text": "ほえている",
+       "word": 3319
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "いぬが「ワン」とほえている。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "The farmer says, \"Shhh!\"",
+     "image": "09.jpg",
+     "ruby": "{農|のう}{夫|ふ}が「しーっ！」と{言|い}っている。",
+     "segments": [
+      {
+       "text": "農夫",
+       "word": 1470760
+      },
+      {
+       "text": "が「"
+      },
+      {
+       "text": "しーっ",
+       "word": 2143920
+      },
+      {
+       "text": "！」と"
+      },
+      {
+       "text": "言っている",
+       "word": 46
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "農夫が「しーっ！」と言っている。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "「モー」",
+      "「メー、メー」",
+      "「ブーブー」",
+      "「ワン」"
+     ],
+     "optionsEn": [
+      "\"Moo\"",
+      "\"Meh, meh\"",
+      "\"Grunt\"",
+      "\"Woof\""
+     ],
+     "prompt": "うしはなんとないていますか。",
+     "promptEn": "What does the cow say?",
+     "why": {
+      "「ブーブー」": "That is the pig: ぶたが「ブーブー」とないている.",
+      "「メー、メー」": "That is the goat: やぎが「メー、メー」とないている.",
+      "「ワン」": "That is the dog: いぬが「ワン」とほえている."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "うま",
+      "ぶた",
+      "やぎ",
+      "にわとり"
+     ],
+     "optionsEn": [
+      "the horse",
+      "the pig",
+      "the goat",
+      "the chicken"
+     ],
+     "prompt": "「ヒヒーン」となくのはだれですか。",
+     "promptEn": "Who says \"Neigh\"?",
+     "why": {
+      "にわとり": "The chicken says コッコッ: にわとりが「コッコッ」とないている.",
+      "ぶた": "The pig says ブーブー: ぶたが「ブーブー」とないている.",
+      "やぎ": "The goat says メー、メー: やぎが「メー、メー」とないている."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "にわとり",
+      "いぬ",
+      "うし",
+      "うま"
+     ],
+     "optionsEn": [
+      "the chicken",
+      "the dog",
+      "the cow",
+      "the horse"
+     ],
+     "prompt": "「コッコッ」となくのはだれですか。",
+     "promptEn": "Who says \"Cluck\"?",
+     "why": {
+      "いぬ": "The dog barks ワン: いぬが「ワン」とほえている.",
+      "うし": "The cow says モー: うしが「モー」とないている.",
+      "うま": "The horse says ヒヒーン: うまが「ヒヒーン」とないている."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "「ワン」とほえている",
+      "「ブーブー」とないている",
+      "「しーっ！」と言っている"
+     ],
+     "optionsEn": [
+      "barking \"Woof\"",
+      "saying \"Grunt\"",
+      "saying \"Shhh!\""
+     ],
+     "prompt": "いぬはなにをしていますか。",
+     "promptEn": "What is the dog doing?",
+     "ruby": {
+      "「しーっ！」と言っている": "「しーっ！」と{言|い}っている"
+     },
+     "why": {
+      "「しーっ！」と言っている": "That is the farmer. The dog's page says いぬが「ワン」とほえている: \"the dog barks, woof.\"",
+      "「ブーブー」とないている": "That is the pig. The dog's page says いぬが「ワン」とほえている: \"the dog barks, woof.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "二回",
+      "一回",
+      "三回"
+     ],
+     "optionsEn": [
+      "twice",
+      "once",
+      "three times"
+     ],
+     "prompt": "やぎは「メー」と何回ないていますか。",
+     "promptEn": "How many times does the goat say \"Meh\"?",
+     "ruby": {
+      "やぎは「メー」と何回ないていますか。": "やぎは「メー」と{何|なん}{回|かい}ないていますか。",
+      "一回": "{一|いっ}{回|かい}",
+      "三回": "{三|さん}{回|かい}",
+      "二回": "{二|に}{回|かい}"
+     },
+     "why": {
+      "一回": "The page says やぎが「メー、メー」とないている: \"meh\" twice.",
+      "三回": "The page says やぎが「メー、メー」とないている: \"meh\" twice, not three times."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "農夫",
+      "いぬ",
+      "ぶた",
+      "うし"
+     ],
+     "optionsEn": [
+      "the farmer",
+      "the dog",
+      "the pig",
+      "the cow"
+     ],
+     "prompt": "さいごに「しーっ！」と言っているのはだれですか。",
+     "promptEn": "Who says \"Shhh!\" at the end?",
+     "ruby": {
+      "さいごに「しーっ！」と言っているのはだれですか。": "さいごに「しーっ！」と{言|い}っているのはだれですか。",
+      "農夫": "{農|のう}{夫|ふ}"
+     },
+     "why": {
+      "いぬ": "The dog barks ワン. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\"",
+      "うし": "The cow says モー. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\"",
+      "ぶた": "The pig says ブーブー. The last page says 農夫が「しーっ！」と言っている: \"the farmer says shhh!\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0002",
+   "title": "動物たちを見てごらん",
+   "titleEn": "Look at the animals",
+   "titleRuby": "{動|どう}{物|ぶつ}たちを{見|み}てごらん"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
     "illustration": "Mlungisi Dlamini, Ingrid Schechter",
     "narration": "Yumi Okano",
     "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
