@@ -3044,6 +3044,1551 @@
    "title": "本を読むのが好き！",
    "titleEn": "I like to read!",
    "titleRuby": "{本|ほん}を{読|よ}むのが{好|す}き！"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
+    "illustration": "Magriet Brink",
+    "narration": "Yumi Okano",
+    "text": "Winny Asara",
+    "translation": "Rion Nakamichi"
+   },
+   "id": 141,
+   "jlpt": 4,
+   "license": "CC BY 3.0",
+   "mediaSha256": "d353933910d73ddea3f898a42740604126dfe2d2807d9a872aa8fedeffad0494",
+   "mediaSize": 1373802,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was.",
+     "image": "02.jpg",
+     "ruby": "{鶏|にわとり}とヤスデは{友|とも}{達|だち}だった。しかし、{彼|かれ}らはいつもお{互|たが}い{競|きそ}い{合|あ}っていた。ある{日|ひ}、{彼|かれ}らはどちらが{上手|うま}いか{見|み}るためにサッカーをすることに{決|き}めた。",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "友達",
+       "word": 468
+      },
+      {
+       "text": "だった。"
+      },
+      {
+       "text": "しかし",
+       "word": 292
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "彼ら",
+       "word": 1066
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "いつも",
+       "word": 64
+      },
+      {
+       "text": "お互い",
+       "word": 1898
+      },
+      {
+       "text": "競い合っていた",
+       "word": 1630140
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ある日",
+       "word": 1153630
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "彼ら",
+       "word": 1066
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "どちら",
+       "word": 460
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "上手い",
+       "word": 1108
+      },
+      {
+       "text": "か"
+      },
+      {
+       "text": "見る",
+       "word": 647
+      },
+      {
+       "text": "ため",
+       "word": 1124
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "サッカー",
+       "word": 1056700
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "する",
+       "word": 342
+      },
+      {
+       "text": "ことに"
+      },
+      {
+       "text": "決めた",
+       "word": 896
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鶏とヤスデは友達だった。しかし、彼らはいつもお互い競い合っていた。ある日、彼らはどちらが上手いか見るためにサッカーをすることに決めた。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy.",
+     "image": "03.jpg",
+     "ruby": "{彼|かれ}らはサッカー{場|じょう}へ{行|い}き、{試|し}{合|あい}を{始|はじ}めた。{鶏|にわとり}の{足|あし}は{速|はや}かったが、ヤスデはもっと{速|はや}かった。{鶏|にわとり}は{遠|とお}くに{蹴|け}ったが、ヤスデはより{遠|とお}くに{蹴|け}った。{鶏|にわとり}は{不|ふ}{機|き}{嫌|げん}になり{始|はじ}めた。",
+     "segments": [
+      {
+       "text": "彼ら",
+       "word": 1066
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "サッカー",
+       "word": 1056700
+      },
+      {
+       "text": "場へ"
+      },
+      {
+       "text": "行き",
+       "word": 49
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "試合",
+       "word": 918
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "始めた",
+       "word": 931
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "足",
+       "word": 15
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "速かった",
+       "word": 543
+      },
+      {
+       "text": "が、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "もっと",
+       "word": 661
+      },
+      {
+       "text": "速かった",
+       "word": 543
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "遠く",
+       "word": 1140
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "蹴った",
+       "word": 2232
+      },
+      {
+       "text": "が、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "より"
+      },
+      {
+       "text": "遠く",
+       "word": 1140
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "蹴った",
+       "word": 2232
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "不機嫌",
+       "word": 1491820
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "なり",
+       "word": 493
+      },
+      {
+       "text": "始めた",
+       "word": 931
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "彼らはサッカー場へ行き、試合を始めた。鶏の足は速かったが、ヤスデはもっと速かった。鶏は遠くに蹴ったが、ヤスデはより遠くに蹴った。鶏は不機嫌になり始めた。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken's turn to defend the goal.",
+     "image": "04.jpg",
+     "ruby": "{彼|かれ}らはペナルティーキックをすることに{決|き}めた。{初|はじ}めにヤスデがゴールキーパーをした。{鶏|にわとり}はわずか1{点|てん}を{決|き}めた。{次|つぎ}は{鶏|にわとり}がゴールを{守|まも}る{番|ばん}に{代|か}わった。",
+     "segments": [
+      {
+       "text": "彼ら",
+       "word": 1066
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "ペナルティーキック",
+       "word": 1121140
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "する",
+       "word": 342
+      },
+      {
+       "text": "ことに"
+      },
+      {
+       "text": "決めた",
+       "word": 896
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "初め",
+       "word": 528
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "ゴールキーパー",
+       "word": 1054250
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "わずか",
+       "word": 2579
+      },
+      {
+       "text": "1"
+      },
+      {
+       "text": "点",
+       "word": 777
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "決めた",
+       "word": 896
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "次",
+       "word": 414
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "ゴール",
+       "word": 2292
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "守る",
+       "word": 2383
+      },
+      {
+       "text": "番に"
+      },
+      {
+       "text": "代わった",
+       "word": 2042
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "彼らはペナルティーキックをすることに決めた。初めにヤスデがゴールキーパーをした。鶏はわずか1点を決めた。次は鶏がゴールを守る番に代わった。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals.",
+     "image": "05.jpg",
+     "ruby": "ヤスデはボールを{蹴|け}って{点|てん}を{決|き}め、ドリブルをして{点|てん}を{決|き}め、そして、ヘディングで{点|てん}を{決|き}めた。ヤスデは5{点|てん}も{決|き}めた。",
+     "segments": [
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "ボール",
+       "word": 3323
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "蹴って",
+       "word": 2232
+      },
+      {
+       "text": "点",
+       "word": 777
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "決め",
+       "word": 896
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "ドリブル",
+       "word": 1089050
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "して",
+       "word": 342
+      },
+      {
+       "text": "点",
+       "word": 777
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "決め",
+       "word": 896
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "そして",
+       "word": 2708
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "ヘディング",
+       "word": 1118580
+      },
+      {
+       "text": "で"
+      },
+      {
+       "text": "点",
+       "word": 777
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "決めた",
+       "word": 896
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "点",
+       "word": 777
+      },
+      {
+       "text": "も"
+      },
+      {
+       "text": "決めた",
+       "word": 896
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "ヤスデはボールを蹴って点を決め、ドリブルをして点を決め、そして、ヘディングで点を決めた。ヤスデは5点も決めた。"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss.",
+     "image": "06.jpg",
+     "ruby": "{鶏|にわとり}は{負|ま}けて{怒|いか}り{狂|くる}った。{彼|かの}{女|じょ}はとてもあきらめの{悪|わる}い{敗|はい}{者|しゃ}だった。{友|とも}{達|だち}が{大|おお}{騒|さわ}ぎしたので、ヤスデは{笑|わら}い{始|はじ}めた。",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "負けて",
+       "word": 1184
+      },
+      {
+       "text": "怒り狂った",
+       "word": 1857820
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "彼女",
+       "word": 1169
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "あきらめ",
+       "word": 6527
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "悪い",
+       "word": 717
+      },
+      {
+       "text": "敗者",
+       "word": 1472540
+      },
+      {
+       "text": "だった。"
+      },
+      {
+       "text": "友達",
+       "word": 468
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "大騒ぎ",
+       "word": 1414410
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "ので、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "笑い",
+       "word": 1213
+      },
+      {
+       "text": "始めた",
+       "word": 931
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鶏は負けて怒り狂った。彼女はとてもあきらめの悪い敗者だった。友達が大騒ぎしたので、ヤスデは笑い始めた。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "Chicken was so angry that she opened her beak wide and swallowed the millipede.",
+     "image": "07.jpg",
+     "ruby": "{鶏|にわとり}はとても{怒|おこ}って、くちばしを{大|おお}きく{開|ひら}き、ヤスデを{飲|の}み{込|こ}んだ。",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "とても",
+       "word": 462
+      },
+      {
+       "text": "怒って",
+       "word": 744
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "くちばし",
+       "word": 6399
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "大きく",
+       "word": 99
+      },
+      {
+       "text": "開き",
+       "word": 848
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "飲み込んだ",
+       "word": 5845
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鶏はとても怒って、くちばしを大きく開き、ヤスデを飲み込んだ。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, \"Have you seen my child?\" Chicken didn't say anything. Mother Millipede was worried.",
+     "image": "08.jpg",
+     "ruby": "{鶏|にわとり}が{家|いえ}に{向|む}かって{歩|ある}いているとき、ヤスデのお{母|かあ}さんに{会|あ}った。ヤスデのお{母|かあ}さんは「{私|わたし}の{息子|むすこ}を{見|み}なかったかい？」と{尋|たず}ねた。{鶏|にわとり}は{何|なに}も{言|い}わなかった。ヤスデのお{母|かあ}さんは{心|しん}{配|ぱい}した。",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "家",
+       "word": 47
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "向かって",
+       "word": 1285
+      },
+      {
+       "text": "歩いている",
+       "word": 42
+      },
+      {
+       "text": "とき"
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "会った",
+       "word": 2
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "「"
+      },
+      {
+       "text": "私",
+       "word": 713
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "息子",
+       "word": 1210
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "見なかった",
+       "word": 647
+      },
+      {
+       "text": "かい？」と"
+      },
+      {
+       "text": "尋ねた",
+       "word": 1179
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "何も",
+       "word": 3043
+      },
+      {
+       "text": "言わなかった",
+       "word": 46
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "心配",
+       "word": 754
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鶏が家に向かって歩いているとき、ヤスデのお母さんに会った。ヤスデのお母さんは「私の息子を見なかったかい？」と尋ねた。鶏は何も言わなかった。ヤスデのお母さんは心配した。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "Then Mother Millipede heard a tiny voice. \"Help me mom!\" cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken.",
+     "image": "09.jpg",
+     "ruby": "そのとき、ヤスデのお{母|かあ}さんは「お{母|かあ}さん{助|たす}けて！」という{小|ちい}さな{泣|な}き{声|ごえ}を{聞|き}いた。お{母|かあ}さんは{周|まわ}りを{見|み}{渡|わた}し、{注|ちゅう}{意|い}{深|ぶか}く{聞|き}いた。その{声|こえ}は{鶏|にわとり}の{身体|からだ}の{中|なか}からしていた。",
+     "segments": [
+      {
+       "text": "そのとき、"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "「"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "助けて",
+       "word": 2781
+      },
+      {
+       "text": "！」という"
+      },
+      {
+       "text": "小さな",
+       "word": 399
+      },
+      {
+       "text": "泣き声",
+       "word": 1229730
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "聞いた",
+       "word": 193
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "周り",
+       "word": 1092
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "見渡し",
+       "word": 7679
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "注意深く",
+       "word": 1610330
+      },
+      {
+       "text": "聞いた",
+       "word": 193
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "その",
+       "word": 364
+      },
+      {
+       "text": "声",
+       "word": 248
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "身体",
+       "word": 179
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "中",
+       "word": 478
+      },
+      {
+       "text": "から"
+      },
+      {
+       "text": "していた",
+       "word": 342
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "そのとき、ヤスデのお母さんは「お母さん助けて！」という小さな泣き声を聞いた。お母さんは周りを見渡し、注意深く聞いた。その声は鶏の身体の中からしていた。"
+    },
+    {
+     "audio": "10.mp3",
+     "en": "Mother Millipede shouted, \"Use your special power my child!\" Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill.",
+     "image": "10.jpg",
+     "ruby": "ヤスデのお{母|かあ}さんは「{特|とく}{別|べつ}な{力|ちから}を{使|つか}いなさい！」と{叫|さけ}んだ。ヤスデはくさい{臭|にお}いとひどい{味|あじ}を{出|だ}すことができる。{鶏|にわとり}は{気|き}{持|も}ち{悪|わる}くなり{始|はじ}めた。",
+     "segments": [
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "「"
+      },
+      {
+       "text": "特別",
+       "word": 1320
+      },
+      {
+       "text": "な"
+      },
+      {
+       "text": "力",
+       "word": 875
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "使いなさい",
+       "word": 412
+      },
+      {
+       "text": "！」と"
+      },
+      {
+       "text": "叫んだ",
+       "word": 2362
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "くさい",
+       "word": 2162
+      },
+      {
+       "text": "臭い",
+       "word": 938
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "ひどい",
+       "word": 1098
+      },
+      {
+       "text": "味",
+       "word": 1038
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "出す",
+       "word": 382
+      },
+      {
+       "text": "ことが"
+      },
+      {
+       "text": "できる",
+       "word": 429
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "気持ち悪く",
+       "word": 1982670
+      },
+      {
+       "text": "なり",
+       "word": 493
+      },
+      {
+       "text": "始めた",
+       "word": 931
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "ヤスデのお母さんは「特別な力を使いなさい！」と叫んだ。ヤスデはくさい臭いとひどい味を出すことができる。鶏は気持ち悪くなり始めた。"
+    },
+    {
+     "audio": "11.mp3",
+     "en": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!",
+     "image": "11.jpg",
+     "ruby": "{鶏|にわとり}はゲップを{飲|の}み{込|こ}んだり{吐|は}き{出|だ}したりした。その{後|ご}{彼|かの}{女|じょ}はくしゃみと{咳|せき}をした。さらに、{咳|せき}をした。ヤスデの{不|ふ}{快|かい}なこと！",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "ゲップ",
+       "word": 1004260
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "飲み込んだり",
+       "word": 5845
+      },
+      {
+       "text": "吐き出したり",
+       "word": 1444140
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "その後",
+       "word": 1006860
+      },
+      {
+       "text": "彼女",
+       "word": 1169
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "くしゃみ",
+       "word": 4021
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "咳",
+       "word": 1668
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "さらに",
+       "word": 1391
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "咳",
+       "word": 1668
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "した",
+       "word": 342
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "不快",
+       "word": 1491570
+      },
+      {
+       "text": "なこと！"
+      }
+     ],
+     "text": "鶏はゲップを飲み込んだり吐き出したりした。その後彼女はくしゃみと咳をした。さらに、咳をした。ヤスデの不快なこと！"
+    },
+    {
+     "audio": "12.mp3",
+     "en": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide.",
+     "image": "12.jpg",
+     "ruby": "{鶏|にわとり}は{咳|せき}をして、そしてついに{咳|せき}と{一|いっ}{緒|しょ}にお{腹|なか}のヤスデが{出|で}てきた。ヤスデとヤスデのお{母|かあ}さんは{隠|かく}れるために{木|き}の{上|うえ}まで{這|は}った。",
+     "segments": [
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "咳",
+       "word": 1668
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "して",
+       "word": 342
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "そして",
+       "word": 2708
+      },
+      {
+       "text": "ついに",
+       "word": 2875
+      },
+      {
+       "text": "咳",
+       "word": 1668
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "一緒",
+       "word": 62
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "お腹",
+       "word": 124
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "出て",
+       "word": 435
+      },
+      {
+       "text": "きた",
+       "word": 229
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "お母さん",
+       "word": 102
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "隠れる",
+       "word": 1974
+      },
+      {
+       "text": "ため",
+       "word": 1124
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "木",
+       "word": 189
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "上",
+       "word": 76
+      },
+      {
+       "text": "まで"
+      },
+      {
+       "text": "這った",
+       "word": 4860
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鶏は咳をして、そしてついに咳と一緒にお腹のヤスデが出てきた。ヤスデとヤスデのお母さんは隠れるために木の上まで這った。"
+    },
+    {
+     "audio": "13.mp3",
+     "en": "From that time, chickens and millipedes were enemies.",
+     "image": "13.jpg",
+     "ruby": "その{時|とき}から{鶏|にわとり}とヤスデは{敵|てき}どうしなのである。",
+     "segments": [
+      {
+       "text": "その時",
+       "word": 2002300
+      },
+      {
+       "text": "から"
+      },
+      {
+       "text": "鶏",
+       "word": 1252990
+      },
+      {
+       "text": "と"
+      },
+      {
+       "text": "ヤスデ",
+       "word": 1954290
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "敵",
+       "word": 2929
+      },
+      {
+       "text": "どうし",
+       "word": 3465
+      },
+      {
+       "text": "なのである。"
+      }
+     ],
+     "text": "その時から鶏とヤスデは敵どうしなのである。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "サッカーをしました。",
+      "料理をしました。",
+      "木に登りました。"
+     ],
+     "optionsEn": [
+      "They played soccer.",
+      "They cooked.",
+      "They climbed a tree."
+     ],
+     "prompt": "鶏とヤスデは何をしましたか。",
+     "promptEn": "What did Chicken and Millipede do?",
+     "ruby": {
+      "料理をしました。": "{料|りょう}{理|り}をしました。",
+      "木に登りました。": "{木|き}に{登|のぼ}りました。",
+      "鶏とヤスデは何をしましたか。": "{鶏|にわとり}とヤスデは{何|なに}をしましたか。"
+     },
+     "why": {
+      "料理をしました。": "The first page says サッカーをすることに決めた: \"they decided to play soccer.\"",
+      "木に登りました。": "Only at the end do Millipede and his mother climb a tree (木の上まで這った), to hide from Chicken."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "5点",
+      "1点",
+      "3点"
+     ],
+     "optionsEn": [
+      "Five",
+      "One",
+      "Three"
+     ],
+     "prompt": "ペナルティーキックで、ヤスデは何点決めましたか。",
+     "promptEn": "In the penalty shoot-out, how many goals did Millipede score?",
+     "ruby": {
+      "1点": "1{点|てん}",
+      "3点": "3{点|てん}",
+      "5点": "5{点|てん}",
+      "ペナルティーキックで、ヤスデは何点決めましたか。": "ペナルティーキックで、ヤスデは{何|なん}{点|てん}{決|き}めましたか。"
+     },
+     "why": {
+      "1点": "Chicken scored only one goal (鶏はわずか1点を決めた); Millipede scored more.",
+      "3点": "He scored by kicking, dribbling and heading, but the page says ヤスデは5点も決めた: \"Millipede scored five goals.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "とても怒りました。",
+      "笑い始めました。",
+      "家に帰って寝ました。"
+     ],
+     "optionsEn": [
+      "She got very angry.",
+      "She started laughing.",
+      "She went home and slept."
+     ],
+     "prompt": "負けた鶏はどうしましたか。",
+     "promptEn": "What did Chicken do after she lost?",
+     "ruby": {
+      "とても怒りました。": "とても{怒|いか}りました。",
+      "家に帰って寝ました。": "{家|いえ}に{帰|かえ}って{寝|ね}ました。",
+      "笑い始めました。": "{笑|わら}い{始|はじ}めました。",
+      "負けた鶏はどうしましたか。": "{負|ま}けた{鶏|にわとり}はどうしましたか。"
+     },
+     "why": {
+      "家に帰って寝ました。": "The page says 鶏は負けて怒り狂った: \"Chicken lost and was furious.\" She did not go to sleep.",
+      "笑い始めました。": "It was Millipede who started laughing (ヤスデは笑い始めた); Chicken was 怒り狂った, \"furious.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "飲み込みました。",
+      "蹴りました。",
+      "木の上に隠しました。"
+     ],
+     "optionsEn": [
+      "She swallowed him.",
+      "She kicked him.",
+      "She hid him up a tree."
+     ],
+     "prompt": "鶏はヤスデをどうしましたか。",
+     "promptEn": "What did Chicken do to Millipede?",
+     "ruby": {
+      "木の上に隠しました。": "{木|き}の{上|うえ}に{隠|かく}しました。",
+      "蹴りました。": "{蹴|け}りました。",
+      "飲み込みました。": "{飲|の}み{込|こ}みました。",
+      "鶏はヤスデをどうしましたか。": "{鶏|にわとり}はヤスデをどうしましたか。"
+     },
+     "why": {
+      "木の上に隠しました。": "Millipede and his mother went up the tree themselves at the end; Chicken swallowed him (ヤスデを飲み込んだ).",
+      "蹴りました。": "They kicked the ball, but the page says くちばしを大きく開き、ヤスデを飲み込んだ: \"she opened her beak wide and swallowed Millipede.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "何も言いませんでした。",
+      "「見ました」と言いました。",
+      "「家にいます」と言いました。"
+     ],
+     "optionsEn": [
+      "She didn't say anything.",
+      "She said \"I saw him.\"",
+      "She said \"He's at home.\""
+     ],
+     "prompt": "ヤスデのお母さんが「私の息子を見なかったかい？」と聞いたとき、鶏はどうしましたか。",
+     "promptEn": "When Mother Millipede asked \"Have you seen my son?\", what did Chicken do?",
+     "ruby": {
+      "「家にいます」と言いました。": "「{家|いえ}にいます」と{言|い}いました。",
+      "「見ました」と言いました。": "「{見|み}ました」と{言|い}いました。",
+      "ヤスデのお母さんが「私の息子を見なかったかい？」と聞いたとき、鶏はどうしましたか。": "ヤスデのお{母|かあ}さんが「{私|わたし}の{息子|むすこ}を{見|み}なかったかい？」と{聞|き}いたとき、{鶏|にわとり}はどうしましたか。",
+      "何も言いませんでした。": "{何|なに}も{言|い}いませんでした。"
+     },
+     "why": {
+      "「家にいます」と言いました。": "The page says 鶏は何も言わなかった: \"Chicken didn't say anything.\"",
+      "「見ました」と言いました。": "The page says 鶏は何も言わなかった: \"Chicken didn't say anything.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "「特別な力を使いなさい！」",
+      "「早く家に帰りなさい！」",
+      "「鶏とサッカーをしなさい！」"
+     ],
+     "optionsEn": [
+      "\"Use your special power!\"",
+      "\"Hurry home!\"",
+      "\"Play soccer with Chicken!\""
+     ],
+     "prompt": "ヤスデのお母さんはヤスデに何と言いましたか。",
+     "promptEn": "What did Mother Millipede tell her son?",
+     "ruby": {
+      "「早く家に帰りなさい！」": "「{早|はや}く{家|いえ}に{帰|かえ}りなさい！」",
+      "「特別な力を使いなさい！」": "「{特|とく}{別|べつ}な{力|ちから}を{使|つか}いなさい！」",
+      "「鶏とサッカーをしなさい！」": "「{鶏|にわとり}とサッカーをしなさい！」",
+      "ヤスデのお母さんはヤスデに何と言いましたか。": "ヤスデのお{母|かあ}さんはヤスデに{何|なん}と{言|い}いましたか。"
+     },
+     "why": {
+      "「早く家に帰りなさい！」": "She shouted 特別な力を使いなさい: \"use your special power!\"",
+      "「鶏とサッカーをしなさい！」": "She shouted 特別な力を使いなさい: \"use your special power!\" The soccer game was already over."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 7,
+     "options": [
+      "敵どうしになりました。",
+      "また友達になりました。",
+      "一緒にサッカーをしました。"
+     ],
+     "optionsEn": [
+      "They became enemies.",
+      "They became friends again.",
+      "They played soccer together."
+     ],
+     "prompt": "最後に、鶏とヤスデはどうなりましたか。",
+     "promptEn": "In the end, what became of Chicken and Millipede?",
+     "ruby": {
+      "また友達になりました。": "また{友|とも}{達|だち}になりました。",
+      "一緒にサッカーをしました。": "{一|いっ}{緒|しょ}にサッカーをしました。",
+      "敵どうしになりました。": "{敵|てき}どうしになりました。",
+      "最後に、鶏とヤスデはどうなりましたか。": "{最|さい}{後|ご}に、{鶏|にわとり}とヤスデはどうなりましたか。"
+     },
+     "why": {
+      "また友達になりました。": "The last page says その時から鶏とヤスデは敵どうし: \"from that time, they were enemies.\"",
+      "一緒にサッカーをしました。": "The last page says その時から鶏とヤスデは敵どうし: \"from that time, they were enemies.\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0141",
+   "title": "鶏とヤスデ",
+   "titleEn": "Chicken and Millipede",
+   "titleRuby": "{鶏|にわとり}とヤスデ"
   }
  ]
 }
