@@ -1,0 +1,603 @@
+{
+  "id": 4,
+  "title": "ヤギと犬と牛",
+  "titleEn": "Goat, Dog, and Cow",
+  "jlpt": 4,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0004",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Fabian Wakholi",
+    "illustration": "Marleen Visser, Ingrid Schechter",
+    "translation": "Eriko",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "ヤギと犬と牛はとても仲良しです。ある日、みんなでタクシーに乗って旅行に出かけました。",
+      "en": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi.",
+      "words": [
+        [
+          "ヤギ",
+          "ヤギ"
+        ],
+        "と",
+        [
+          "犬",
+          "犬"
+        ],
+        "と",
+        [
+          "牛",
+          "牛"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "仲良し",
+          "仲良し"
+        ],
+        "です。",
+        [
+          "ある日",
+          "ある日"
+        ],
+        "、",
+        [
+          "みんな",
+          "みんな"
+        ],
+        "で",
+        [
+          "タクシー",
+          "タクシー"
+        ],
+        "に",
+        [
+          "乗って",
+          "乗る"
+        ],
+        [
+          "旅行",
+          "旅行"
+        ],
+        "に",
+        [
+          "出かけました",
+          "出かける"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "旅行が終わり、運転手さんはタクシー代を払うように言いました。牛は自分の分を払いました。",
+      "en": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare.",
+      "words": [
+        [
+          "旅行",
+          "旅行"
+        ],
+        "が",
+        [
+          "終わり",
+          "終わる"
+        ],
+        "、",
+        [
+          "運転手",
+          "運転手"
+        ],
+        "さんは",
+        [
+          "タクシー代",
+          "タクシー代"
+        ],
+        "を",
+        [
+          "払う",
+          "払う"
+        ],
+        "ように",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。",
+        [
+          "牛",
+          "牛"
+        ],
+        "は",
+        [
+          "自分",
+          "自分"
+        ],
+        "の分を",
+        [
+          "払いました",
+          "払う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "犬はピッタリのお金を持っていなかったので、少し多めに払いました。",
+      "en": "Dog paid a bit extra, because he did not have the correct money.",
+      "words": [
+        [
+          "犬",
+          "犬"
+        ],
+        "は",
+        [
+          "ピッタリ",
+          "ぴったり"
+        ],
+        "の",
+        [
+          "お金",
+          "お金"
+        ],
+        "を",
+        [
+          "持っていなかった",
+          "持つ"
+        ],
+        "ので、",
+        [
+          "少し",
+          "少し"
+        ],
+        [
+          "多め",
+          "多め"
+        ],
+        "に",
+        [
+          "払いました",
+          "払う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "運転手さんが犬におつりを渡そうとしたとき、ヤギがお金を払わず逃げ出しました。",
+      "en": "The driver was about to give Dog his change when Goat ran away without paying anything.",
+      "words": [
+        [
+          "運転手",
+          "運転手"
+        ],
+        "さんが",
+        [
+          "犬",
+          "犬"
+        ],
+        "に",
+        [
+          "おつり",
+          "おつり"
+        ],
+        "を",
+        [
+          "渡そう",
+          "渡す"
+        ],
+        "とした",
+        [
+          "とき",
+          "時"
+        ],
+        "、",
+        [
+          "ヤギ",
+          "ヤギ"
+        ],
+        "が",
+        [
+          "お金",
+          "お金"
+        ],
+        "を",
+        [
+          "払わず",
+          "払う"
+        ],
+        [
+          "逃げ出しました",
+          "逃げ出す"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "運転手さんはとても怒って、犬におつりをあげないまま、立ち去ってしまいました。",
+      "en": "The driver was very annoyed. He drove away without giving Dog his change.",
+      "words": [
+        [
+          "運転手",
+          "運転手"
+        ],
+        "さんは",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "怒って",
+          "怒る"
+        ],
+        "、",
+        [
+          "犬",
+          "犬"
+        ],
+        "に",
+        [
+          "おつり",
+          "おつり"
+        ],
+        "を",
+        [
+          "あげない",
+          "あげる"
+        ],
+        "まま、",
+        [
+          "立ち去って",
+          "立ち去る"
+        ],
+        "しまいました。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "だから今でも犬は車を見ると走ってそばに行き、中をのぞいておつりが未払いの運転手さんを探します。",
+      "en": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change.",
+      "words": [
+        "だから",
+        [
+          "今",
+          "今"
+        ],
+        "でも",
+        [
+          "犬",
+          "犬"
+        ],
+        "は",
+        [
+          "車",
+          "車"
+        ],
+        "を",
+        [
+          "見る",
+          "見る"
+        ],
+        "と",
+        [
+          "走って",
+          "走る"
+        ],
+        [
+          "そば",
+          "そば"
+        ],
+        "に",
+        [
+          "行き",
+          "行く"
+        ],
+        "、",
+        [
+          "中",
+          "中"
+        ],
+        "を",
+        [
+          "のぞいて",
+          "覗く"
+        ],
+        [
+          "おつり",
+          "おつり"
+        ],
+        "が",
+        [
+          "未払い",
+          "未払い"
+        ],
+        "の",
+        [
+          "運転手",
+          "運転手"
+        ],
+        "さんを",
+        [
+          "探します",
+          "探す"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "ヤギは車の音を聞くと逃げ出します。タクシー代を払わなかったので、捕まってしまうのではないかと心配しているのです。",
+      "en": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare.",
+      "words": [
+        [
+          "ヤギ",
+          "ヤギ"
+        ],
+        "は",
+        [
+          "車",
+          "車"
+        ],
+        "の",
+        [
+          "音",
+          "音"
+        ],
+        "を",
+        [
+          "聞く",
+          "聞く"
+        ],
+        "と",
+        [
+          "逃げ出します",
+          "逃げ出す"
+        ],
+        "。",
+        [
+          "タクシー代",
+          "タクシー代"
+        ],
+        "を",
+        [
+          "払わなかった",
+          "払う"
+        ],
+        "ので、",
+        [
+          "捕まって",
+          "捕まる"
+        ],
+        "しまうのではないかと",
+        [
+          "心配",
+          "心配"
+        ],
+        "しているのです。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "牛は車が来ても平気です。自分の分のタクシー代をちゃんと払ったので、のんびりと道路を渡っていきます。",
+      "en": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full.",
+      "words": [
+        [
+          "牛",
+          "牛"
+        ],
+        "は",
+        [
+          "車",
+          "車"
+        ],
+        "が",
+        [
+          "来て",
+          "来る"
+        ],
+        "も",
+        [
+          "平気",
+          "平気"
+        ],
+        "です。",
+        [
+          "自分",
+          "自分"
+        ],
+        "の分の",
+        [
+          "タクシー代",
+          "タクシー代"
+        ],
+        "を",
+        [
+          "ちゃんと",
+          "ちゃんと"
+        ],
+        [
+          "払った",
+          "払う"
+        ],
+        "ので、",
+        [
+          "のんびり",
+          "のんびり"
+        ],
+        "と",
+        [
+          "道路",
+          "道路"
+        ],
+        "を",
+        [
+          "渡って",
+          "渡る"
+        ],
+        "いきます。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "ヤギと犬と牛は何に乗って旅行に出かけましたか。",
+      "promptEn": "What did Goat, Dog and Cow ride on their trip?",
+      "options": [
+        "タクシー",
+        "電車",
+        "バス"
+      ],
+      "optionsEn": [
+        "a taxi",
+        "a train",
+        "a bus"
+      ],
+      "answer": 0,
+      "why": {
+        "電車": "The first page says みんなでタクシーに乗って旅行に出かけました: \"they all went on a trip in a taxi.\"",
+        "バス": "The first page says みんなでタクシーに乗って旅行に出かけました: \"they all went on a trip in a taxi.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "犬はどうして多めにお金を払いましたか。",
+      "promptEn": "Why did Dog pay extra?",
+      "options": [
+        "ピッタリのお金を持っていなかったから",
+        "運転手さんが好きだったから",
+        "ヤギの分も払いたかったから"
+      ],
+      "optionsEn": [
+        "because he didn't have the exact money",
+        "because he liked the driver",
+        "because he wanted to pay for Goat too"
+      ],
+      "answer": 0,
+      "why": {
+        "運転手さんが好きだったから": "The page says 犬はピッタリのお金を持っていなかったので: \"Dog didn't have the exact money.\"",
+        "ヤギの分も払いたかったから": "Dog didn't pay for Goat. The page says 犬はピッタリのお金を持っていなかったので: \"Dog didn't have the exact money.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "お金を払わないで逃げ出したのはだれですか。",
+      "promptEn": "Who ran away without paying?",
+      "options": [
+        "ヤギ",
+        "犬",
+        "牛"
+      ],
+      "optionsEn": [
+        "Goat",
+        "Dog",
+        "Cow"
+      ],
+      "answer": 0,
+      "why": {
+        "犬": "Dog paid, even a bit extra. The page says ヤギがお金を払わず逃げ出しました: \"Goat ran away without paying.\"",
+        "牛": "Cow paid her share: 牛は自分の分を払いました. It was ヤギ who ran away without paying."
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "運転手さんは犬におつりをあげましたか。",
+      "promptEn": "Did the driver give Dog his change?",
+      "options": [
+        "いいえ、あげないで立ち去りました",
+        "はい、あげました",
+        "はい、ヤギにあげました"
+      ],
+      "optionsEn": [
+        "No, he drove away without giving it",
+        "Yes, he gave it",
+        "Yes, he gave it to Goat"
+      ],
+      "answer": 0,
+      "why": {
+        "はい、あげました": "The page says 犬におつりをあげないまま、立ち去ってしまいました: \"he left without giving Dog his change.\"",
+        "はい、ヤギにあげました": "Goat had run away. The driver 犬におつりをあげないまま、立ち去ってしまいました: \"left without giving Dog his change.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "今でも犬は車を見ると何をしますか。",
+      "promptEn": "What does Dog still do today when he sees a car?",
+      "options": [
+        "走ってそばに行って、中をのぞく",
+        "逃げ出す",
+        "のんびりと道路を渡る"
+      ],
+      "optionsEn": [
+        "runs over and looks inside",
+        "runs away",
+        "crosses the road slowly"
+      ],
+      "answer": 0,
+      "why": {
+        "逃げ出す": "That is Goat, who 車の音を聞くと逃げ出します. Dog 走ってそばに行き、中をのぞいて: \"runs over and looks inside.\"",
+        "のんびりと道路を渡る": "That is Cow. Dog 走ってそばに行き、中をのぞいて: \"runs over and looks inside.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ヤギはどうして車から逃げ出しますか。",
+      "promptEn": "Why does Goat run away from cars?",
+      "options": [
+        "捕まってしまうのではないかと心配だから",
+        "車の音がきらいだから",
+        "おつりをもらいたいから"
+      ],
+      "optionsEn": [
+        "she is afraid she will be caught",
+        "she hates the sound of cars",
+        "she wants her change"
+      ],
+      "answer": 0,
+      "why": {
+        "車の音がきらいだから": "The page gives the reason: 捕まってしまうのではないかと心配しているのです, \"she is afraid she will be caught\" for not paying.",
+        "おつりをもらいたいから": "That is Dog, who looks for his change. Goat 捕まってしまうのではないかと心配している: \"is afraid she will be caught.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "牛は車が来たとき、どうですか。",
+      "promptEn": "How is Cow when a car comes?",
+      "options": [
+        "平気です",
+        "心配しています",
+        "怒っています"
+      ],
+      "optionsEn": [
+        "not bothered",
+        "worried",
+        "angry"
+      ],
+      "answer": 0,
+      "why": {
+        "心配しています": "That is Goat. The last page says 牛は車が来ても平気です: \"Cow is not bothered.\"",
+        "怒っています": "The driver was the angry one. The last page says 牛は車が来ても平気です: \"Cow is not bothered.\""
+      }
+    }
+  ],
+  "readings": {
+    "タクシー代": "タクシー{代|だい}",
+    "の分も": "の{分|ぶん}も"
+  }
+}
