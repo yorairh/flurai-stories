@@ -3051,6 +3051,391 @@
     "image": "01.jpg"
    },
    "credits": {
+    "illustration": "Mlungisi Dlamini, Ingrid Schechter",
+    "narration": "Yumi Okano",
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "translation": "Haruhi Iwaki"
+   },
+   "id": 129,
+   "jlpt": 5,
+   "license": "CC BY NC 3.0",
+   "mediaSha256": "b9d95bec0bc5965b432df48ea89731d714e08a3b77520ff2988a0b9488807320",
+   "mediaSize": 712263,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "I wake up and make fire.",
+     "image": "02.jpg",
+     "ruby": "{僕|ぼく}は{目|め}を{覚|さ}まして{火|ひ}をおこす。",
+     "segments": [
+      {
+       "text": "僕",
+       "word": 741
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "目",
+       "word": 654
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "覚まして",
+       "word": 1386
+      },
+      {
+       "text": "火",
+       "word": 1001
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "おこす",
+       "word": 1569120
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "僕は目を覚まして火をおこす。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "I boil some water.",
+     "image": "03.jpg",
+     "ruby": "お{湯|ゆ}を{沸|わ}かす。",
+     "segments": [
+      {
+       "text": "お湯",
+       "word": 1002510
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "沸かす",
+       "word": 1112
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "お湯を沸かす。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "I chop the firewood.",
+     "image": "04.jpg",
+     "ruby": "{薪|まき}を{割|わ}る。",
+     "segments": [
+      {
+       "text": "薪",
+       "word": 1365010
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "割る",
+       "word": 2583
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "薪を割る。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "I stir the pot.",
+     "image": "05.jpg",
+     "ruby": "{鍋|なべ}をかき{混|ま}ぜる。",
+     "segments": [
+      {
+       "text": "鍋",
+       "word": 3044
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "かき混ぜる",
+       "word": 1589980
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "鍋をかき混ぜる。"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "I sweep the floor.",
+     "image": "06.jpg",
+     "ruby": "{床|ゆか}を{掃|そう}{除|じ}する。",
+     "segments": [
+      {
+       "text": "床",
+       "word": 2496
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "掃除する",
+       "word": 358
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "床を掃除する。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "I wash the dishes.",
+     "image": "07.jpg",
+     "ruby": "お{皿|さら}を{洗|あら}う。",
+     "segments": [
+      {
+       "text": "お皿",
+       "word": 109
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "洗う",
+       "word": 39
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "お皿を洗う。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "Why do I work so hard... ... when my brother is busy playing?",
+     "image": "08.jpg",
+     "ruby": "{何|なん}で{僕|ぼく}は{一|いっ}{生|しょう}{懸|けん}{命|めい}{働|はたら}くんだろう。{弟|おとうと}は{遊|あそ}びに{夢|む}{中|ちゅう}だというのに。",
+     "segments": [
+      {
+       "text": "何で",
+       "word": 3055
+      },
+      {
+       "text": "僕",
+       "word": 741
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "一生懸命",
+       "word": 778
+      },
+      {
+       "text": "働く",
+       "word": 534
+      },
+      {
+       "text": "んだろう。"
+      },
+      {
+       "text": "弟",
+       "word": 118
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "遊び",
+       "word": 1132
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "夢中",
+       "word": 2421
+      },
+      {
+       "text": "だというのに。"
+      }
+     ],
+     "text": "何で僕は一生懸命働くんだろう。弟は遊びに夢中だというのに。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "火をおこします。",
+      "お皿を洗います。",
+      "弟と遊びます。"
+     ],
+     "optionsEn": [
+      "I make a fire.",
+      "I wash the dishes.",
+      "I play with my brother."
+     ],
+     "prompt": "「僕」は目を覚まして、はじめに何をしますか。",
+     "promptEn": "When \"I\" wake up, what do I do first?",
+     "ruby": {
+      "「僕」は目を覚まして、はじめに何をしますか。": "「{僕|ぼく}」は{目|め}を{覚|さ}まして、はじめに{何|なに}をしますか。",
+      "お皿を洗います。": "お{皿|さら}を{洗|あら}います。",
+      "弟と遊びます。": "{弟|おとうと}と{遊|あそ}びます。",
+      "火をおこします。": "{火|ひ}をおこします。"
+     },
+     "why": {
+      "お皿を洗います。": "Washing the dishes comes later; the first page says 目を覚まして火をおこす: \"I wake up and make a fire.\"",
+      "弟と遊びます。": "Only the brother plays; the first page says 目を覚まして火をおこす: \"I wake up and make a fire.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "薪",
+      "お皿",
+      "鍋"
+     ],
+     "optionsEn": [
+      "Firewood",
+      "The dishes",
+      "The pot"
+     ],
+     "prompt": "「僕」は何を割りますか。",
+     "promptEn": "What do \"I\" chop?",
+     "ruby": {
+      "「僕」は何を割りますか。": "「{僕|ぼく}」は{何|なに}を{割|わ}りますか。",
+      "お皿": "お{皿|さら}",
+      "薪": "{薪|まき}",
+      "鍋": "{鍋|なべ}"
+     },
+     "why": {
+      "お皿": "The dishes are washed (お皿を洗う), not broken; the page says 薪を割る: \"I chop the firewood.\"",
+      "鍋": "The pot is stirred (鍋をかき混ぜる); the page says 薪を割る: \"I chop the firewood.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "かき混ぜます。",
+      "洗います。",
+      "割ります。"
+     ],
+     "optionsEn": [
+      "I stir it.",
+      "I wash it.",
+      "I chop it."
+     ],
+     "prompt": "「僕」は鍋をどうしますか。",
+     "promptEn": "What do \"I\" do with the pot?",
+     "ruby": {
+      "「僕」は鍋をどうしますか。": "「{僕|ぼく}」は{鍋|なべ}をどうしますか。",
+      "かき混ぜます。": "かき{混|ま}ぜます。",
+      "割ります。": "{割|わ}ります。",
+      "洗います。": "{洗|あら}います。"
+     },
+     "why": {
+      "割ります。": "The firewood is what gets chopped; the page says 鍋をかき混ぜる: \"I stir the pot.\"",
+      "洗います。": "The dishes are what get washed; the page says 鍋をかき混ぜる: \"I stir the pot.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "お皿",
+      "床",
+      "弟"
+     ],
+     "optionsEn": [
+      "The dishes",
+      "The floor",
+      "My brother"
+     ],
+     "prompt": "「僕」は何を洗いますか。",
+     "promptEn": "What do \"I\" wash?",
+     "ruby": {
+      "「僕」は何を洗いますか。": "「{僕|ぼく}」は{何|なに}を{洗|あら}いますか。",
+      "お皿": "お{皿|さら}",
+      "床": "{床|ゆか}",
+      "弟": "{弟|おとうと}"
+     },
+     "why": {
+      "床": "The floor is swept (床を掃除する); the page says お皿を洗う: \"I wash the dishes.\"",
+      "弟": "The brother is playing; the page says お皿を洗う: \"I wash the dishes.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "遊んでいます。",
+      "働いています。",
+      "お湯を沸かしています。"
+     ],
+     "optionsEn": [
+      "He is playing.",
+      "He is working.",
+      "He is boiling water."
+     ],
+     "prompt": "弟は何をしていますか。",
+     "promptEn": "What is the little brother doing?",
+     "ruby": {
+      "お湯を沸かしています。": "お{湯|ゆ}を{沸|わ}かしています。",
+      "働いています。": "{働|はたら}いています。",
+      "弟は何をしていますか。": "{弟|おとうと}は{何|なに}をしていますか。",
+      "遊んでいます。": "{遊|あそ}んでいます。"
+     },
+     "why": {
+      "お湯を沸かしています。": "\"I\" boil the water (お湯を沸かす); the brother is 遊びに夢中, \"busy playing.\"",
+      "働いています。": "The last page says 弟は遊びに夢中: \"my brother is busy playing.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "はい、一生懸命働きます。",
+      "いいえ、遊びに夢中です。"
+     ],
+     "optionsEn": [
+      "Yes, I work very hard.",
+      "No, I'm busy playing."
+     ],
+     "prompt": "「僕」はよく働きますか。",
+     "promptEn": "Do \"I\" work hard?",
+     "ruby": {
+      "「僕」はよく働きますか。": "「{僕|ぼく}」はよく{働|はたら}きますか。",
+      "いいえ、遊びに夢中です。": "いいえ、{遊|あそ}びに{夢|む}{中|ちゅう}です。",
+      "はい、一生懸命働きます。": "はい、{一|いっ}{生|しょう}{懸|けん}{命|めい}{働|はたら}きます。"
+     },
+     "why": {
+      "いいえ、遊びに夢中です。": "That is the brother; \"I\" ask 何で僕は一生懸命働くんだろう: \"why do I work so hard?\""
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0129",
+   "title": "働かない弟",
+   "titleEn": "Lazy Little Brother",
+   "titleRuby": "{働|はたら}かない{弟|おとうと}"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
     "illustration": "Magriet Brink",
     "narration": "Yumi Okano",
     "text": "Winny Asara",

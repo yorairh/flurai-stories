@@ -1,0 +1,307 @@
+{
+  "id": 129,
+  "title": "働かない弟",
+  "titleEn": "Lazy Little Brother",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0129",
+  "license": "CC BY NC 3.0",
+  "credits": {
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "illustration": "Mlungisi Dlamini, Ingrid Schechter",
+    "translation": "Haruhi Iwaki",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "僕は目を覚まして火をおこす。",
+      "en": "I wake up and make fire.",
+      "words": [
+        [
+          "僕",
+          "僕"
+        ],
+        "は",
+        [
+          "目",
+          "目"
+        ],
+        "を",
+        [
+          "覚まして",
+          "覚ます"
+        ],
+        [
+          "火",
+          "火"
+        ],
+        "を",
+        [
+          "おこす",
+          "熾す"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "お湯を沸かす。",
+      "en": "I boil some water.",
+      "words": [
+        [
+          "お湯",
+          "お湯"
+        ],
+        "を",
+        [
+          "沸かす",
+          "沸かす"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "薪を割る。",
+      "en": "I chop the firewood.",
+      "words": [
+        [
+          "薪",
+          "薪"
+        ],
+        "を",
+        [
+          "割る",
+          "割る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "鍋をかき混ぜる。",
+      "en": "I stir the pot.",
+      "words": [
+        [
+          "鍋",
+          "鍋"
+        ],
+        "を",
+        [
+          "かき混ぜる",
+          "かき混ぜる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "床を掃除する。",
+      "en": "I sweep the floor.",
+      "words": [
+        [
+          "床",
+          "床"
+        ],
+        "を",
+        [
+          "掃除する",
+          "掃除"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "お皿を洗う。",
+      "en": "I wash the dishes.",
+      "words": [
+        [
+          "お皿",
+          "お皿"
+        ],
+        "を",
+        [
+          "洗う",
+          "洗う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "何で僕は一生懸命働くんだろう。弟は遊びに夢中だというのに。",
+      "en": "Why do I work so hard... ... when my brother is busy playing?",
+      "words": [
+        [
+          "何で",
+          "何で"
+        ],
+        [
+          "僕",
+          "僕"
+        ],
+        "は",
+        [
+          "一生懸命",
+          "一生懸命"
+        ],
+        [
+          "働く",
+          "働く"
+        ],
+        "んだろう。",
+        [
+          "弟",
+          "弟"
+        ],
+        "は",
+        [
+          "遊び",
+          "遊び"
+        ],
+        "に",
+        [
+          "夢中",
+          "夢中"
+        ],
+        "だというのに。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "「僕」は目を覚まして、はじめに何をしますか。",
+      "promptEn": "When \"I\" wake up, what do I do first?",
+      "options": [
+        "火をおこします。",
+        "お皿を洗います。",
+        "弟と遊びます。"
+      ],
+      "optionsEn": [
+        "I make a fire.",
+        "I wash the dishes.",
+        "I play with my brother."
+      ],
+      "answer": 0,
+      "why": {
+        "お皿を洗います。": "Washing the dishes comes later; the first page says 目を覚まして火をおこす: \"I wake up and make a fire.\"",
+        "弟と遊びます。": "Only the brother plays; the first page says 目を覚まして火をおこす: \"I wake up and make a fire.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "「僕」は何を割りますか。",
+      "promptEn": "What do \"I\" chop?",
+      "options": [
+        "薪",
+        "お皿",
+        "鍋"
+      ],
+      "optionsEn": [
+        "Firewood",
+        "The dishes",
+        "The pot"
+      ],
+      "answer": 0,
+      "why": {
+        "お皿": "The dishes are washed (お皿を洗う), not broken; the page says 薪を割る: \"I chop the firewood.\"",
+        "鍋": "The pot is stirred (鍋をかき混ぜる); the page says 薪を割る: \"I chop the firewood.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "「僕」は鍋をどうしますか。",
+      "promptEn": "What do \"I\" do with the pot?",
+      "options": [
+        "かき混ぜます。",
+        "洗います。",
+        "割ります。"
+      ],
+      "optionsEn": [
+        "I stir it.",
+        "I wash it.",
+        "I chop it."
+      ],
+      "answer": 0,
+      "why": {
+        "洗います。": "The dishes are what get washed; the page says 鍋をかき混ぜる: \"I stir the pot.\"",
+        "割ります。": "The firewood is what gets chopped; the page says 鍋をかき混ぜる: \"I stir the pot.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "「僕」は何を洗いますか。",
+      "promptEn": "What do \"I\" wash?",
+      "options": [
+        "お皿",
+        "床",
+        "弟"
+      ],
+      "optionsEn": [
+        "The dishes",
+        "The floor",
+        "My brother"
+      ],
+      "answer": 0,
+      "why": {
+        "床": "The floor is swept (床を掃除する); the page says お皿を洗う: \"I wash the dishes.\"",
+        "弟": "The brother is playing; the page says お皿を洗う: \"I wash the dishes.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "弟は何をしていますか。",
+      "promptEn": "What is the little brother doing?",
+      "options": [
+        "遊んでいます。",
+        "働いています。",
+        "お湯を沸かしています。"
+      ],
+      "optionsEn": [
+        "He is playing.",
+        "He is working.",
+        "He is boiling water."
+      ],
+      "answer": 0,
+      "why": {
+        "働いています。": "The last page says 弟は遊びに夢中: \"my brother is busy playing.\"",
+        "お湯を沸かしています。": "\"I\" boil the water (お湯を沸かす); the brother is 遊びに夢中, \"busy playing.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "「僕」はよく働きますか。",
+      "promptEn": "Do \"I\" work hard?",
+      "options": [
+        "はい、一生懸命働きます。",
+        "いいえ、遊びに夢中です。"
+      ],
+      "optionsEn": [
+        "Yes, I work very hard.",
+        "No, I'm busy playing."
+      ],
+      "answer": 0,
+      "why": {
+        "いいえ、遊びに夢中です。": "That is the brother; \"I\" ask 何で僕は一生懸命働くんだろう: \"why do I work so hard?\""
+      }
+    }
+  ],
+  "readings": {
+    "薪": "{薪|まき}",
+    "床": "{床|ゆか}",
+    "何で": "{何|なん}で"
+  }
+}
