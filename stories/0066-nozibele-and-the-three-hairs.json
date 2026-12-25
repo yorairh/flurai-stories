@@ -1,0 +1,1257 @@
+{
+  "id": 66,
+  "title": "ノジベレと三本の髪の毛",
+  "titleEn": "Nozibele and the three hairs",
+  "jlpt": 4,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0066",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Tessa Welch",
+    "illustration": "Wiehan de Jager",
+    "translation": "Masato Tanaka",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "むかしむかし、三人の女の子が薪を集めに出かけました。",
+      "en": "A long time ago, three girls went out to collect wood.",
+      "words": [
+        [
+          "むかしむかし",
+          "昔々"
+        ],
+        "、",
+        [
+          "三人",
+          "三人"
+        ],
+        "の",
+        [
+          "女の子",
+          "女の子"
+        ],
+        "が",
+        [
+          "薪",
+          "薪"
+        ],
+        "を",
+        [
+          "集め",
+          "集める"
+        ],
+        "に",
+        [
+          "出かけました",
+          "出かける"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "その日はとても暑く、三人は川へ泳ぎに行きました。三人は水遊びをしたり水の中を泳いだりしました。",
+      "en": "It was a hot day so they went down to the river to swim. They played and splashed and swam in the water.",
+      "words": [
+        "その",
+        [
+          "日",
+          "日"
+        ],
+        "は",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "暑く",
+          "暑い"
+        ],
+        "、",
+        [
+          "三人",
+          "三人"
+        ],
+        "は",
+        [
+          "川",
+          "川"
+        ],
+        "へ",
+        [
+          "泳ぎ",
+          "泳ぐ"
+        ],
+        "に",
+        [
+          "行きました",
+          "行く"
+        ],
+        "。",
+        [
+          "三人",
+          "三人"
+        ],
+        "は",
+        [
+          "水遊び",
+          "水遊び"
+        ],
+        "をしたり",
+        [
+          "水",
+          "水"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "を",
+        [
+          "泳いだり",
+          "泳ぐ"
+        ],
+        "しました。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "突然、三人はおそい時間になっていることに気がつき、急いで村に帰ろうとしました。",
+      "en": "Suddenly, they realised that it was late. They hurried back to the village.",
+      "words": [
+        [
+          "突然",
+          "突然"
+        ],
+        "、",
+        [
+          "三人",
+          "三人"
+        ],
+        "は",
+        [
+          "おそい",
+          "遅い"
+        ],
+        [
+          "時間",
+          "時間"
+        ],
+        "に",
+        [
+          "なっている",
+          "なる"
+        ],
+        "ことに",
+        [
+          "気がつき",
+          "気がつく"
+        ],
+        "、",
+        [
+          "急いで",
+          "急ぐ"
+        ],
+        [
+          "村",
+          "村"
+        ],
+        "に",
+        [
+          "帰ろう",
+          "帰る"
+        ],
+        "としました。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "村の近くまで来たところで、ノジベレが首元に手を当てました。ノジベレはネックレスを忘れてきてしまったのです。「お願い、一緒に戻って！」と彼女は二人に頼みました。しかし二人はもう時間がおそすぎると言いました。",
+      "en": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! \"Please come back with me!\" she begged her friends. But her friends said it was too late.",
+      "words": [
+        [
+          "村",
+          "村"
+        ],
+        "の",
+        [
+          "近く",
+          "近く"
+        ],
+        "まで",
+        [
+          "来た",
+          "来る"
+        ],
+        "ところで、ノジベレが",
+        [
+          "首元",
+          "首元"
+        ],
+        "に",
+        [
+          "手",
+          "手"
+        ],
+        "を",
+        [
+          "当てました",
+          "当てる"
+        ],
+        "。ノジベレは",
+        [
+          "ネックレス",
+          "ネックレス"
+        ],
+        "を",
+        [
+          "忘れてきてしまった",
+          "忘れる"
+        ],
+        "のです。「",
+        [
+          "お願い",
+          "お願い"
+        ],
+        "、",
+        [
+          "一緒に",
+          "一緒に"
+        ],
+        [
+          "戻って",
+          "戻る"
+        ],
+        "！」と",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "は",
+        [
+          "二人",
+          "二人"
+        ],
+        "に",
+        [
+          "頼みました",
+          "頼む"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        [
+          "二人",
+          "二人"
+        ],
+        "は",
+        [
+          "もう",
+          "もう"
+        ],
+        [
+          "時間",
+          "時間"
+        ],
+        "が",
+        [
+          "おそすぎる",
+          "遅い"
+        ],
+        "と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "ノジベレは一人で川に戻ることにしました。ノジベレはネックレスを見つけると村に急ぎました。しかし、彼女は夜道で迷ってしまったのです。",
+      "en": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark.",
+      "words": [
+        "ノジベレは",
+        [
+          "一人で",
+          "一人で"
+        ],
+        [
+          "川",
+          "川"
+        ],
+        "に",
+        [
+          "戻る",
+          "戻る"
+        ],
+        "ことにしました。ノジベレは",
+        [
+          "ネックレス",
+          "ネックレス"
+        ],
+        "を",
+        [
+          "見つける",
+          "見つける"
+        ],
+        "と",
+        [
+          "村",
+          "村"
+        ],
+        "に",
+        [
+          "急ぎました",
+          "急ぐ"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        "、",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "は",
+        [
+          "夜道",
+          "夜道"
+        ],
+        "で",
+        [
+          "迷ってしまった",
+          "迷う"
+        ],
+        "のです。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "遠くに小屋の光が見えました。ノジベレは急いでそこへ向かい、扉をたたきました。",
+      "en": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door.",
+      "words": [
+        [
+          "遠く",
+          "遠く"
+        ],
+        "に",
+        [
+          "小屋",
+          "小屋"
+        ],
+        "の",
+        [
+          "光",
+          "光"
+        ],
+        "が",
+        [
+          "見えました",
+          "見える"
+        ],
+        "。ノジベレは",
+        [
+          "急いで",
+          "急ぐ"
+        ],
+        [
+          "そこ",
+          "そこ"
+        ],
+        "へ",
+        [
+          "向かい",
+          "向かう"
+        ],
+        "、",
+        [
+          "扉",
+          "扉"
+        ],
+        "を",
+        [
+          "たたきました",
+          "叩く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "驚いたことに、犬が扉を開けて、「何がほしいんだい？」と言いました。「迷ってしまったので寝る場所がほしいのです」と彼女が答えると、犬は「入りなさい。入らないとかみつくよ！」と言いました。",
+      "en": "To her surprise, a dog opened the door and said, \"What do you want?\" \"I'm lost and I need a place to sleep,\" said Nozibele. \"Come in, or I'll bite you!\" said the dog. So Nozibele went in.",
+      "words": [
+        [
+          "驚いた",
+          "驚く"
+        ],
+        "ことに、",
+        [
+          "犬",
+          "犬"
+        ],
+        "が",
+        [
+          "扉",
+          "扉"
+        ],
+        "を",
+        [
+          "開けて",
+          "開ける"
+        ],
+        "、「",
+        [
+          "何",
+          "何"
+        ],
+        "が",
+        [
+          "ほしい",
+          "欲しい"
+        ],
+        "んだい？」と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。「",
+        [
+          "迷ってしまった",
+          "迷う"
+        ],
+        "ので",
+        [
+          "寝る",
+          "寝る"
+        ],
+        [
+          "場所",
+          "場所"
+        ],
+        "が",
+        [
+          "ほしい",
+          "欲しい"
+        ],
+        "のです」と",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "が",
+        [
+          "答える",
+          "答える"
+        ],
+        "と、",
+        [
+          "犬",
+          "犬"
+        ],
+        "は「",
+        [
+          "入りなさい",
+          "入る"
+        ],
+        "。",
+        [
+          "入らない",
+          "入る"
+        ],
+        "と",
+        [
+          "かみつく",
+          "噛み付く"
+        ],
+        "よ！」と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "中に入ると、犬が「何か作ってくれ」といいましたが、ノジベレは「犬にごはんを作ったことなんかないわよ」とこたえました。すると犬は「作らないとかみつくよ！」というので、ノジベレはごはんを作りました。",
+      "en": "Then the dog said, \"Cook for me!\" \"But I've never cooked for a dog before,\" she answered. \"Cook, or I'll bite you!\" said the dog. So Nozibele cooked some food for the dog.",
+      "words": [
+        [
+          "中",
+          "中"
+        ],
+        "に",
+        [
+          "入る",
+          "入る"
+        ],
+        "と、",
+        [
+          "犬",
+          "犬"
+        ],
+        "が「",
+        [
+          "何か",
+          "何か"
+        ],
+        [
+          "作って",
+          "作る"
+        ],
+        "くれ」と",
+        [
+          "いいました",
+          "言う"
+        ],
+        "が、ノジベレは「",
+        [
+          "犬",
+          "犬"
+        ],
+        "に",
+        [
+          "ごはん",
+          "ご飯"
+        ],
+        "を",
+        [
+          "作った",
+          "作る"
+        ],
+        "ことなんかないわよ」と",
+        [
+          "こたえました",
+          "答える"
+        ],
+        "。",
+        [
+          "すると",
+          "すると"
+        ],
+        [
+          "犬",
+          "犬"
+        ],
+        "は「",
+        [
+          "作らない",
+          "作る"
+        ],
+        "と",
+        [
+          "かみつく",
+          "噛み付く"
+        ],
+        "よ！」と",
+        [
+          "いう",
+          "言う"
+        ],
+        "ので、ノジベレは",
+        [
+          "ごはん",
+          "ご飯"
+        ],
+        "を",
+        [
+          "作りました",
+          "作る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "10.jpg",
+      "audio": "10.mp3",
+      "text": "そして、犬は「おれのベッドを整えろ」と言いました。ノジベレが「犬のベッドを整えたことなんかないわ」と答えると、「やらないとかみつくよ！」というので、ノジベレはベッドを整えました。",
+      "en": "Then the dog said, \"Make the bed for me!\" Nozibele answered, \"I've never made a bed for a dog.\" \"Make the bed, or I'll bite you!\" the dog said. So Nozibele made the bed.",
+      "words": [
+        [
+          "そして",
+          "そして"
+        ],
+        "、",
+        [
+          "犬",
+          "犬"
+        ],
+        "は「",
+        [
+          "おれ",
+          "俺"
+        ],
+        "の",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "を",
+        [
+          "整えろ",
+          "整える"
+        ],
+        "」と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。ノジベレが「",
+        [
+          "犬",
+          "犬"
+        ],
+        "の",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "を",
+        [
+          "整えた",
+          "整える"
+        ],
+        "ことなんかないわ」と",
+        [
+          "答える",
+          "答える"
+        ],
+        "と、「",
+        [
+          "やらない",
+          "やる"
+        ],
+        "と",
+        [
+          "かみつく",
+          "噛み付く"
+        ],
+        "よ！」と",
+        [
+          "いう",
+          "言う"
+        ],
+        "ので、ノジベレは",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "を",
+        [
+          "整えました",
+          "整える"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "audio": "11.mp3",
+      "text": "ノジベレは毎日犬のために料理やそうじ、せんたくをしました。そして、ある日犬がこう言いました。「今日は友達のところに行かなきゃいけないんだ。帰ってくる前にそうじやせんたくをして、何か作っておくんだよ。」",
+      "en": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, \"Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.\"",
+      "words": [
+        "ノジベレは",
+        [
+          "毎日",
+          "毎日"
+        ],
+        [
+          "犬",
+          "犬"
+        ],
+        "の",
+        [
+          "ために",
+          "ため"
+        ],
+        [
+          "料理",
+          "料理"
+        ],
+        "や",
+        [
+          "そうじ",
+          "掃除"
+        ],
+        "、",
+        [
+          "せんたく",
+          "洗濯"
+        ],
+        "をしました。",
+        [
+          "そして",
+          "そして"
+        ],
+        "、",
+        [
+          "ある日",
+          "ある日"
+        ],
+        [
+          "犬",
+          "犬"
+        ],
+        "がこう",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。「",
+        [
+          "今日",
+          "今日"
+        ],
+        "は",
+        [
+          "友達",
+          "友達"
+        ],
+        "のところに",
+        [
+          "行かなきゃ",
+          "行く"
+        ],
+        "いけないんだ。",
+        [
+          "帰ってくる",
+          "帰る"
+        ],
+        [
+          "前",
+          "前"
+        ],
+        "に",
+        [
+          "そうじ",
+          "掃除"
+        ],
+        "や",
+        [
+          "せんたく",
+          "洗濯"
+        ],
+        "をして、",
+        [
+          "何か",
+          "何か"
+        ],
+        [
+          "作っておく",
+          "作る"
+        ],
+        "んだよ。」"
+      ]
+    },
+    {
+      "image": "12.jpg",
+      "audio": "12.mp3",
+      "text": "犬が出て行ってすぐに、彼女は自分のかみの毛を三本抜きました。一本をベッドの下に、一本を扉の後ろに、もう一本を囲いの中に置くと、できるだけ速く村へ向かって走りました。",
+      "en": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could.",
+      "words": [
+        [
+          "犬",
+          "犬"
+        ],
+        "が",
+        [
+          "出て行って",
+          "出て行く"
+        ],
+        [
+          "すぐに",
+          "すぐに"
+        ],
+        "、",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "は",
+        [
+          "自分",
+          "自分"
+        ],
+        "の",
+        [
+          "かみの毛",
+          "髪の毛"
+        ],
+        "を",
+        [
+          "三本",
+          "三本"
+        ],
+        [
+          "抜きました",
+          "抜く"
+        ],
+        "。",
+        [
+          "一本",
+          "一本"
+        ],
+        "を",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "の",
+        [
+          "下",
+          "下"
+        ],
+        "に、",
+        [
+          "一本",
+          "一本"
+        ],
+        "を",
+        [
+          "扉",
+          "扉"
+        ],
+        "の",
+        [
+          "後ろ",
+          "後ろ"
+        ],
+        "に、",
+        [
+          "もう",
+          "もう"
+        ],
+        [
+          "一本",
+          "一本"
+        ],
+        "を",
+        [
+          "囲い",
+          "囲い"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "に",
+        [
+          "置く",
+          "置く"
+        ],
+        "と、",
+        [
+          "できるだけ",
+          "できるだけ"
+        ],
+        [
+          "速く",
+          "速い"
+        ],
+        [
+          "村",
+          "村"
+        ],
+        "へ",
+        [
+          "向かって",
+          "向かう"
+        ],
+        [
+          "走りました",
+          "走る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "13.jpg",
+      "audio": "13.mp3",
+      "text": "犬は家に戻るとノジベレを探しました。「ノジベレ、どこにいるんだい！」と叫びました。すると、「ベッドの下にいるよ」と一本目のかみの毛が言いました。二本目が「扉の後ろにいるよ」と、三本目が「囲いの中にいるよ」と言いました。",
+      "en": "When the dog came back, he looked for Nozibele. \"Nozibele, where are you?\" he shouted. \"I'm here, under the bed,\" said the first hair. \"I'm here, behind the door,\" said the second hair. \"I'm here, in the kraal,\" said the third hair.",
+      "words": [
+        [
+          "犬",
+          "犬"
+        ],
+        "は",
+        [
+          "家",
+          "家"
+        ],
+        "に",
+        [
+          "戻る",
+          "戻る"
+        ],
+        "とノジベレを",
+        [
+          "探しました",
+          "探す"
+        ],
+        "。「ノジベレ、",
+        [
+          "どこ",
+          "どこ"
+        ],
+        "に",
+        [
+          "いる",
+          "いる"
+        ],
+        "んだい！」と",
+        [
+          "叫びました",
+          "叫ぶ"
+        ],
+        "。",
+        [
+          "すると",
+          "すると"
+        ],
+        "、「",
+        [
+          "ベッド",
+          "ベッド"
+        ],
+        "の",
+        [
+          "下",
+          "下"
+        ],
+        "に",
+        [
+          "いる",
+          "いる"
+        ],
+        "よ」と",
+        [
+          "一本",
+          "一本"
+        ],
+        "目の",
+        [
+          "かみの毛",
+          "髪の毛"
+        ],
+        "が",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。",
+        [
+          "二本",
+          "二本"
+        ],
+        "目が「",
+        [
+          "扉",
+          "扉"
+        ],
+        "の",
+        [
+          "後ろ",
+          "後ろ"
+        ],
+        "に",
+        [
+          "いる",
+          "いる"
+        ],
+        "よ」と、",
+        [
+          "三本",
+          "三本"
+        ],
+        "目が「",
+        [
+          "囲い",
+          "囲い"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "に",
+        [
+          "いる",
+          "いる"
+        ],
+        "よ」と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "14.jpg",
+      "audio": "14.mp3",
+      "text": "それから、犬はノジベレが自分をだましたことに気がつきました。犬は村に向かって走り続けましたが、村ではノジベレの兄弟が大きな棒を持って待っていました。犬はふり返って走りさっていき、それ以来現れることはありませんでした。",
+      "en": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele's brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since.",
+      "words": [
+        [
+          "それから",
+          "それから"
+        ],
+        "、",
+        [
+          "犬",
+          "犬"
+        ],
+        "はノジベレが",
+        [
+          "自分",
+          "自分"
+        ],
+        "を",
+        [
+          "だました",
+          "騙す"
+        ],
+        "ことに",
+        [
+          "気がつきました",
+          "気がつく"
+        ],
+        "。",
+        [
+          "犬",
+          "犬"
+        ],
+        "は",
+        [
+          "村",
+          "村"
+        ],
+        "に",
+        [
+          "向かって",
+          "向かう"
+        ],
+        [
+          "走り続けました",
+          "走る"
+        ],
+        "が、",
+        [
+          "村",
+          "村"
+        ],
+        "ではノジベレの",
+        [
+          "兄弟",
+          "兄弟"
+        ],
+        "が",
+        [
+          "大きな",
+          "大きな"
+        ],
+        [
+          "棒",
+          "棒"
+        ],
+        "を",
+        [
+          "持って",
+          "持つ"
+        ],
+        [
+          "待っていました",
+          "待つ"
+        ],
+        "。",
+        [
+          "犬",
+          "犬"
+        ],
+        "は",
+        [
+          "ふり返って",
+          "振り返る"
+        ],
+        [
+          "走りさって",
+          "走り去る"
+        ],
+        "いき、",
+        [
+          "それ以来",
+          "それ以来"
+        ],
+        [
+          "現れる",
+          "現れる"
+        ],
+        "ことはありませんでした。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "三人の女の子は、はじめに何をしに出かけましたか。",
+      "promptEn": "What did the three girls go out to do at first?",
+      "options": [
+        "薪を集めに出かけました。",
+        "犬を探しに出かけました。",
+        "友達に会いに出かけました。"
+      ],
+      "optionsEn": [
+        "They went out to collect firewood.",
+        "They went out to look for a dog.",
+        "They went out to see a friend."
+      ],
+      "answer": 0,
+      "why": {
+        "犬を探しに出かけました。": "Nobody looks for a dog. The first page says 薪を集めに出かけました: \"went out to collect firewood.\"",
+        "友達に会いに出かけました。": "It is the dog who later goes to see friends (友達のところに行かなきゃいけない), not the girls."
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "ノジベレはどうして川に戻りましたか。",
+      "promptEn": "Why did Nozibele go back to the river?",
+      "options": [
+        "ネックレスを忘れたから。",
+        "もっと泳ぎたかったから。",
+        "薪を忘れたから。"
+      ],
+      "optionsEn": [
+        "Because she forgot her necklace.",
+        "Because she wanted to swim more.",
+        "Because she forgot the firewood."
+      ],
+      "answer": 0,
+      "why": {
+        "もっと泳ぎたかったから。": "The girls had already finished swimming and were nearly home. She went back for something: ネックレスを忘れてきてしまった.",
+        "薪を忘れたから。": "What she left behind was her necklace: ネックレスを忘れてきてしまった, \"she had forgotten her necklace.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "小屋の扉を開けたのはだれですか。",
+      "promptEn": "Who opened the door of the hut?",
+      "options": [
+        "犬",
+        "ノジベレの兄弟",
+        "友達"
+      ],
+      "optionsEn": [
+        "A dog",
+        "Nozibele's brothers",
+        "A friend"
+      ],
+      "answer": 0,
+      "why": {
+        "ノジベレの兄弟": "Her brothers are in the village and appear only at the end. The page says 犬が扉を開けて: \"a dog opened the door.\"",
+        "友達": "Her friends did not come back with her. The page says 犬が扉を開けて: \"a dog opened the door.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "ノジベレは毎日、犬のために何をしましたか。",
+      "promptEn": "What did Nozibele do for the dog every day?",
+      "options": [
+        "料理やそうじをしました。",
+        "薪を集めました。",
+        "川で水遊びをしました。"
+      ],
+      "optionsEn": [
+        "She cooked and cleaned.",
+        "She collected firewood.",
+        "She played in the river."
+      ],
+      "answer": 0,
+      "why": {
+        "薪を集めました。": "She went to collect firewood with her friends, before she met the dog. For the dog she did 料理やそうじ、せんたく: cooking, cleaning and laundry.",
+        "川で水遊びをしました。": "She played in the river with her friends, before she met the dog. For the dog she did 料理やそうじ、せんたく: cooking, cleaning and laundry."
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "犬が出て行ったあと、ノジベレは何を置きましたか。",
+      "promptEn": "After the dog left, what did Nozibele put in three places?",
+      "options": [
+        "三本のかみの毛",
+        "ネックレス",
+        "大きな棒"
+      ],
+      "optionsEn": [
+        "Three hairs",
+        "Her necklace",
+        "A big stick"
+      ],
+      "answer": 0,
+      "why": {
+        "ネックレス": "She lost and found her necklace before she came to the hut. Here the page says かみの毛を三本抜きました: \"she pulled out three hairs.\"",
+        "大きな棒": "The big sticks belong to her brothers in the village. Here the page says かみの毛を三本抜きました: \"she pulled out three hairs.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "「ベッドの下にいるよ」と言ったのはだれですか。",
+      "promptEn": "Who said \"I'm under the bed\"?",
+      "options": [
+        "一本目のかみの毛",
+        "二本目のかみの毛",
+        "ノジベレ"
+      ],
+      "optionsEn": [
+        "The first hair",
+        "The second hair",
+        "Nozibele"
+      ],
+      "answer": 0,
+      "why": {
+        "二本目のかみの毛": "The second hair said 扉の後ろにいるよ: \"I'm behind the door.\"",
+        "ノジベレ": "Nozibele was already running to the village. The page says 一本目のかみの毛が言いました: \"the first hair said.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "おわりに、犬はどうなりましたか。",
+      "promptEn": "What happened to the dog in the end?",
+      "options": [
+        "走って、もう村に来ませんでした。",
+        "ノジベレと小屋に帰りました。",
+        "兄弟と友達になりました。"
+      ],
+      "optionsEn": [
+        "It ran away and never came to the village again.",
+        "It went back to the hut with Nozibele.",
+        "It became friends with the brothers."
+      ],
+      "answer": 0,
+      "why": {
+        "ノジベレと小屋に帰りました。": "Nozibele stayed safe in the village. The dog ran away alone: 犬はふり返って走りさっていき.",
+        "兄弟と友達になりました。": "The brothers were waiting with big sticks (大きな棒を持って待っていました), so the dog ran away."
+      }
+    }
+  ]
+}
