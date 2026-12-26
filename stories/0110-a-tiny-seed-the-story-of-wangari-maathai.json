@@ -1,0 +1,1436 @@
+{
+  "id": 110,
+  "title": "小さな種：ワンガリ・マータイの物語",
+  "titleEn": "A Tiny Seed: The Story of Wangari Maathai",
+  "jlpt": 3,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0110",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Nicola Rijsdijk",
+    "illustration": "Maya Marshak",
+    "translation": "Kei Fukumoto, Konomi Nakagawa, Sayaka Yamamoto, Saari Yoshida",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "東アフリカのケニヤ山の斜面にある村で、お母さんと畑仕事をしている女の子がいました。なまえはワンガリといいます。",
+      "en": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari.",
+      "words": [
+        [
+          "東アフリカ",
+          "東アフリカ"
+        ],
+        "の",
+        [
+          "ケニヤ",
+          "ケニア"
+        ],
+        [
+          "山",
+          "山"
+        ],
+        "の",
+        [
+          "斜面",
+          "斜面"
+        ],
+        "に",
+        [
+          "ある",
+          "ある"
+        ],
+        [
+          "村",
+          "村"
+        ],
+        "で、",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "と",
+        [
+          "畑",
+          "畑"
+        ],
+        [
+          "仕事",
+          "仕事"
+        ],
+        "をしている",
+        [
+          "女の子",
+          "女の子"
+        ],
+        "が",
+        [
+          "いました",
+          "いる"
+        ],
+        "。",
+        [
+          "なまえ",
+          "名前"
+        ],
+        "はワンガリと",
+        [
+          "いいます",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "ワンガリは、外にいるのが大好きでした。ワンガリは、おうちの野菜畑で、マチェテという山刀を使って土を柔らかくします。暖かい土壌に小さな種を植えました。",
+      "en": "Wangari loved being outside. In her family's food garden she broke up the soil with her machete. She pressed tiny seeds into the warm earth.",
+      "words": [
+        "ワンガリは、",
+        [
+          "外",
+          "外"
+        ],
+        "に",
+        [
+          "いる",
+          "いる"
+        ],
+        "のが",
+        [
+          "大好き",
+          "大好き"
+        ],
+        "でした。ワンガリは、",
+        [
+          "おうち",
+          "お家"
+        ],
+        "の",
+        [
+          "野菜畑",
+          "野菜畑"
+        ],
+        "で、",
+        [
+          "マチェテ",
+          "マチェテ"
+        ],
+        "という",
+        [
+          "山刀",
+          "山刀"
+        ],
+        "を",
+        [
+          "使って",
+          "使う"
+        ],
+        [
+          "土",
+          "土"
+        ],
+        "を",
+        [
+          "柔らかく",
+          "柔らかい"
+        ],
+        "します。",
+        [
+          "暖かい",
+          "暖かい"
+        ],
+        [
+          "土壌",
+          "土壌"
+        ],
+        "に",
+        [
+          "小さな",
+          "小さな"
+        ],
+        [
+          "種",
+          "種"
+        ],
+        "を",
+        [
+          "植えました",
+          "植える"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "ワンガリは、一日の中で夕焼け後の時間が一番好きでした。暗くなって、畑の野菜が見えなくなるとおうちに帰る時間です。狭い小道に沿って畑を通り、いくつか川を横切り家路につくのでした。",
+      "en": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went.",
+      "words": [
+        "ワンガリは、",
+        [
+          "一日",
+          "一日"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "で",
+        [
+          "夕焼け",
+          "夕焼け"
+        ],
+        "後の",
+        [
+          "時間",
+          "時間"
+        ],
+        "が",
+        [
+          "一番",
+          "一番"
+        ],
+        [
+          "好き",
+          "好き"
+        ],
+        "でした。",
+        [
+          "暗く",
+          "暗い"
+        ],
+        "なって、",
+        [
+          "畑",
+          "畑"
+        ],
+        "の",
+        [
+          "野菜",
+          "野菜"
+        ],
+        "が",
+        [
+          "見えなく",
+          "見える"
+        ],
+        "なると",
+        [
+          "おうち",
+          "お家"
+        ],
+        "に",
+        [
+          "帰る",
+          "帰る"
+        ],
+        [
+          "時間",
+          "時間"
+        ],
+        "です。",
+        [
+          "狭い",
+          "狭い"
+        ],
+        [
+          "小道",
+          "小道"
+        ],
+        "に",
+        [
+          "沿って",
+          "沿う"
+        ],
+        [
+          "畑",
+          "畑"
+        ],
+        "を",
+        [
+          "通り",
+          "通る"
+        ],
+        "、",
+        [
+          "いくつか",
+          "いくつか"
+        ],
+        [
+          "川",
+          "川"
+        ],
+        "を",
+        [
+          "横切り",
+          "横切る"
+        ],
+        [
+          "家路につく",
+          "家路につく"
+        ],
+        "のでした。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "ワンガリはかしこかったので、早く学校に行きたくて仕方ありませんでした。しかし、お父さんとお母さんはワンガリに学校に行かせたくありませんでした。ワンガリに、もっとおうちの手伝いをして欲しかったからです。それでも、ワンガリが７歳になった頃、お兄さんがお父さんとお母さんに、ワンガリが学校に行けるよう一生懸命頼んでくれたので、ついに学校に行けることになったのです。",
+      "en": "Wangari was a clever child and couldn't wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school.",
+      "words": [
+        "ワンガリは",
+        [
+          "かしこかった",
+          "賢い"
+        ],
+        "ので、",
+        [
+          "早く",
+          "早い"
+        ],
+        [
+          "学校",
+          "学校"
+        ],
+        "に",
+        [
+          "行きたくて",
+          "行く"
+        ],
+        [
+          "仕方ありません",
+          "仕方ない"
+        ],
+        "でした。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        "、",
+        [
+          "お父さん",
+          "お父さん"
+        ],
+        "と",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "はワンガリに",
+        [
+          "学校",
+          "学校"
+        ],
+        "に",
+        [
+          "行かせたくありません",
+          "行く"
+        ],
+        "でした。ワンガリに、",
+        [
+          "もっと",
+          "もっと"
+        ],
+        [
+          "おうち",
+          "お家"
+        ],
+        "の",
+        [
+          "手伝い",
+          "手伝い"
+        ],
+        "をして",
+        [
+          "欲しかった",
+          "欲しい"
+        ],
+        "からです。",
+        [
+          "それでも",
+          "それでも"
+        ],
+        "、ワンガリが",
+        [
+          "７歳",
+          "七歳"
+        ],
+        "になった",
+        [
+          "頃",
+          "頃"
+        ],
+        "、",
+        [
+          "お兄さん",
+          "お兄さん"
+        ],
+        "が",
+        [
+          "お父さん",
+          "お父さん"
+        ],
+        "と",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "に、ワンガリが",
+        [
+          "学校",
+          "学校"
+        ],
+        "に",
+        [
+          "行ける",
+          "行く"
+        ],
+        "よう",
+        [
+          "一生懸命",
+          "一生懸命"
+        ],
+        [
+          "頼んで",
+          "頼む"
+        ],
+        "くれたので、",
+        [
+          "ついに",
+          "ついに"
+        ],
+        [
+          "学校",
+          "学校"
+        ],
+        "に",
+        [
+          "行ける",
+          "行く"
+        ],
+        "ことになったのです。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "ワンガリは学ぶことが大好きでした！ワンガリはたくさんたくさん本を読んで勉強しました。学校で良い成績をおさめていたワンガリは、アメリカの大学に行けることになりました。ワンガリはとても喜びました！もっとたくさん世界のことについて学べるからです。",
+      "en": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world.",
+      "words": [
+        "ワンガリは",
+        [
+          "学ぶ",
+          "学ぶ"
+        ],
+        "ことが",
+        [
+          "大好き",
+          "大好き"
+        ],
+        "でした！ワンガリは",
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "本",
+          "本"
+        ],
+        "を",
+        [
+          "読んで",
+          "読む"
+        ],
+        [
+          "勉強",
+          "勉強"
+        ],
+        "しました。",
+        [
+          "学校",
+          "学校"
+        ],
+        "で",
+        [
+          "良い",
+          "良い"
+        ],
+        [
+          "成績",
+          "成績"
+        ],
+        "をおさめていたワンガリは、",
+        [
+          "アメリカ",
+          "アメリカ"
+        ],
+        "の",
+        [
+          "大学",
+          "大学"
+        ],
+        "に",
+        [
+          "行ける",
+          "行く"
+        ],
+        "ことになりました。ワンガリは",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "喜びました",
+          "喜ぶ"
+        ],
+        "！",
+        [
+          "もっと",
+          "もっと"
+        ],
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "世界",
+          "世界"
+        ],
+        "のことについて",
+        [
+          "学べる",
+          "学ぶ"
+        ],
+        "からです。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "アメリカの大学でワンガリは知らなかったことをたくさん学びました。植物についてや、その育て方も学びました。そして彼女は、自分がどうやって育ったかを思い出しました。ケニアのきれいな森にある木々の陰で、お兄ちゃんと遊んでいたことです。",
+      "en": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests.",
+      "words": [
+        [
+          "アメリカ",
+          "アメリカ"
+        ],
+        "の",
+        [
+          "大学",
+          "大学"
+        ],
+        "でワンガリは",
+        [
+          "知らなかった",
+          "知る"
+        ],
+        "ことを",
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "学びました",
+          "学ぶ"
+        ],
+        "。",
+        [
+          "植物",
+          "植物"
+        ],
+        "についてや、その",
+        [
+          "育て方",
+          "育て方"
+        ],
+        "も",
+        [
+          "学びました",
+          "学ぶ"
+        ],
+        "。",
+        [
+          "そして",
+          "そして"
+        ],
+        [
+          "彼女",
+          "彼女"
+        ],
+        "は、",
+        [
+          "自分",
+          "自分"
+        ],
+        "が",
+        [
+          "どうやって",
+          "どうやって"
+        ],
+        [
+          "育った",
+          "育つ"
+        ],
+        "かを",
+        [
+          "思い出しました",
+          "思い出す"
+        ],
+        "。",
+        [
+          "ケニア",
+          "ケニア"
+        ],
+        "の",
+        [
+          "きれいな",
+          "綺麗"
+        ],
+        [
+          "森",
+          "森"
+        ],
+        "に",
+        [
+          "ある",
+          "ある"
+        ],
+        [
+          "木々",
+          "木々"
+        ],
+        "の",
+        [
+          "陰",
+          "陰"
+        ],
+        "で、",
+        [
+          "お兄ちゃん",
+          "お兄ちゃん"
+        ],
+        "と",
+        [
+          "遊んでいた",
+          "遊ぶ"
+        ],
+        "ことです。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "アメリカの大学で学べば学ぶほど、ワンガリはいかに自分がケニアの人々を大切に思っているかを実感しました。ワンガリは、大好きなケニアの人たちに幸せで、自由でいてほしいと思うようになりました。学べば学ぶほど、アフリカにある自分の家のことを思い出しました。",
+      "en": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home.",
+      "words": [
+        [
+          "アメリカ",
+          "アメリカ"
+        ],
+        "の",
+        [
+          "大学",
+          "大学"
+        ],
+        "で",
+        [
+          "学べば",
+          "学ぶ"
+        ],
+        [
+          "学ぶ",
+          "学ぶ"
+        ],
+        "ほど、ワンガリは",
+        [
+          "いかに",
+          "いかに"
+        ],
+        [
+          "自分",
+          "自分"
+        ],
+        "が",
+        [
+          "ケニア",
+          "ケニア"
+        ],
+        "の",
+        [
+          "人々",
+          "人々"
+        ],
+        "を",
+        [
+          "大切",
+          "大切"
+        ],
+        "に",
+        [
+          "思っている",
+          "思う"
+        ],
+        "かを",
+        [
+          "実感",
+          "実感"
+        ],
+        "しました。ワンガリは、",
+        [
+          "大好きな",
+          "大好き"
+        ],
+        [
+          "ケニア",
+          "ケニア"
+        ],
+        "の",
+        [
+          "人たち",
+          "人たち"
+        ],
+        "に",
+        [
+          "幸せ",
+          "幸せ"
+        ],
+        "で、",
+        [
+          "自由",
+          "自由"
+        ],
+        "で",
+        [
+          "いてほしい",
+          "いる"
+        ],
+        "と",
+        [
+          "思う",
+          "思う"
+        ],
+        "ようになりました。",
+        [
+          "学べば",
+          "学ぶ"
+        ],
+        [
+          "学ぶ",
+          "学ぶ"
+        ],
+        "ほど、",
+        [
+          "アフリカ",
+          "アフリカ"
+        ],
+        "に",
+        [
+          "ある",
+          "ある"
+        ],
+        [
+          "自分",
+          "自分"
+        ],
+        "の",
+        [
+          "家",
+          "家"
+        ],
+        "のことを",
+        [
+          "思い出しました",
+          "思い出す"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "大学での勉強を終わると、ワンガリはケニアに戻って来ました。しかし故郷の環境は大きく変わっていました。巨大な農場があたり一面に広がり、女性たちは料理に使う火をおこすための木さえ手に入れることが出来ず、人々は貧しく子供たちはおなかをすかせていました。",
+      "en": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry.",
+      "words": [
+        [
+          "大学",
+          "大学"
+        ],
+        "での",
+        [
+          "勉強",
+          "勉強"
+        ],
+        "を",
+        [
+          "終わる",
+          "終わる"
+        ],
+        "と、ワンガリは",
+        [
+          "ケニア",
+          "ケニア"
+        ],
+        "に",
+        [
+          "戻って",
+          "戻る"
+        ],
+        [
+          "来ました",
+          "来る"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        [
+          "故郷",
+          "故郷"
+        ],
+        "の",
+        [
+          "環境",
+          "環境"
+        ],
+        "は",
+        [
+          "大きく",
+          "大きい"
+        ],
+        [
+          "変わっていました",
+          "変わる"
+        ],
+        "。",
+        [
+          "巨大",
+          "巨大"
+        ],
+        "な",
+        [
+          "農場",
+          "農場"
+        ],
+        "が",
+        [
+          "あたり一面",
+          "辺り一面"
+        ],
+        "に",
+        [
+          "広がり",
+          "広がる"
+        ],
+        "、",
+        [
+          "女性",
+          "女性"
+        ],
+        "たちは",
+        [
+          "料理",
+          "料理"
+        ],
+        "に",
+        [
+          "使う",
+          "使う"
+        ],
+        [
+          "火",
+          "火"
+        ],
+        "を",
+        [
+          "おこす",
+          "熾す"
+        ],
+        "ための",
+        [
+          "木",
+          "木"
+        ],
+        [
+          "さえ",
+          "さえ"
+        ],
+        [
+          "手に入れる",
+          "手に入れる"
+        ],
+        "ことが",
+        [
+          "出来ず",
+          "出来る"
+        ],
+        "、",
+        [
+          "人々",
+          "人々"
+        ],
+        "は",
+        [
+          "貧しく",
+          "貧しい"
+        ],
+        [
+          "子供たち",
+          "子供たち"
+        ],
+        "は",
+        [
+          "おなか",
+          "お腹"
+        ],
+        "を",
+        [
+          "すかせていました",
+          "空かせる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "10.jpg",
+      "audio": "10.mp3",
+      "text": "ワンガリはどうすればよいのかを知っていました。女性たちに種から木を育てる方法を教え、彼女たちは木を売り家族を養うお金を稼ぐことができました。女の人たちはとても喜びました。ワンガリは人々が自分に自信を持って、強くなれるよう、手助けをしました。",
+      "en": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong.",
+      "words": [
+        "ワンガリは",
+        [
+          "どう",
+          "どう"
+        ],
+        "すればよいのかを",
+        [
+          "知っていました",
+          "知る"
+        ],
+        "。",
+        [
+          "女性",
+          "女性"
+        ],
+        "たちに",
+        [
+          "種",
+          "種"
+        ],
+        "から",
+        [
+          "木",
+          "木"
+        ],
+        "を",
+        [
+          "育てる",
+          "育てる"
+        ],
+        [
+          "方法",
+          "方法"
+        ],
+        "を",
+        [
+          "教え",
+          "教える"
+        ],
+        "、",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "たちは",
+        [
+          "木",
+          "木"
+        ],
+        "を",
+        [
+          "売り",
+          "売る"
+        ],
+        [
+          "家族",
+          "家族"
+        ],
+        "を",
+        [
+          "養う",
+          "養う"
+        ],
+        [
+          "お金",
+          "お金"
+        ],
+        "を",
+        [
+          "稼ぐ",
+          "稼ぐ"
+        ],
+        "ことができました。",
+        [
+          "女の人",
+          "女の人"
+        ],
+        "たちは",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "喜びました",
+          "喜ぶ"
+        ],
+        "。ワンガリは",
+        [
+          "人々",
+          "人々"
+        ],
+        "が",
+        [
+          "自分",
+          "自分"
+        ],
+        "に",
+        [
+          "自信",
+          "自信"
+        ],
+        "を",
+        [
+          "持って",
+          "持つ"
+        ],
+        "、",
+        [
+          "強く",
+          "強い"
+        ],
+        "なれるよう、",
+        [
+          "手助け",
+          "手助け"
+        ],
+        "をしました。"
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "audio": "11.mp3",
+      "text": "時が過ぎて、種が木になり、新しい木が森に育ち、川の水が再び流れ始めました。ワンガリの教えはアフリカ中に広まり、今日では何百万もの木々がワンガリの種から育ちました。",
+      "en": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari's message spread across Africa. Today, millions of trees have grown from Wangari's seeds.",
+      "words": [
+        [
+          "時",
+          "時"
+        ],
+        "が",
+        [
+          "過ぎて",
+          "過ぎる"
+        ],
+        "、",
+        [
+          "種",
+          "種"
+        ],
+        "が",
+        [
+          "木",
+          "木"
+        ],
+        "になり、",
+        [
+          "新しい",
+          "新しい"
+        ],
+        [
+          "木",
+          "木"
+        ],
+        "が",
+        [
+          "森",
+          "森"
+        ],
+        "に",
+        [
+          "育ち",
+          "育つ"
+        ],
+        "、",
+        [
+          "川",
+          "川"
+        ],
+        "の",
+        [
+          "水",
+          "水"
+        ],
+        "が",
+        [
+          "再び",
+          "再び"
+        ],
+        [
+          "流れ",
+          "流れる"
+        ],
+        [
+          "始めました",
+          "始める"
+        ],
+        "。ワンガリの",
+        [
+          "教え",
+          "教え"
+        ],
+        "は",
+        [
+          "アフリカ",
+          "アフリカ"
+        ],
+        "中に",
+        [
+          "広まり",
+          "広まる"
+        ],
+        "、",
+        [
+          "今日",
+          "こんにち"
+        ],
+        "では",
+        [
+          "何百",
+          "何百"
+        ],
+        [
+          "万",
+          "万"
+        ],
+        "もの",
+        [
+          "木々",
+          "木々"
+        ],
+        "がワンガリの",
+        [
+          "種",
+          "種"
+        ],
+        "から",
+        [
+          "育ちました",
+          "育つ"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "12.jpg",
+      "audio": "12.mp3",
+      "text": "ワンガリは一生懸命働きました。世界中の人々が彼女に注目して、彼女に有名な賞を授けました。それは、ノーベル平和賞という賞です。ワンガリは、アフリカの女性で初めてノーベル賞をもらうことができたのです。",
+      "en": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it.",
+      "words": [
+        "ワンガリは",
+        [
+          "一生懸命",
+          "一生懸命"
+        ],
+        [
+          "働きました",
+          "働く"
+        ],
+        "。",
+        [
+          "世界中",
+          "世界中"
+        ],
+        "の",
+        [
+          "人々",
+          "人々"
+        ],
+        "が",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "に",
+        [
+          "注目",
+          "注目"
+        ],
+        "して、",
+        [
+          "彼女",
+          "彼女"
+        ],
+        "に",
+        [
+          "有名",
+          "有名"
+        ],
+        "な",
+        [
+          "賞",
+          "賞"
+        ],
+        "を",
+        [
+          "授けました",
+          "授ける"
+        ],
+        "。それは、",
+        [
+          "ノーベル平和賞",
+          "ノーベル平和賞"
+        ],
+        "という",
+        [
+          "賞",
+          "賞"
+        ],
+        "です。ワンガリは、",
+        [
+          "アフリカ",
+          "アフリカ"
+        ],
+        "の",
+        [
+          "女性",
+          "女性"
+        ],
+        "で",
+        [
+          "初めて",
+          "初めて"
+        ],
+        [
+          "ノーベル賞",
+          "ノーベル賞"
+        ],
+        "を",
+        [
+          "もらう",
+          "もらう"
+        ],
+        "ことができたのです。"
+      ]
+    },
+    {
+      "image": "13.jpg",
+      "audio": "13.mp3",
+      "text": "ワンガリは、２０１１年に亡くなりました。しかし、美しい木々を見れば、今でも私たちはワンガリのことを思い出すことができます。",
+      "en": "Wangari died in 2011, but we can think of her every time we see a beautiful tree.",
+      "words": [
+        "ワンガリは、２０１１年に",
+        [
+          "亡くなりました",
+          "亡くなる"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        "、",
+        [
+          "美しい",
+          "美しい"
+        ],
+        [
+          "木々",
+          "木々"
+        ],
+        "を",
+        [
+          "見れば",
+          "見る"
+        ],
+        "、",
+        [
+          "今でも",
+          "今でも"
+        ],
+        [
+          "私たち",
+          "私たち"
+        ],
+        "はワンガリのことを",
+        [
+          "思い出す",
+          "思い出す"
+        ],
+        "ことができます。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "子供の頃、ワンガリは何が好きでしたか。",
+      "promptEn": "What did Wangari like as a child?",
+      "options": [
+        "外にいること",
+        "料理をすること",
+        "川で泳ぐこと"
+      ],
+      "optionsEn": [
+        "Being outside",
+        "Cooking",
+        "Swimming in the river"
+      ],
+      "answer": 0,
+      "why": {
+        "料理をすること": "Cooking comes up only later, when the women have no wood for their fires. About Wangari the page says 外にいるのが大好きでした: \"she loved being outside.\"",
+        "川で泳ぐこと": "She only crossed rivers on her way home (川を横切り). The page says 外にいるのが大好きでした: \"she loved being outside.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "お父さんとお母さんは、どうしてワンガリを学校に行かせたくありませんでしたか。",
+      "promptEn": "Why didn't Wangari's father and mother want to send her to school?",
+      "options": [
+        "おうちの手伝いをして欲しかったから。",
+        "学校がとても遠かったから。",
+        "ワンガリが勉強を好きではなかったから。"
+      ],
+      "optionsEn": [
+        "Because they wanted her to help at home.",
+        "Because the school was very far away.",
+        "Because Wangari didn't like studying."
+      ],
+      "answer": 0,
+      "why": {
+        "学校がとても遠かったから。": "The story never says how far away the school was. The reason is もっとおうちの手伝いをして欲しかったから: \"they wanted her to help more at home.\"",
+        "ワンガリが勉強を好きではなかったから。": "She couldn't wait to go: 早く学校に行きたくて仕方ありませんでした. It was her parents who wanted her at home."
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "ワンガリが学校に行けるよう頼んでくれたのはだれですか。",
+      "promptEn": "Who asked for Wangari to be allowed to go to school?",
+      "options": [
+        "お兄さん",
+        "お母さん",
+        "村の女の人たち"
+      ],
+      "optionsEn": [
+        "Her older brother",
+        "Her mother",
+        "The women of the village"
+      ],
+      "answer": 0,
+      "why": {
+        "お母さん": "Her mother was one of the people who had to be asked: お兄さんがお父さんとお母さんに…頼んでくれた.",
+        "村の女の人たち": "The women appear later, when Wangari teaches them to grow trees. The page says お兄さんが…一生懸命頼んでくれた: \"her older brother asked as hard as he could.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "ワンガリはアメリカの大学で何について学びましたか。",
+      "promptEn": "What did Wangari learn about at the American university?",
+      "options": [
+        "植物とその育て方",
+        "料理の作り方",
+        "お金の稼ぎ方"
+      ],
+      "optionsEn": [
+        "Plants and how to grow them",
+        "How to cook",
+        "How to earn money"
+      ],
+      "answer": 0,
+      "why": {
+        "料理の作り方": "The story does not mention cooking classes. The page says 植物についてや、その育て方も学びました: \"she also learned about plants and how to grow them.\"",
+        "お金の稼ぎ方": "It was the women in Kenya who earned money later, by selling trees. The page says 植物についてや、その育て方も学びました."
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "ワンガリが戻って来たとき、ケニアはどうなっていましたか。",
+      "promptEn": "What was Kenya like when Wangari came back?",
+      "options": [
+        "大きな農場が広がり、人々は貧しくなっていました。",
+        "森が大きくなり、人々は幸せになっていました。",
+        "何も変わっていませんでした。"
+      ],
+      "optionsEn": [
+        "Large farms had spread, and the people had become poor.",
+        "The forests had grown, and the people were happy.",
+        "Nothing had changed."
+      ],
+      "answer": 0,
+      "why": {
+        "森が大きくなり、人々は幸せになっていました。": "New forests grew only after Wangari taught the women. When she came back, 人々は貧しく子供たちはおなかをすかせていました: \"the people were poor and the children were hungry.\"",
+        "何も変わっていませんでした。": "The page says 環境は大きく変わっていました: \"the environment had changed greatly.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ワンガリは女性たちに何を教えましたか。",
+      "promptEn": "What did Wangari teach the women?",
+      "options": [
+        "種から木を育てる方法",
+        "火をおこす方法",
+        "野菜を売る方法"
+      ],
+      "optionsEn": [
+        "How to grow trees from seeds",
+        "How to make a fire",
+        "How to sell vegetables"
+      ],
+      "answer": 0,
+      "why": {
+        "火をおこす方法": "The women could not make fires because they had no wood, not because they didn't know how. She taught them 種から木を育てる方法: \"how to grow trees from seeds.\"",
+        "野菜を売る方法": "What the women sold was trees (木を売り), not vegetables. She taught them 種から木を育てる方法: \"how to grow trees from seeds.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "ワンガリはどうして有名な賞をもらいましたか。",
+      "promptEn": "Why was Wangari given a famous prize?",
+      "options": [
+        "木を育てる教えを広め、一生懸命働いたから。",
+        "学校で一番良い成績だったから。",
+        "アメリカに大学を作ったから。"
+      ],
+      "optionsEn": [
+        "Because she worked hard and spread the message of growing trees.",
+        "Because she had the best grades at school.",
+        "Because she founded a university in America."
+      ],
+      "answer": 0,
+      "why": {
+        "学校で一番良い成績だったから。": "Good grades took her to a university in America (アメリカの大学に行けることになりました). The prize came after 一生懸命働きました: \"she worked hard.\"",
+        "アメリカに大学を作ったから。": "She studied at a university in America; she didn't found one. The prize came after her work with trees spread across Africa (教えはアフリカ中に広まり)."
+      }
+    }
+  ],
+  "readings": {
+    "外にいる": "{外|そと}にいる",
+    "夕焼け後": "{夕|ゆう}{焼|や}け{後|ご}",
+    "アフリカ中": "アフリカ{中|じゅう}",
+    "世界中": "{世|せ}{界|かい}{中|じゅう}",
+    "２０１１年": "２０１１{年|ねん}",
+    "ケニヤ山": "ケニヤ{山|さん}",
+    "畑仕事": "{畑|はたけ}{仕|し}{事|ごと}"
+  }
+}
