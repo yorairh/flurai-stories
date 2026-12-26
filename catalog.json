@@ -8523,6 +8523,942 @@
    "title": "鶏とヤスデ",
    "titleEn": "Chicken and Millipede",
    "titleRuby": "{鶏|にわとり}とヤスデ"
+  },
+  {
+   "cover": {
+    "audio": "01.mp3",
+    "image": "01.jpg"
+   },
+   "credits": {
+    "illustration": "Zablon Alex Nguku",
+    "narration": "Yumi Okano",
+    "text": "Humphreys Odunga",
+    "translation": "Yuko Ari"
+   },
+   "id": 296,
+   "jlpt": 4,
+   "license": "CC BY 3.0",
+   "mediaSha256": "80b2d715936d38477103c8b594078e54f5a0babbbf50f4588278ab9aa1d30cae",
+   "mediaSize": 1202399,
+   "pages": [
+    {
+     "audio": "02.mp3",
+     "en": "Tom carries a box of ripe bananas.",
+     "image": "02.jpg",
+     "ruby": "トムが{食|た}べごろのバナナをのせた{箱|はこ}を{運|はこ}んできました。",
+     "segments": [
+      {
+       "text": "トムが"
+      },
+      {
+       "text": "食べごろ",
+       "word": 1621360
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "のせた",
+       "word": 3100
+      },
+      {
+       "text": "箱",
+       "word": 524
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "運んできました",
+       "word": 1214
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "トムが食べごろのバナナをのせた箱を運んできました。"
+    },
+    {
+     "audio": "03.mp3",
+     "en": "Tom goes to the market to sell bananas.",
+     "image": "03.jpg",
+     "ruby": "トムはバナナを{売|う}りに{市|いち}{場|ば}へやってきたのです。",
+     "segments": [
+      {
+       "text": "トムは"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "売り",
+       "word": 84
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "市場",
+       "word": 1773
+      },
+      {
+       "text": "へ"
+      },
+      {
+       "text": "やってきた",
+       "word": 1012790
+      },
+      {
+       "text": "のです。"
+      }
+     ],
+     "text": "トムはバナナを売りに市場へやってきたのです。"
+    },
+    {
+     "audio": "04.mp3",
+     "en": "People at the market are buying fruit.",
+     "image": "04.jpg",
+     "ruby": "その{市|いち}{場|ば}にいる{人|ひと}びとは、{果物|くだもの}を{買|か}っています。",
+     "segments": [
+      {
+       "text": "その",
+       "word": 364
+      },
+      {
+       "text": "市場",
+       "word": 1773
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "いる",
+       "word": 71
+      },
+      {
+       "text": "人びと",
+       "word": 1580650
+      },
+      {
+       "text": "は、"
+      },
+      {
+       "text": "果物",
+       "word": 218
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買っています",
+       "word": 149
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "その市場にいる人びとは、果物を買っています。"
+    },
+    {
+     "audio": "05.mp3",
+     "en": "But no one is buying Tom's bananas. They prefer to buy fruit from women.",
+     "image": "05.jpg",
+     "ruby": "しかし、だれもトムのバナナを{買|か}ってくれません。みんな、{女|おんな}の{人|ひと}から{果物|くだもの}を{買|か}いたいようです。",
+     "segments": [
+      {
+       "text": "しかし",
+       "word": 292
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "だれも",
+       "word": 1416860
+      },
+      {
+       "text": "トムの"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買って",
+       "word": 149
+      },
+      {
+       "text": "くれません。"
+      },
+      {
+       "text": "みんな",
+       "word": 648
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "女の人",
+       "word": 3847
+      },
+      {
+       "text": "から"
+      },
+      {
+       "text": "果物",
+       "word": 218
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買いたい",
+       "word": 149
+      },
+      {
+       "text": "ようです。"
+      }
+     ],
+     "text": "しかし、だれもトムのバナナを買ってくれません。みんな、女の人から果物を買いたいようです。"
+    },
+    {
+     "audio": "06.mp3",
+     "en": "\"In our town, only women sell fruit,\" people say. \"What is this man here to do?\" they ask.",
+     "image": "06.jpg",
+     "ruby": "{人|ひと}びとは{言|い}いました。「わたしたちの{町|まち}では、{女|おんな}の{人|ひと}だけが{果物|くだもの}を{売|う}っているのさ。」そして「この{男|おとこ}は{何|なに}をしにきたのだ？」と{尋|たず}ねました。",
+     "segments": [
+      {
+       "text": "人びと",
+       "word": 1580650
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "言いました",
+       "word": 46
+      },
+      {
+       "text": "。「"
+      },
+      {
+       "text": "わたしたち",
+       "word": 1311300
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "町",
+       "word": 626
+      },
+      {
+       "text": "では、"
+      },
+      {
+       "text": "女の人",
+       "word": 3847
+      },
+      {
+       "text": "だけ",
+       "word": 1007340
+      },
+      {
+       "text": "が"
+      },
+      {
+       "text": "果物",
+       "word": 218
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "売っている",
+       "word": 84
+      },
+      {
+       "text": "のさ。」"
+      },
+      {
+       "text": "そして",
+       "word": 2708
+      },
+      {
+       "text": "「この"
+      },
+      {
+       "text": "男",
+       "word": 119
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "何",
+       "word": 487
+      },
+      {
+       "text": "をしに"
+      },
+      {
+       "text": "きた",
+       "word": 229
+      },
+      {
+       "text": "のだ？」と"
+      },
+      {
+       "text": "尋ねました",
+       "word": 1179
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "人びとは言いました。「わたしたちの町では、女の人だけが果物を売っているのさ。」そして「この男は何をしにきたのだ？」と尋ねました。"
+    },
+    {
+     "audio": "07.mp3",
+     "en": "But Tom does not give up. He calls, \"Buy my bananas! Buy my sweet ripe bananas!\"",
+     "image": "07.jpg",
+     "ruby": "しかし、トムはあきらめません。「バナナはいりませんか！ぜひ、{甘|あま}くて{美味|おい}しいうちのバナナを{買|か}ってください！」と{呼|よ}び{込|こ}みをします。",
+     "segments": [
+      {
+       "text": "しかし",
+       "word": 292
+      },
+      {
+       "text": "、トムは"
+      },
+      {
+       "text": "あきらめません",
+       "word": 1691
+      },
+      {
+       "text": "。「"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "いりません",
+       "word": 72
+      },
+      {
+       "text": "か！"
+      },
+      {
+       "text": "ぜひ",
+       "word": 1122
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "甘くて",
+       "word": 35
+      },
+      {
+       "text": "美味しい",
+       "word": 97
+      },
+      {
+       "text": "うちの"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買って",
+       "word": 149
+      },
+      {
+       "text": "ください！」と"
+      },
+      {
+       "text": "呼び込み",
+       "word": 1844950
+      },
+      {
+       "text": "をします。"
+      }
+     ],
+     "text": "しかし、トムはあきらめません。「バナナはいりませんか！ぜひ、甘くて美味しいうちのバナナを買ってください！」と呼び込みをします。"
+    },
+    {
+     "audio": "08.mp3",
+     "en": "One woman picks up a bunch of bananas from the tray. She looks at the bananas carefully.",
+     "image": "08.jpg",
+     "ruby": "{一|ひと}{人|り}の{女|じょ}{性|せい}がトムのお{皿|さら}から{一|ひと}{房|ふさ}のバナナを{手|て}にとりました。{彼|かの}{女|じょ}はじっとバナナを{見|み}ています。",
+     "segments": [
+      {
+       "text": "一人",
+       "word": 566
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "女性",
+       "word": 1082
+      },
+      {
+       "text": "がトムの"
+      },
+      {
+       "text": "お皿",
+       "word": 1390
+      },
+      {
+       "text": "から"
+      },
+      {
+       "text": "一房",
+       "word": 2520840
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "手にとりました",
+       "word": 1895840
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "彼女",
+       "word": 1169
+      },
+      {
+       "text": "はじっと"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "見ています",
+       "word": 647
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "一人の女性がトムのお皿から一房のバナナを手にとりました。彼女はじっとバナナを見ています。"
+    },
+    {
+     "audio": "09.mp3",
+     "en": "The woman buys the bananas.",
+     "image": "09.jpg",
+     "ruby": "その{女|じょ}{性|せい}はトムのバナナを{買|か}ってくれました。",
+     "segments": [
+      {
+       "text": "その",
+       "word": 364
+      },
+      {
+       "text": "女性",
+       "word": 1082
+      },
+      {
+       "text": "はトムの"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買って",
+       "word": 149
+      },
+      {
+       "text": "くれました。"
+      }
+     ],
+     "text": "その女性はトムのバナナを買ってくれました。"
+    },
+    {
+     "audio": "10.mp3",
+     "en": "More people come to the stall. They buy Tom's bananas and eat them.",
+     "image": "10.jpg",
+     "ruby": "たくさんの{人|ひと}{々|びと}がトムのお{店|みせ}に{集|あつ}まってきました。{彼|かれ}らは、トムのバナナを{買|か}って{食|た}べました。",
+     "segments": [
+      {
+       "text": "たくさん",
+       "word": 380
+      },
+      {
+       "text": "の"
+      },
+      {
+       "text": "人々",
+       "word": 1580650
+      },
+      {
+       "text": "がトムの"
+      },
+      {
+       "text": "お店",
+       "word": 638
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "集まってきました",
+       "word": 1356
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "彼ら",
+       "word": 1066
+      },
+      {
+       "text": "は、トムの"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買って",
+       "word": 149
+      },
+      {
+       "text": "食べました",
+       "word": 392
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "たくさんの人々がトムのお店に集まってきました。彼らは、トムのバナナを買って食べました。"
+    },
+    {
+     "audio": "11.mp3",
+     "en": "Soon, the tray is empty. Tom counts the money he earned.",
+     "image": "11.jpg",
+     "ruby": "すぐにトムのお{皿|さら}は{空|から}っぽになりました。トムはバナナを{売|う}って{得|え}たお{金|かね}を{数|かぞ}えました。",
+     "segments": [
+      {
+       "text": "すぐに",
+       "word": 333
+      },
+      {
+       "text": "トムの"
+      },
+      {
+       "text": "お皿",
+       "word": 1390
+      },
+      {
+       "text": "は"
+      },
+      {
+       "text": "空っぽ",
+       "word": 3943
+      },
+      {
+       "text": "になりました。トムは"
+      },
+      {
+       "text": "バナナ",
+       "word": 1099420
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "売って",
+       "word": 84
+      },
+      {
+       "text": "得た",
+       "word": 1858
+      },
+      {
+       "text": "お金",
+       "word": 104
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "数えました",
+       "word": 1993
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "すぐにトムのお皿は空っぽになりました。トムはバナナを売って得たお金を数えました。"
+    },
+    {
+     "audio": "12.mp3",
+     "en": "Then Tom buys soap, sugar, and bread. He puts the things in his tray.",
+     "image": "12.jpg",
+     "ruby": "それからトムは、{石|せっ}{鹸|けん}と、{砂|さ}{糖|とう}と、パンを{買|か}いました。{彼|かれ}は、{買|か}ったものをお{皿|さら}に{入|い}れました。",
+     "segments": [
+      {
+       "text": "それから",
+       "word": 368
+      },
+      {
+       "text": "トムは、"
+      },
+      {
+       "text": "石鹸",
+       "word": 347
+      },
+      {
+       "text": "と、"
+      },
+      {
+       "text": "砂糖",
+       "word": 283
+      },
+      {
+       "text": "と、"
+      },
+      {
+       "text": "パン",
+       "word": 551
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "買いました",
+       "word": 149
+      },
+      {
+       "text": "。"
+      },
+      {
+       "text": "彼",
+       "word": 783
+      },
+      {
+       "text": "は、"
+      },
+      {
+       "text": "買った",
+       "word": 149
+      },
+      {
+       "text": "もの",
+       "word": 662
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "お皿",
+       "word": 1390
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "入れました",
+       "word": 73
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "それからトムは、石鹸と、砂糖と、パンを買いました。彼は、買ったものをお皿に入れました。"
+    },
+    {
+     "audio": "13.mp3",
+     "en": "Tom balances the tray on his head and goes home.",
+     "image": "13.jpg",
+     "ruby": "トムは、そのお{皿|さら}を{頭|あたま}にのせて、{落|お}とさないようにバランスを{取|と}りながら、{家|いえ}に{帰|かえ}っていきました。",
+     "segments": [
+      {
+       "text": "トムは、その"
+      },
+      {
+       "text": "お皿",
+       "word": 1390
+      },
+      {
+       "text": "を"
+      },
+      {
+       "text": "頭",
+       "word": 20
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "のせて",
+       "word": 3100
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "落とさない",
+       "word": 1268
+      },
+      {
+       "text": "ように"
+      },
+      {
+       "text": "バランスを取りながら",
+       "word": 2267260
+      },
+      {
+       "text": "、"
+      },
+      {
+       "text": "家",
+       "word": 47
+      },
+      {
+       "text": "に"
+      },
+      {
+       "text": "帰っていきました",
+       "word": 151
+      },
+      {
+       "text": "。"
+      }
+     ],
+     "text": "トムは、そのお皿を頭にのせて、落とさないようにバランスを取りながら、家に帰っていきました。"
+    }
+   ],
+   "questions": [
+    {
+     "answer": 0,
+     "id": 1,
+     "options": [
+      "バナナ",
+      "パン",
+      "砂糖"
+     ],
+     "optionsEn": [
+      "Bananas",
+      "Bread",
+      "Sugar"
+     ],
+     "prompt": "トムは市場へ何を売りに来ましたか。",
+     "promptEn": "What did Tom come to the market to sell?",
+     "ruby": {
+      "トムは市場へ何を売りに来ましたか。": "トムは{市|いち}{場|ば}へ{何|なに}を{売|う}りに{来|き}ましたか。",
+      "砂糖": "{砂|さ}{糖|とう}"
+     },
+     "why": {
+      "パン": "Tom buys bread at the end. The page says バナナを売りに市場へやってきた: \"came to the market to sell bananas.\"",
+      "砂糖": "Tom buys sugar at the end. The page says バナナを売りに市場へやってきた: \"came to the market to sell bananas.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 2,
+     "options": [
+      "女の人から買いたいから。",
+      "バナナが甘くないから。",
+      "果物がきらいだから。"
+     ],
+     "optionsEn": [
+      "Because they wanted to buy from women.",
+      "Because the bananas were not sweet.",
+      "Because they did not like fruit."
+     ],
+     "prompt": "はじめ、みんなはどうしてトムのバナナを買いませんでしたか。",
+     "promptEn": "Why did people not buy Tom's bananas at first?",
+     "ruby": {
+      "はじめ、みんなはどうしてトムのバナナを買いませんでしたか。": "はじめ、みんなはどうしてトムのバナナを{買|か}いませんでしたか。",
+      "バナナが甘くないから。": "バナナが{甘|あま}くないから。",
+      "女の人から買いたいから。": "{女|おんな}の{人|ひと}から{買|か}いたいから。",
+      "果物がきらいだから。": "{果物|くだもの}がきらいだから。"
+     },
+     "why": {
+      "バナナが甘くないから。": "Nobody says that. Tom calls them 甘くて美味しい, \"sweet and delicious,\" and people eat them later.",
+      "果物がきらいだから。": "The people at the market are buying fruit: 果物を買っています. They just want to buy it from women."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 3,
+     "options": [
+      "大きな声で「買ってください」と言いました。",
+      "すぐに家に帰りました。",
+      "自分でバナナを食べました。"
+     ],
+     "optionsEn": [
+      "He called out, \"Please buy some.\"",
+      "He went straight home.",
+      "He ate the bananas himself."
+     ],
+     "prompt": "だれもバナナを買ってくれないとき、トムはどうしましたか。",
+     "promptEn": "What did Tom do when no one would buy his bananas?",
+     "ruby": {
+      "すぐに家に帰りました。": "すぐに{家|いえ}に{帰|かえ}りました。",
+      "だれもバナナを買ってくれないとき、トムはどうしましたか。": "だれもバナナを{買|か}ってくれないとき、トムはどうしましたか。",
+      "大きな声で「買ってください」と言いました。": "{大|おお}きな{声|こえ}で「{買|か}ってください」と{言|い}いました。",
+      "自分でバナナを食べました。": "{自|じ}{分|ぶん}でバナナを{食|た}べました。"
+     },
+     "why": {
+      "すぐに家に帰りました。": "He goes home only after selling everything. The page says トムはあきらめません: \"Tom does not give up.\"",
+      "自分でバナナを食べました。": "It is the customers who eat them. Tom called out to people: バナナを買ってください！"
+     }
+    },
+    {
+     "answer": 0,
+     "id": 4,
+     "options": [
+      "一人の女性",
+      "一人の男性",
+      "トムの友達"
+     ],
+     "optionsEn": [
+      "One woman",
+      "One man",
+      "Tom's friend"
+     ],
+     "prompt": "はじめにトムのバナナを買ったのはだれですか。",
+     "promptEn": "Who was the first to buy Tom's bananas?",
+     "ruby": {
+      "はじめにトムのバナナを買ったのはだれですか。": "はじめにトムのバナナを{買|か}ったのはだれですか。",
+      "トムの友達": "トムの{友|とも}{達|だち}",
+      "一人の女性": "{一|ひと}{人|り}の{女|じょ}{性|せい}",
+      "一人の男性": "{一|ひと}{人|り}の{男|だん}{性|せい}"
+     },
+     "why": {
+      "トムの友達": "No friend of Tom's is in the story. The page says その女性はトムのバナナを買ってくれました: \"the woman bought Tom's bananas.\"",
+      "一人の男性": "The page says 一人の女性: \"one woman\" picked up a bunch, and then she bought it."
+     }
+    },
+    {
+     "answer": 0,
+     "id": 5,
+     "options": [
+      "お金を数えました。",
+      "お皿を売りました。",
+      "バナナを買いに行きました。"
+     ],
+     "optionsEn": [
+      "He counted the money.",
+      "He sold the tray.",
+      "He went to buy bananas."
+     ],
+     "prompt": "お皿が空っぽになったとき、トムは何をしましたか。",
+     "promptEn": "What did Tom do when the tray was empty?",
+     "ruby": {
+      "お皿が空っぽになったとき、トムは何をしましたか。": "お{皿|さら}が{空|から}っぽになったとき、トムは{何|なに}をしましたか。",
+      "お皿を売りました。": "お{皿|さら}を{売|う}りました。",
+      "お金を数えました。": "お{金|かね}を{数|かぞ}えました。",
+      "バナナを買いに行きました。": "バナナを{買|か}いに{行|い}きました。"
+     },
+     "why": {
+      "お皿を売りました。": "He still has the tray at the end: he carries it home on his head.",
+      "バナナを買いに行きました。": "Tom sells bananas, he does not buy them. The page says お金を数えました: \"he counted the money.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 6,
+     "options": [
+      "石鹸と砂糖とパン",
+      "石鹸と砂糖と果物",
+      "お皿と箱とパン"
+     ],
+     "optionsEn": [
+      "Soap, sugar and bread",
+      "Soap, sugar and fruit",
+      "A tray, a box and bread"
+     ],
+     "prompt": "トムは何を買いましたか。",
+     "promptEn": "What did Tom buy?",
+     "ruby": {
+      "お皿と箱とパン": "お{皿|さら}と{箱|はこ}とパン",
+      "トムは何を買いましたか。": "トムは{何|なに}を{買|か}いましたか。",
+      "石鹸と砂糖とパン": "{石|せっ}{鹸|けん}と{砂|さ}{糖|とう}とパン",
+      "石鹸と砂糖と果物": "{石|せっ}{鹸|けん}と{砂|さ}{糖|とう}と{果物|くだもの}"
+     },
+     "why": {
+      "お皿と箱とパン": "Tom already had the tray and the box. He bought 石鹸と、砂糖と、パン: \"soap, sugar, and bread.\"",
+      "石鹸と砂糖と果物": "The other people buy fruit. Tom bought 石鹸と、砂糖と、パン: \"soap, sugar, and bread.\""
+     }
+    },
+    {
+     "answer": 0,
+     "id": 7,
+     "options": [
+      "お皿を頭にのせて帰りました。",
+      "お皿を手に持って帰りました。",
+      "お皿を市場に置いて帰りました。"
+     ],
+     "optionsEn": [
+      "With the tray on his head.",
+      "With the tray in his hands.",
+      "He left the tray at the market."
+     ],
+     "prompt": "トムはどうやって家に帰りましたか。",
+     "promptEn": "How did Tom go home?",
+     "ruby": {
+      "お皿を市場に置いて帰りました。": "お{皿|さら}を{市|いち}{場|ば}に{置|お}いて{帰|かえ}りました。",
+      "お皿を手に持って帰りました。": "お{皿|さら}を{手|て}に{持|も}って{帰|かえ}りました。",
+      "お皿を頭にのせて帰りました。": "お{皿|さら}を{頭|あたま}にのせて{帰|かえ}りました。",
+      "トムはどうやって家に帰りましたか。": "トムはどうやって{家|いえ}に{帰|かえ}りましたか。"
+     },
+     "why": {
+      "お皿を市場に置いて帰りました。": "His shopping is in the tray, so he takes it with him: お皿を頭にのせて, \"with the tray on his head.\"",
+      "お皿を手に持って帰りました。": "The page says お皿を頭にのせて: \"with the tray on his head,\" balancing it so it would not fall."
+     }
+    }
+   ],
+   "sourceUrl": "https://global-asp.github.io/storybooks-japan/stories/ja/0296",
+   "title": "バナナ売りのトム",
+   "titleEn": "Tom the banana seller",
+   "titleRuby": "バナナ{売|う}りのトム"
   }
  ]
 }
