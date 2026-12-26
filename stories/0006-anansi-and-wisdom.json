@@ -1,0 +1,890 @@
+{
+  "id": 6,
+  "title": "アナンシと知恵",
+  "titleEn": "Anansi and Wisdom",
+  "jlpt": 3,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0006",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Ghanaian folktale",
+    "illustration": "Wiehan de Jager",
+    "translation": "Kohei Tsuji",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "昔々、人々は何も知らなかった。彼らは農作物の育て方も、服の縫い方も鉄の道具を作る方法も知らなかった。空に住んでた神ニヤメが世界のすべての知恵を持っていた。彼はそれを安全に粘土でできた壺にしまっていた。",
+      "en": "Long long ago people didn't know anything. They didn't know how to grow crops, or how to sew clothes, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot.",
+      "words": [
+        [
+          "昔々",
+          "昔々"
+        ],
+        "、",
+        [
+          "人々",
+          "人々"
+        ],
+        "は",
+        [
+          "何も",
+          "何も"
+        ],
+        [
+          "知らなかった",
+          "知る"
+        ],
+        "。",
+        [
+          "彼ら",
+          "彼ら"
+        ],
+        "は",
+        [
+          "農作物",
+          "農作物"
+        ],
+        "の",
+        [
+          "育て方",
+          "育て方"
+        ],
+        "も、",
+        [
+          "服",
+          "服"
+        ],
+        "の",
+        [
+          "縫い方",
+          "縫い方"
+        ],
+        "も",
+        [
+          "鉄",
+          "鉄"
+        ],
+        "の",
+        [
+          "道具",
+          "道具"
+        ],
+        "を",
+        [
+          "作る",
+          "作る"
+        ],
+        [
+          "方法",
+          "方法"
+        ],
+        "も",
+        [
+          "知らなかった",
+          "知る"
+        ],
+        "。",
+        [
+          "空",
+          "空"
+        ],
+        "に",
+        [
+          "住んでた",
+          "住む"
+        ],
+        [
+          "神",
+          "神"
+        ],
+        "ニヤメが",
+        [
+          "世界",
+          "世界"
+        ],
+        "の",
+        [
+          "すべて",
+          "全て"
+        ],
+        "の",
+        [
+          "知恵",
+          "知恵"
+        ],
+        "を",
+        [
+          "持っていた",
+          "持つ"
+        ],
+        "。",
+        [
+          "彼",
+          "彼"
+        ],
+        "は",
+        [
+          "それ",
+          "それ"
+        ],
+        "を",
+        [
+          "安全",
+          "安全"
+        ],
+        "に",
+        [
+          "粘土",
+          "粘土"
+        ],
+        "でできた",
+        [
+          "壺",
+          "壺"
+        ],
+        "にしまっていた。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "ある日、ニヤメは知恵の壺をアナンシにあげることにした。アナンシは粘土でできた壺の中をのぞき込む度に、何か新しいものを学んだ。彼はそれを楽しんだ。",
+      "en": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!",
+      "words": [
+        [
+          "ある日",
+          "ある日"
+        ],
+        "、ニヤメは",
+        [
+          "知恵",
+          "知恵"
+        ],
+        "の",
+        [
+          "壺",
+          "壺"
+        ],
+        "をアナンシに",
+        [
+          "あげる",
+          "あげる"
+        ],
+        "ことにした。アナンシは",
+        [
+          "粘土",
+          "粘土"
+        ],
+        "でできた",
+        [
+          "壺",
+          "壺"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "を",
+        [
+          "のぞき込む",
+          "覗き込む"
+        ],
+        [
+          "度に",
+          "度に"
+        ],
+        "、",
+        [
+          "何か",
+          "何か"
+        ],
+        [
+          "新しい",
+          "新しい"
+        ],
+        [
+          "もの",
+          "物"
+        ],
+        "を",
+        [
+          "学んだ",
+          "学ぶ"
+        ],
+        "。",
+        [
+          "彼",
+          "彼"
+        ],
+        "は",
+        [
+          "それ",
+          "それ"
+        ],
+        "を",
+        [
+          "楽しんだ",
+          "楽しむ"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "強欲なアナンシはこう思った。「高い木の上に壺を置いておけば安全だ。そうしたら独り占めすることができる！」彼は壺を長い紐でお腹に巻いた。木を登り始めた。しかしずっと膝の間で壺が跳ねて木を登ることは難しかった。",
+      "en": "Greedy Anansi thought, \"I'll keep the pot safe at the top of a tall tree. Then I can have it all to myself!\" He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time.",
+      "words": [
+        [
+          "強欲",
+          "強欲"
+        ],
+        "なアナンシは",
+        [
+          "こう",
+          "こう"
+        ],
+        [
+          "思った",
+          "思う"
+        ],
+        "。「",
+        [
+          "高い",
+          "高い"
+        ],
+        [
+          "木",
+          "木"
+        ],
+        "の",
+        [
+          "上",
+          "上"
+        ],
+        "に",
+        [
+          "壺",
+          "壺"
+        ],
+        "を",
+        [
+          "置いておけば",
+          "置く"
+        ],
+        [
+          "安全",
+          "安全"
+        ],
+        "だ。そうしたら",
+        [
+          "独り占め",
+          "独り占め"
+        ],
+        "することができる！」",
+        [
+          "彼",
+          "彼"
+        ],
+        "は",
+        [
+          "壺",
+          "壺"
+        ],
+        "を",
+        [
+          "長い",
+          "長い"
+        ],
+        [
+          "紐",
+          "紐"
+        ],
+        "で",
+        [
+          "お腹",
+          "お腹"
+        ],
+        "に",
+        [
+          "巻いた",
+          "巻く"
+        ],
+        "。",
+        [
+          "木",
+          "木"
+        ],
+        "を",
+        [
+          "登り始めた",
+          "登る"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        [
+          "ずっと",
+          "ずっと"
+        ],
+        [
+          "膝",
+          "膝"
+        ],
+        "の",
+        [
+          "間",
+          "間"
+        ],
+        "で",
+        [
+          "壺",
+          "壺"
+        ],
+        "が",
+        [
+          "跳ねて",
+          "跳ねる"
+        ],
+        [
+          "木",
+          "木"
+        ],
+        "を",
+        [
+          "登る",
+          "登る"
+        ],
+        "ことは",
+        [
+          "難しかった",
+          "難しい"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "ずっとアナンシの若い息子は木の下でそれを見ながら立っていた。そして彼はこう言った。「お腹の代わりに、背中の方に壺を結んだほうがかんたんじゃない？」アナンシは背中の方に粘土でできた知恵の壺を結びつけてみたが、本当にそのほうが簡単だった。",
+      "en": "All the time Anansi's young son had been standing at the bottom of the tree watching. He said, \"Wouldn't it be easier to climb if you tied the pot to your back instead?\" Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier.",
+      "words": [
+        [
+          "ずっと",
+          "ずっと"
+        ],
+        "アナンシの",
+        [
+          "若い",
+          "若い"
+        ],
+        [
+          "息子",
+          "息子"
+        ],
+        "は",
+        [
+          "木",
+          "木"
+        ],
+        "の",
+        [
+          "下",
+          "下"
+        ],
+        "で",
+        [
+          "それ",
+          "それ"
+        ],
+        "を",
+        [
+          "見ながら",
+          "見る"
+        ],
+        [
+          "立っていた",
+          "立つ"
+        ],
+        "。",
+        [
+          "そして",
+          "そして"
+        ],
+        [
+          "彼",
+          "彼"
+        ],
+        "は",
+        [
+          "こう",
+          "こう"
+        ],
+        [
+          "言った",
+          "言う"
+        ],
+        "。「",
+        [
+          "お腹",
+          "お腹"
+        ],
+        "の",
+        [
+          "代わり",
+          "代わり"
+        ],
+        "に、",
+        [
+          "背中",
+          "背中"
+        ],
+        "の方に",
+        [
+          "壺",
+          "壺"
+        ],
+        "を",
+        [
+          "結んだ",
+          "結ぶ"
+        ],
+        "ほうが",
+        [
+          "かんたん",
+          "簡単"
+        ],
+        "じゃない？」アナンシは",
+        [
+          "背中",
+          "背中"
+        ],
+        "の方に",
+        [
+          "粘土",
+          "粘土"
+        ],
+        "でできた",
+        [
+          "知恵",
+          "知恵"
+        ],
+        "の",
+        [
+          "壺",
+          "壺"
+        ],
+        "を",
+        [
+          "結びつけて",
+          "結びつける"
+        ],
+        "みたが、",
+        [
+          "本当に",
+          "本当に"
+        ],
+        "そのほうが",
+        [
+          "簡単",
+          "簡単"
+        ],
+        "だった。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "すぐに木の頂上に着いた。しかしそこで彼は止まって、こう考えた。「僕は全ての知恵を持っているはずなのに、自分の息子の方が賢いじゃないか！」アナンシはこのことにとても怒って、壺を木からほうり投げた。",
+      "en": "In no time he reached the top of the tree. But then he stopped and thought, \"I'm supposed to be the one with all the wisdom, and here my son was cleverer than me!\" Anansi was so angry about this that he threw the clay pot down out of the tree.",
+      "words": [
+        [
+          "すぐに",
+          "すぐに"
+        ],
+        [
+          "木",
+          "木"
+        ],
+        "の",
+        [
+          "頂上",
+          "頂上"
+        ],
+        "に",
+        [
+          "着いた",
+          "着く"
+        ],
+        "。",
+        [
+          "しかし",
+          "しかし"
+        ],
+        [
+          "そこ",
+          "そこ"
+        ],
+        "で",
+        [
+          "彼",
+          "彼"
+        ],
+        "は",
+        [
+          "止まって",
+          "止まる"
+        ],
+        "、",
+        [
+          "こう",
+          "こう"
+        ],
+        [
+          "考えた",
+          "考える"
+        ],
+        "。「",
+        [
+          "僕",
+          "僕"
+        ],
+        "は",
+        [
+          "全て",
+          "全て"
+        ],
+        "の",
+        [
+          "知恵",
+          "知恵"
+        ],
+        "を",
+        [
+          "持っている",
+          "持つ"
+        ],
+        [
+          "はず",
+          "はず"
+        ],
+        "なのに、",
+        [
+          "自分",
+          "自分"
+        ],
+        "の",
+        [
+          "息子",
+          "息子"
+        ],
+        "の方が",
+        [
+          "賢い",
+          "賢い"
+        ],
+        "じゃないか！」アナンシはこのことに",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "怒って",
+          "怒る"
+        ],
+        "、",
+        [
+          "壺",
+          "壺"
+        ],
+        "を",
+        [
+          "木",
+          "木"
+        ],
+        "から",
+        [
+          "ほうり投げた",
+          "放り投げる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "壺は壊れて地面にバラバラに割れた。その知恵はみんなに自由に共有された。そうやって人々は農業や服の作り方や、鉄製の道具の作り方、そしてその他の全ての知恵を学ぶことができた。",
+      "en": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to make clothes, to make iron tools, and all the other things that people know how to do.",
+      "words": [
+        [
+          "壺",
+          "壺"
+        ],
+        "は",
+        [
+          "壊れて",
+          "壊れる"
+        ],
+        [
+          "地面",
+          "地面"
+        ],
+        "に",
+        [
+          "バラバラ",
+          "バラバラ"
+        ],
+        "に",
+        [
+          "割れた",
+          "割れる"
+        ],
+        "。",
+        [
+          "その",
+          "その"
+        ],
+        [
+          "知恵",
+          "知恵"
+        ],
+        "は",
+        [
+          "みんな",
+          "みんな"
+        ],
+        "に",
+        [
+          "自由に",
+          "自由に"
+        ],
+        [
+          "共有",
+          "共有"
+        ],
+        "された。",
+        [
+          "そうやって",
+          "そうやって"
+        ],
+        [
+          "人々",
+          "人々"
+        ],
+        "は",
+        [
+          "農業",
+          "農業"
+        ],
+        "や",
+        [
+          "服",
+          "服"
+        ],
+        "の",
+        [
+          "作り",
+          "作る"
+        ],
+        "方や、",
+        [
+          "鉄製",
+          "鉄製"
+        ],
+        "の",
+        [
+          "道具",
+          "道具"
+        ],
+        "の",
+        [
+          "作り",
+          "作る"
+        ],
+        "方、",
+        [
+          "そして",
+          "そして"
+        ],
+        [
+          "その他",
+          "その他"
+        ],
+        "の",
+        [
+          "全て",
+          "全て"
+        ],
+        "の",
+        [
+          "知恵",
+          "知恵"
+        ],
+        "を",
+        [
+          "学ぶ",
+          "学ぶ"
+        ],
+        "ことができた。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "はじめに、世界の知恵を持っていたのはだれですか。",
+      "promptEn": "Who had the wisdom of the world at first?",
+      "options": [
+        "ニヤメ",
+        "アナンシ",
+        "アナンシの息子"
+      ],
+      "optionsEn": [
+        "Nyame",
+        "Anansi",
+        "Anansi's son"
+      ],
+      "answer": 0,
+      "why": {
+        "アナンシ": "Anansi gets the wisdom later, from Nyame. The first page says 神ニヤメが世界のすべての知恵を持っていた: \"the god Nyame had all the wisdom of the world.\"",
+        "アナンシの息子": "The son only appears later, under the tree. The first page says 神ニヤメが世界のすべての知恵を持っていた: \"the god Nyame had all the wisdom of the world.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "知恵の壺をもらったアナンシは、壺の中を見て何をしましたか。",
+      "promptEn": "What did Anansi do when he looked into the pot of wisdom he was given?",
+      "options": [
+        "新しいことを学びました。",
+        "壺を人々に見せました。",
+        "壺をニヤメに返しました。"
+      ],
+      "optionsEn": [
+        "He learned new things.",
+        "He showed the pot to the people.",
+        "He gave the pot back to Nyame."
+      ],
+      "answer": 0,
+      "why": {
+        "壺を人々に見せました。": "He never shows it to the people: he wants to keep it all to himself (独り占めする).",
+        "壺をニヤメに返しました。": "He keeps the pot. The page says 何か新しいものを学んだ: \"he learned something new\" each time he looked in."
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "アナンシはどうして壺を高い木の上に置こうと思いましたか。",
+      "promptEn": "Why did Anansi want to put the pot at the top of a tall tree?",
+      "options": [
+        "知恵を独り占めしたかったから。",
+        "息子にあげたかったから。",
+        "壺を壊したかったから。"
+      ],
+      "optionsEn": [
+        "Because he wanted to keep the wisdom all to himself.",
+        "Because he wanted to give it to his son.",
+        "Because he wanted to break the pot."
+      ],
+      "answer": 0,
+      "why": {
+        "息子にあげたかったから。": "He was not thinking of his son. He thought 独り占めすることができる: \"I can have it all to myself.\"",
+        "壺を壊したかったから。": "He wanted the pot to be safe there: 高い木の上に壺を置いておけば安全だ. It breaks only later, when he is angry."
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "はじめ、木を登るのはどうして難しかったですか。",
+      "promptEn": "Why was it hard to climb the tree at first?",
+      "options": [
+        "壺が膝の間で跳ねたから。",
+        "紐が長すぎたから。",
+        "息子が木の上にいたから。"
+      ],
+      "optionsEn": [
+        "Because the pot bumped between his knees.",
+        "Because the string was too long.",
+        "Because his son was up in the tree."
+      ],
+      "answer": 0,
+      "why": {
+        "紐が長すぎたから。": "The string was long (長い紐), but that was not the trouble. The page says 膝の間で壺が跳ねて: \"the pot bumped between his knees.\"",
+        "息子が木の上にいたから。": "His son was standing under the tree: 木の下でそれを見ながら立っていた."
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "息子はアナンシに、壺をどうしたほうがいいと言いましたか。",
+      "promptEn": "What did the son tell Anansi to do with the pot?",
+      "options": [
+        "背中に結んだほうがいい。",
+        "お腹に結んだほうがいい。",
+        "木の下に置いたほうがいい。"
+      ],
+      "optionsEn": [
+        "Tie it to his back.",
+        "Tie it to his stomach.",
+        "Put it under the tree."
+      ],
+      "answer": 0,
+      "why": {
+        "お腹に結んだほうがいい。": "That is what Anansi was already doing. The son said お腹の代わりに、背中の方に: \"on your back instead of your stomach.\"",
+        "木の下に置いたほうがいい。": "The son himself was under the tree. About the pot he said 背中の方に壺を結んだほうがかんたんじゃない？"
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "アナンシはどうして怒りましたか。",
+      "promptEn": "Why did Anansi get angry?",
+      "options": [
+        "息子の方が賢いと思ったから。",
+        "息子が壺を壊したから。",
+        "木の頂上に着かなかったから。"
+      ],
+      "optionsEn": [
+        "Because he thought his son was cleverer than him.",
+        "Because his son broke the pot.",
+        "Because he did not reach the top of the tree."
+      ],
+      "answer": 0,
+      "why": {
+        "息子が壺を壊したから。": "It was Anansi who threw the pot, after he got angry. He was angry because 自分の息子の方が賢い: \"my own son is cleverer.\"",
+        "木の頂上に着かなかったから。": "He did reach it: すぐに木の頂上に着いた, \"he soon reached the top of the tree.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "壺が割れたあと、知恵はどうなりましたか。",
+      "promptEn": "What happened to the wisdom after the pot broke?",
+      "options": [
+        "みんなのものになりました。",
+        "アナンシだけのものになりました。",
+        "全部なくなりました。"
+      ],
+      "optionsEn": [
+        "It came to belong to everyone.",
+        "It belonged only to Anansi.",
+        "It was all lost."
+      ],
+      "answer": 0,
+      "why": {
+        "アナンシだけのものになりました。": "That is what Anansi wanted, but the page says みんなに自由に共有された: \"it was shared freely with everyone.\"",
+        "全部なくなりました。": "The pot broke, but not the wisdom: people could learn it all (全ての知恵を学ぶことができた)."
+      }
+    }
+  ],
+  "readings": {
+    "木の下": "{木|き}の{下|した}",
+    "背中の方": "{背|せ}{中|なか}の{方|ほう}",
+    "息子の方": "{息子|むすこ}の{方|ほう}",
+    "その他": "その{他|ほか}",
+    "怒りました": "{怒|おこ}りました"
+  }
+}
