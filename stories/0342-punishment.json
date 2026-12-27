@@ -1,0 +1,602 @@
+{
+  "id": 342,
+  "title": "お仕置き",
+  "titleEn": "Punishment",
+  "jlpt": 4,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0342",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Adelheid Marie Bwire",
+    "illustration": "Melany Pietersen",
+    "translation": "Noriko Shibata",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "ある日、お母さんは、果物をたくさん手に入れました。",
+      "en": "One day, mama got a lot of fruit.",
+      "words": [
+        [
+          "ある日",
+          "ある日"
+        ],
+        "、",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "は、",
+        [
+          "果物",
+          "果物"
+        ],
+        "を",
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "手に入れました",
+          "手に入れる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "「私たち、いつ果物を食べられるの？」と尋ねると、お母さんは「今夜にでも食べましょう」と言いました。",
+      "en": "\"When can we have some fruit?\" we ask. \"We will have the fruit tonight,\" says mama.",
+      "words": [
+        "「",
+        [
+          "私たち",
+          "私たち"
+        ],
+        "、",
+        [
+          "いつ",
+          "いつ"
+        ],
+        [
+          "果物",
+          "果物"
+        ],
+        "を",
+        [
+          "食べられる",
+          "食べる"
+        ],
+        "の？」と",
+        [
+          "尋ねる",
+          "尋ねる"
+        ],
+        "と、",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "は「",
+        [
+          "今夜",
+          "今夜"
+        ],
+        "にでも",
+        [
+          "食べましょう",
+          "食べる"
+        ],
+        "」と",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "お兄ちゃんのラヒームは、食いしん坊。全ての果物を味見して、たくさん食べてしまいます。",
+      "en": "My brother Rahim is greedy. He tastes all the fruit. He eats a lot of it.",
+      "words": [
+        [
+          "お兄ちゃん",
+          "お兄ちゃん"
+        ],
+        "のラヒームは、",
+        [
+          "食いしん坊",
+          "食いしん坊"
+        ],
+        "。",
+        [
+          "全て",
+          "全て"
+        ],
+        "の",
+        [
+          "果物",
+          "果物"
+        ],
+        "を",
+        [
+          "味見して",
+          "味見"
+        ],
+        "、",
+        [
+          "たくさん",
+          "たくさん"
+        ],
+        [
+          "食べてしまいます",
+          "食べる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "「ほら見て、ラヒームったら！」弟が叫んでいます。「ラヒームはお行儀が悪くて、わがままなのよ」と私は言いました。",
+      "en": "\"Look at what Rahim did!\" shouts my little brother. \"Rahim is naughty and selfish,\" I say.",
+      "words": [
+        "「ほら",
+        [
+          "見て",
+          "見る"
+        ],
+        "、ラヒームったら！」",
+        [
+          "弟",
+          "弟"
+        ],
+        "が",
+        [
+          "叫んでいます",
+          "叫ぶ"
+        ],
+        "。「ラヒームは",
+        [
+          "お行儀",
+          "行儀"
+        ],
+        "が",
+        [
+          "悪くて",
+          "悪い"
+        ],
+        "、",
+        [
+          "わがまま",
+          "わがまま"
+        ],
+        "なのよ」と",
+        [
+          "私",
+          "私"
+        ],
+        "は",
+        [
+          "言いました",
+          "言う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "お母さんは、ラヒームのことを怒っています。",
+      "en": "Mother is angry with Rahim.",
+      "words": [
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "は、ラヒームのことを",
+        [
+          "怒っています",
+          "怒る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "私たちもラヒームに腹を立てています。でも、ラヒームは自分のしたことを悪いと思っていません。",
+      "en": "We are also angry with Rahim. But Rahim is not sorry.",
+      "words": [
+        [
+          "私たち",
+          "私たち"
+        ],
+        "もラヒームに",
+        [
+          "腹を立てています",
+          "腹を立てる"
+        ],
+        "。",
+        [
+          "でも",
+          "でも"
+        ],
+        "、ラヒームは",
+        [
+          "自分",
+          "自分"
+        ],
+        "のしたことを",
+        [
+          "悪い",
+          "悪い"
+        ],
+        "と",
+        [
+          "思っていません",
+          "思う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "「ラヒームにお仕置きをしないの？」弟は、お母さんに尋ねました。",
+      "en": "\"Aren't you going to punish Rahim?\" asks little brother.",
+      "words": [
+        "「ラヒームに",
+        [
+          "お仕置き",
+          "お仕置き"
+        ],
+        "をしないの？」",
+        [
+          "弟",
+          "弟"
+        ],
+        "は、",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "に",
+        [
+          "尋ねました",
+          "尋ねる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "「ラヒーム、もうすぐ自分のしたことを後悔するわよ」とお母さんは、言い聞かせました。",
+      "en": "\"Rahim, soon you will be sorry,\" warns mama.",
+      "words": [
+        "「ラヒーム、",
+        [
+          "もうすぐ",
+          "もうすぐ"
+        ],
+        [
+          "自分",
+          "自分"
+        ],
+        "のしたことを",
+        [
+          "後悔する",
+          "後悔"
+        ],
+        "わよ」と",
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "は、",
+        [
+          "言い聞かせました",
+          "言い聞かせる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "10.jpg",
+      "audio": "10.mp3",
+      "text": "ラヒームは、気持ちが悪くなり始めます。",
+      "en": "Rahim starts to feel sick.",
+      "words": [
+        "ラヒームは、",
+        [
+          "気持ち",
+          "気持ち"
+        ],
+        "が",
+        [
+          "悪く",
+          "悪い"
+        ],
+        "なり",
+        [
+          "始めます",
+          "始める"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "audio": "11.mp3",
+      "text": "「おなかがとても痛いよ」と小さな声でささやきました。",
+      "en": "\"My tummy is so sore,\" whispers Rahim.",
+      "words": [
+        "「",
+        [
+          "おなか",
+          "お腹"
+        ],
+        "が",
+        [
+          "とても",
+          "とても"
+        ],
+        [
+          "痛い",
+          "痛い"
+        ],
+        "よ」と",
+        [
+          "小さな",
+          "小さな"
+        ],
+        [
+          "声",
+          "声"
+        ],
+        "で",
+        [
+          "ささやきました",
+          "囁く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "12.jpg",
+      "audio": "12.mp3",
+      "text": "お母さんは、こうなることがわかっていました。果物は、ラヒームにお仕置きをしているのです！",
+      "en": "Mama knew this would happen. The fruit is punishing Rahim!",
+      "words": [
+        [
+          "お母さん",
+          "お母さん"
+        ],
+        "は、",
+        [
+          "こう",
+          "こう"
+        ],
+        "なることが",
+        [
+          "わかっていました",
+          "分かる"
+        ],
+        "。",
+        [
+          "果物",
+          "果物"
+        ],
+        "は、ラヒームに",
+        [
+          "お仕置き",
+          "お仕置き"
+        ],
+        "をしているのです！"
+      ]
+    },
+    {
+      "image": "13.jpg",
+      "audio": "13.mp3",
+      "text": "その後、ラヒームはみんなに謝りました。「僕はもう二度と欲張ったりしないよ」と約束し、みんなもラヒームを信じることにしました。",
+      "en": "Later, Rahim says sorry to us. \"I will never be so greedy again,\" he promises. And we all believe him.",
+      "words": [
+        [
+          "その後",
+          "その後"
+        ],
+        "、ラヒームは",
+        [
+          "みんな",
+          "みんな"
+        ],
+        "に",
+        [
+          "謝りました",
+          "謝る"
+        ],
+        "。「",
+        [
+          "僕",
+          "僕"
+        ],
+        "はもう",
+        [
+          "二度と",
+          "二度と"
+        ],
+        [
+          "欲張ったり",
+          "欲張る"
+        ],
+        "しないよ」と",
+        [
+          "約束し",
+          "約束"
+        ],
+        "、",
+        [
+          "みんな",
+          "みんな"
+        ],
+        "もラヒームを",
+        [
+          "信じる",
+          "信じる"
+        ],
+        "ことにしました。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "お母さんは何をたくさん手に入れましたか。",
+      "promptEn": "What did Mama get a lot of?",
+      "options": [
+        "果物",
+        "お菓子",
+        "野菜"
+      ],
+      "optionsEn": [
+        "Fruit",
+        "Sweets",
+        "Vegetables"
+      ],
+      "answer": 0,
+      "why": {
+        "お菓子": "There are no sweets in the story. The page says 果物をたくさん手に入れました: \"got a lot of fruit.\"",
+        "野菜": "There are no vegetables in the story. The page says 果物をたくさん手に入れました: \"got a lot of fruit.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "お母さんは、いつ果物を食べようと言いましたか。",
+      "promptEn": "When did Mama say they would eat the fruit?",
+      "options": [
+        "今夜",
+        "明日の朝",
+        "今すぐ"
+      ],
+      "optionsEn": [
+        "Tonight",
+        "Tomorrow morning",
+        "Right now"
+      ],
+      "answer": 0,
+      "why": {
+        "明日の朝": "Mama does not make them wait until the next day. She says 今夜にでも食べましょう: \"let's eat it tonight.\"",
+        "今すぐ": "They have to wait. Mama says 今夜にでも食べましょう: \"let's eat it tonight.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "ラヒームは何をしましたか。",
+      "promptEn": "What did Rahim do?",
+      "options": [
+        "果物をたくさん食べました。",
+        "果物を弟にあげました。",
+        "果物を全部売りました。"
+      ],
+      "optionsEn": [
+        "He ate a lot of the fruit.",
+        "He gave the fruit to his little brother.",
+        "He sold all the fruit."
+      ],
+      "answer": 0,
+      "why": {
+        "果物を弟にあげました。": "He shared nothing. The page says たくさん食べてしまいます: he \"eats a lot of it\" himself.",
+        "果物を全部売りました。": "Nobody sells the fruit. The page says たくさん食べてしまいます: he \"eats a lot of it.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "お母さんたちが怒ったとき、ラヒームはどうでしたか。",
+      "promptEn": "How was Rahim when Mama and the others got angry?",
+      "options": [
+        "自分が悪いと思いませんでした。",
+        "すぐにみんなに謝りました。",
+        "大きな声で泣きました。"
+      ],
+      "optionsEn": [
+        "He did not think he had done wrong.",
+        "He said sorry to everyone right away.",
+        "He cried loudly."
+      ],
+      "answer": 0,
+      "why": {
+        "すぐにみんなに謝りました。": "He says sorry only later, after his stomach hurts. At this point the page says 悪いと思っていません: \"he does not think it was wrong.\"",
+        "大きな声で泣きました。": "He never cries in the story. The page says 悪いと思っていません: \"he does not think it was wrong.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "果物を食べた後、ラヒームはどうなりましたか。",
+      "promptEn": "What happened to Rahim after he ate the fruit?",
+      "options": [
+        "おなかが痛くなりました。",
+        "頭が痛くなりました。",
+        "とても元気になりました。"
+      ],
+      "optionsEn": [
+        "His stomach started to hurt.",
+        "His head started to hurt.",
+        "He became full of energy."
+      ],
+      "answer": 0,
+      "why": {
+        "頭が痛くなりました。": "It is not his head. He whispers おなかがとても痛いよ: \"my stomach hurts a lot.\"",
+        "とても元気になりました。": "He feels sick. He whispers おなかがとても痛いよ: \"my stomach hurts a lot.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ラヒームにお仕置きをしたのは何ですか。",
+      "promptEn": "What was it that punished Rahim?",
+      "options": [
+        "食べた果物",
+        "お母さんの言葉",
+        "弟の大きな声"
+      ],
+      "optionsEn": [
+        "The fruit he ate",
+        "Mama's words",
+        "His little brother's loud voice"
+      ],
+      "answer": 0,
+      "why": {
+        "お母さんの言葉": "Mama only warned him. The page says 果物は、ラヒームにお仕置きをしているのです: \"the fruit is punishing Rahim.\"",
+        "弟の大きな声": "His brother only shouted and asked about a punishment. The page says 果物は、ラヒームにお仕置きをしているのです: \"the fruit is punishing Rahim.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "最後に、ラヒームは何を約束しましたか。",
+      "promptEn": "What did Rahim promise at the end?",
+      "options": [
+        "もう欲張らないこと",
+        "もう果物を食べないこと",
+        "新しい果物を買うこと"
+      ],
+      "optionsEn": [
+        "Not to be greedy anymore",
+        "Not to eat fruit anymore",
+        "To buy new fruit"
+      ],
+      "answer": 0,
+      "why": {
+        "もう果物を食べないこと": "He does not give up fruit. He says もう二度と欲張ったりしないよ: \"I will never be greedy again.\"",
+        "新しい果物を買うこと": "He says nothing about buying fruit. He says もう二度と欲張ったりしないよ: \"I will never be greedy again.\""
+      }
+    }
+  ]
+}
