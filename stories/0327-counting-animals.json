@@ -1,0 +1,444 @@
+{
+  "id": 327,
+  "title": "動物を数える",
+  "titleEn": "Counting animals",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0327",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+    "illustration": "Rob Owen",
+    "translation": "Mariko Tani",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "１頭のゾウが、水を飲もうとしている。",
+      "en": "One elephant is going to drink water.",
+      "words": [
+        "１頭の",
+        [
+          "ゾウ",
+          "象"
+        ],
+        "が、",
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲もう",
+          "飲む"
+        ],
+        "としている。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "キリンが２頭、水を飲もうとしているね。",
+      "en": "Two giraffes are going to drink water.",
+      "words": [
+        [
+          "キリン",
+          "キリン"
+        ],
+        "が２頭、",
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲もう",
+          "飲む"
+        ],
+        "としているね。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "３頭のバッファローと４羽の鳥も水を飲もうとしているよ。",
+      "en": "Three buffaloes and four birds are also going to drink water.",
+      "words": [
+        "３頭の",
+        [
+          "バッファロー",
+          "バッファロー"
+        ],
+        "と４羽の鳥も",
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲もう",
+          "飲む"
+        ],
+        "としているよ。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "５頭のインパラと６頭のイボイノシシが水を飲みにやってきた。",
+      "en": "Five impalas and six warthogs are walking to the water.",
+      "words": [
+        "５頭の",
+        [
+          "インパラ",
+          "インパラ"
+        ],
+        "と６頭の",
+        [
+          "イボイノシシ",
+          "イボイノシシ"
+        ],
+        "が",
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲み",
+          "飲む"
+        ],
+        "に",
+        [
+          "やってきた",
+          "やって来る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "７頭のシマウマが水飲み場めがけて走っている。",
+      "en": "Seven zebras are running to the water.",
+      "words": [
+        "７頭の",
+        [
+          "シマウマ",
+          "シマウマ"
+        ],
+        "が",
+        [
+          "水",
+          "水"
+        ],
+        [
+          "飲み",
+          "飲む"
+        ],
+        "場",
+        [
+          "めがけて",
+          "目がける"
+        ],
+        [
+          "走っている",
+          "走る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "水の中では、８匹のカエルと９匹の魚が泳いでいるよ。",
+      "en": "Eight frogs and nine fish are swimming in the water.",
+      "words": [
+        [
+          "水",
+          "水"
+        ],
+        "の",
+        [
+          "中",
+          "中"
+        ],
+        "では、８",
+        [
+          "匹",
+          "匹"
+        ],
+        "の",
+        [
+          "カエル",
+          "蛙"
+        ],
+        "と９",
+        [
+          "匹",
+          "匹"
+        ],
+        "の",
+        [
+          "魚",
+          "魚"
+        ],
+        "が",
+        [
+          "泳いでいる",
+          "泳ぐ"
+        ],
+        "よ。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "１頭のライオンが吠えている。彼も水を飲みたいのだ。ライオンを怖がっている動物はどれかな？",
+      "en": "One lion roars. He also wants to drink. Who is afraid of the lion?",
+      "words": [
+        "１頭の",
+        [
+          "ライオン",
+          "ライオン"
+        ],
+        "が",
+        [
+          "吠えている",
+          "吠える"
+        ],
+        "。",
+        [
+          "彼",
+          "彼"
+        ],
+        "も",
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲みたい",
+          "飲む"
+        ],
+        "のだ。",
+        [
+          "ライオン",
+          "ライオン"
+        ],
+        "を",
+        [
+          "怖がっている",
+          "怖がる"
+        ],
+        [
+          "動物",
+          "動物"
+        ],
+        "は",
+        [
+          "どれ",
+          "どれ"
+        ],
+        "かな？"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "１頭のゾウがライオンと並んで水を飲んでいるよ。",
+      "en": "One elephant is drinking water with the lion.",
+      "words": [
+        "１頭の",
+        [
+          "ゾウ",
+          "象"
+        ],
+        "が",
+        [
+          "ライオン",
+          "ライオン"
+        ],
+        "と",
+        [
+          "並んで",
+          "並ぶ"
+        ],
+        [
+          "水",
+          "水"
+        ],
+        "を",
+        [
+          "飲んでいる",
+          "飲む"
+        ],
+        "よ。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "キリンは何頭いますか。",
+      "promptEn": "How many giraffes are there?",
+      "options": [
+        "２頭",
+        "３頭",
+        "７頭"
+      ],
+      "optionsEn": [
+        "Two",
+        "Three",
+        "Seven"
+      ],
+      "answer": 0,
+      "why": {
+        "３頭": "There are three buffaloes. The page says キリンが２頭: \"two giraffes.\"",
+        "７頭": "There are seven zebras. The page says キリンが２頭: \"two giraffes.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "鳥は何羽いますか。",
+      "promptEn": "How many birds are there?",
+      "options": [
+        "４羽",
+        "３羽",
+        "６羽"
+      ],
+      "optionsEn": [
+        "Four",
+        "Three",
+        "Six"
+      ],
+      "answer": 0,
+      "why": {
+        "３羽": "Three is the number of buffaloes: ３頭のバッファロー. The page says ４羽の鳥: \"four birds.\"",
+        "６羽": "Six is the number of warthogs: ６頭のイボイノシシ. The page says ４羽の鳥: \"four birds.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "７頭のシマウマは何をしていますか。",
+      "promptEn": "What are the seven zebras doing?",
+      "options": [
+        "走っている。",
+        "泳いでいる。",
+        "吠えている。"
+      ],
+      "optionsEn": [
+        "They are running.",
+        "They are swimming.",
+        "They are roaring."
+      ],
+      "answer": 0,
+      "why": {
+        "泳いでいる。": "The frogs and the fish are swimming. The page says シマウマが水飲み場めがけて走っている: \"zebras are running to the water.\"",
+        "吠えている。": "The lion is roaring. The page says シマウマが水飲み場めがけて走っている: \"zebras are running to the water.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "水の中で泳いでいる動物はどれですか。",
+      "promptEn": "Which animals are swimming in the water?",
+      "options": [
+        "カエルと魚",
+        "キリンとゾウ",
+        "シマウマと鳥"
+      ],
+      "optionsEn": [
+        "Frogs and fish",
+        "Giraffes and an elephant",
+        "Zebras and birds"
+      ],
+      "answer": 0,
+      "why": {
+        "キリンとゾウ": "The giraffes and the elephant are about to drink water. The page says カエルと９匹の魚が泳いでいる: \"frogs and nine fish are swimming.\"",
+        "シマウマと鳥": "The zebras are running, and the birds are about to drink. The page says カエルと９匹の魚が泳いでいる: \"frogs and nine fish are swimming.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "魚は何匹いますか。",
+      "promptEn": "How many fish are there?",
+      "options": [
+        "９匹",
+        "８匹",
+        "６匹"
+      ],
+      "optionsEn": [
+        "Nine",
+        "Eight",
+        "Six"
+      ],
+      "answer": 0,
+      "why": {
+        "８匹": "There are eight frogs: ８匹のカエル. The page says ９匹の魚: \"nine fish.\"",
+        "６匹": "Six is the number of warthogs: ６頭のイボイノシシ. The page says ９匹の魚: \"nine fish.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ライオンは何をしたいですか。",
+      "promptEn": "What does the lion want to do?",
+      "options": [
+        "水を飲みたい。",
+        "水の中で泳ぎたい。",
+        "シマウマと走りたい。"
+      ],
+      "optionsEn": [
+        "He wants to drink water.",
+        "He wants to swim in the water.",
+        "He wants to run with the zebras."
+      ],
+      "answer": 0,
+      "why": {
+        "水の中で泳ぎたい。": "It is the frogs and the fish that swim. The page says 彼も水を飲みたいのだ: \"he also wants to drink water.\"",
+        "シマウマと走りたい。": "The page says nothing about running with them. It says 彼も水を飲みたいのだ: \"he also wants to drink water.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "ライオンと並んで水を飲んでいる動物はどれですか。",
+      "promptEn": "Which animal is drinking water next to the lion?",
+      "options": [
+        "ゾウ",
+        "キリン",
+        "シマウマ"
+      ],
+      "optionsEn": [
+        "The elephant",
+        "A giraffe",
+        "A zebra"
+      ],
+      "answer": 0,
+      "why": {
+        "キリン": "The giraffes are not with the lion. The page says ゾウがライオンと並んで水を飲んでいる: \"an elephant is drinking water with the lion.\"",
+        "シマウマ": "The zebras are not with the lion. The page says ゾウがライオンと並んで水を飲んでいる: \"an elephant is drinking water with the lion.\""
+      }
+    }
+  ],
+  "readings": {
+    "１頭": "{１|いっ}{頭|とう}",
+    "２頭": "{２|に}{頭|とう}",
+    "３頭": "{３|さん}{頭|とう}",
+    "５頭": "{５|ご}{頭|とう}",
+    "６頭": "{６|ろく}{頭|とう}",
+    "７頭": "{７|なな}{頭|とう}",
+    "３羽": "{３|さん}{羽|わ}",
+    "４羽": "{４|よん}{羽|わ}",
+    "６羽": "{６|ろく}{羽|わ}",
+    "６匹": "{６|ろっ}{匹|ぴき}",
+    "８匹": "{８|はっ}{匹|ぴき}",
+    "９匹": "{９|きゅう}{匹|ひき}",
+    "何羽": "{何|なん}{羽|わ}",
+    "何匹": "{何|なん}{匹|びき}"
+  }
+}
