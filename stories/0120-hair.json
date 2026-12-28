@@ -1,0 +1,318 @@
+{
+  "id": 120,
+  "title": "髪",
+  "titleEn": "Hair",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0120",
+  "license": "CC BY NC 3.0",
+  "credits": {
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "illustration": "Bronwen Heath, Ingrid Schechter",
+    "translation": "Kyoko Murata",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "トゥーリは髪が短いです。",
+      "en": "Thuli has short hair.",
+      "words": [
+        "トゥーリは",
+        [
+          "髪",
+          "髪"
+        ],
+        "が",
+        [
+          "短い",
+          "短い"
+        ],
+        "です。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "アナは髪が長いです。",
+      "en": "Anna has long hair.",
+      "words": [
+        "アナは",
+        [
+          "髪",
+          "髪"
+        ],
+        "が",
+        [
+          "長い",
+          "長い"
+        ],
+        "です。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "キャシーは髪が一番長いです。",
+      "en": "Cathy has the longest hair.",
+      "words": [
+        "キャシーは",
+        [
+          "髪",
+          "髪"
+        ],
+        "が",
+        [
+          "一番",
+          "一番"
+        ],
+        [
+          "長い",
+          "長い"
+        ],
+        "です。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "ザーマは髪を編みこんでいます。",
+      "en": "Zama has plaited her hair.",
+      "words": [
+        "ザーマは",
+        [
+          "髪",
+          "髪"
+        ],
+        "を",
+        [
+          "編みこんでいます",
+          "編み込む"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "ババはひげを生やしています。",
+      "en": "Baba has a beard.",
+      "words": [
+        "ババは",
+        [
+          "ひげ",
+          "ひげ"
+        ],
+        "を",
+        [
+          "生やしています",
+          "生やす"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "ザネレは髪をとかしました。",
+      "en": "Zanele has combed her hair.",
+      "words": [
+        "ザネレは",
+        [
+          "髪",
+          "髪"
+        ],
+        "を",
+        [
+          "とかしました",
+          "梳かす"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "ターボは髪を切りました。",
+      "en": "Thabo has cut his hair.",
+      "words": [
+        "ターボは",
+        [
+          "髪",
+          "髪"
+        ],
+        "を",
+        [
+          "切りました",
+          "切る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "テンバは髪をそりました。",
+      "en": "Themba has shaved his hair.",
+      "words": [
+        "テンバは",
+        [
+          "髪",
+          "髪"
+        ],
+        "を",
+        [
+          "そりました",
+          "剃る"
+        ],
+        "。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "髪が短い人は誰ですか。",
+      "promptEn": "Who has short hair?",
+      "options": [
+        "トゥーリ",
+        "アナ",
+        "キャシー"
+      ],
+      "optionsEn": [
+        "Thuli",
+        "Anna",
+        "Cathy"
+      ],
+      "answer": 0,
+      "why": {
+        "アナ": "Anna has long hair: アナは髪が長いです. The page says トゥーリは髪が短いです: \"Thuli has short hair.\"",
+        "キャシー": "Cathy has the longest hair: キャシーは髪が一番長いです. The page says トゥーリは髪が短いです: \"Thuli has short hair.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "髪が一番長い人は誰ですか。",
+      "promptEn": "Who has the longest hair?",
+      "options": [
+        "キャシー",
+        "アナ",
+        "トゥーリ"
+      ],
+      "optionsEn": [
+        "Cathy",
+        "Anna",
+        "Thuli"
+      ],
+      "answer": 0,
+      "why": {
+        "アナ": "Anna has long hair, but not the longest. The page says キャシーは髪が一番長いです: \"Cathy has the longest hair.\"",
+        "トゥーリ": "Thuli has short hair. The page says キャシーは髪が一番長いです: \"Cathy has the longest hair.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "髪を編みこんでいる人は誰ですか。",
+      "promptEn": "Who has plaited her hair?",
+      "options": [
+        "ザーマ",
+        "ザネレ",
+        "キャシー"
+      ],
+      "optionsEn": [
+        "Zama",
+        "Zanele",
+        "Cathy"
+      ],
+      "answer": 0,
+      "why": {
+        "ザネレ": "Zanele has combed her hair: ザネレは髪をとかしました. The page says ザーマは髪を編みこんでいます: \"Zama has plaited her hair.\"",
+        "キャシー": "Cathy has the longest hair. The page says ザーマは髪を編みこんでいます: \"Zama has plaited her hair.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "ひげを生やしている人は誰ですか。",
+      "promptEn": "Who has a beard?",
+      "options": [
+        "ババ",
+        "テンバ",
+        "ザーマ"
+      ],
+      "optionsEn": [
+        "Baba",
+        "Themba",
+        "Zama"
+      ],
+      "answer": 0,
+      "why": {
+        "テンバ": "Themba has shaved his hair: テンバは髪をそりました. The page says ババはひげを生やしています: \"Baba has a beard.\"",
+        "ザーマ": "Zama has plaited her hair. The page says ババはひげを生やしています: \"Baba has a beard.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "ザネレは何をしましたか。",
+      "promptEn": "What has Zanele done?",
+      "options": [
+        "髪をとかしました。",
+        "髪を切りました。",
+        "髪をそりました。"
+      ],
+      "optionsEn": [
+        "She has combed her hair.",
+        "She has cut her hair.",
+        "She has shaved her hair."
+      ],
+      "answer": 0,
+      "why": {
+        "髪を切りました。": "It is Thabo who has cut his hair. The page says ザネレは髪をとかしました: \"Zanele has combed her hair.\"",
+        "髪をそりました。": "It is Themba who has shaved his hair. The page says ザネレは髪をとかしました: \"Zanele has combed her hair.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ターボは何をしましたか。",
+      "promptEn": "What has Thabo done?",
+      "options": [
+        "髪を切りました。",
+        "髪をとかしました。",
+        "髪を編みこみました。"
+      ],
+      "optionsEn": [
+        "He has cut his hair.",
+        "He has combed his hair.",
+        "He has plaited his hair."
+      ],
+      "answer": 0,
+      "why": {
+        "髪をとかしました。": "It is Zanele who has combed her hair. The page says ターボは髪を切りました: \"Thabo has cut his hair.\"",
+        "髪を編みこみました。": "It is Zama who has plaited her hair. The page says ターボは髪を切りました: \"Thabo has cut his hair.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "髪をそった人は誰ですか。",
+      "promptEn": "Who has shaved his hair?",
+      "options": [
+        "テンバ",
+        "ターボ",
+        "ババ"
+      ],
+      "optionsEn": [
+        "Themba",
+        "Thabo",
+        "Baba"
+      ],
+      "answer": 0,
+      "why": {
+        "ターボ": "Thabo has cut his hair, not shaved it: ターボは髪を切りました. The page says テンバは髪をそりました: \"Themba has shaved his hair.\"",
+        "ババ": "Baba has a beard. The page says テンバは髪をそりました: \"Themba has shaved his hair.\""
+      }
+    }
+  ]
+}
