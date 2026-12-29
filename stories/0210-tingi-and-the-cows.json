@@ -1,0 +1,465 @@
+{
+  "id": 210,
+  "title": "ティンギと牛たち",
+  "titleEn": "Tingi and the cows",
+  "jlpt": 4,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0210",
+  "license": "CC BY 3.0",
+  "credits": {
+    "text": "Ingrid Schechter",
+    "illustration": "Ingrid Schechter",
+    "translation": "Shoko Miyaguchi",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "ティンギはおばあさんと一緒に暮らしていました。",
+      "en": "Tingi lived with his grandmother.",
+      "words": [
+        "ティンギは",
+        [
+          "おばあさん",
+          "おばあさん"
+        ],
+        "と",
+        [
+          "一緒に",
+          "一緒に"
+        ],
+        [
+          "暮らしていました",
+          "暮らす"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "おばあさんと一緒に牛たちの世話をしていました。",
+      "en": "He used to look after the cows with her.",
+      "words": [
+        [
+          "おばあさん",
+          "おばあさん"
+        ],
+        "と",
+        [
+          "一緒に",
+          "一緒に"
+        ],
+        [
+          "牛",
+          "牛"
+        ],
+        "たちの",
+        [
+          "世話をしていました",
+          "世話をする"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "ある日、兵士たちがやって来ました。",
+      "en": "One day the soldiers came.",
+      "words": [
+        [
+          "ある日",
+          "ある日"
+        ],
+        "、",
+        [
+          "兵士",
+          "兵士"
+        ],
+        "たちが",
+        [
+          "やって来ました",
+          "やって来る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "兵士たちは牛たちを連れて行ってしまいました。",
+      "en": "They took the cows away.",
+      "words": [
+        [
+          "兵士",
+          "兵士"
+        ],
+        "たちは",
+        [
+          "牛",
+          "牛"
+        ],
+        "たちを",
+        [
+          "連れて行って",
+          "連れて行く"
+        ],
+        "しまいました。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "ティンギとおばあさんは走って逃げ、そして隠れました。",
+      "en": "Tingi and his grandmother ran away and hid.",
+      "words": [
+        "ティンギと",
+        [
+          "おばあさん",
+          "おばあさん"
+        ],
+        "は",
+        [
+          "走って",
+          "走る"
+        ],
+        [
+          "逃げ",
+          "逃げる"
+        ],
+        "、",
+        [
+          "そして",
+          "そして"
+        ],
+        [
+          "隠れました",
+          "隠れる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "二人は夜まで森に隠れていました。",
+      "en": "They hid in the bush until night.",
+      "words": [
+        [
+          "二人",
+          "二人"
+        ],
+        "は",
+        [
+          "夜",
+          "夜"
+        ],
+        "まで",
+        [
+          "森",
+          "森"
+        ],
+        "に",
+        [
+          "隠れていました",
+          "隠れる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "やがて兵士たちが戻ってきました。",
+      "en": "Then the soldiers came back.",
+      "words": [
+        [
+          "やがて",
+          "やがて"
+        ],
+        [
+          "兵士",
+          "兵士"
+        ],
+        "たちが",
+        [
+          "戻って",
+          "戻る"
+        ],
+        "きました。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "おばあさんはティンギを木の葉の下に隠しました。",
+      "en": "Grandmother hid Tingi under the leaves.",
+      "words": [
+        [
+          "おばあさん",
+          "おばあさん"
+        ],
+        "はティンギを",
+        [
+          "木の葉",
+          "木の葉"
+        ],
+        "の",
+        [
+          "下",
+          "下"
+        ],
+        "に",
+        [
+          "隠しました",
+          "隠す"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "10.jpg",
+      "audio": "10.mp3",
+      "text": "一人の兵士がティンギを踏みましたがティンギはじっとしていました。",
+      "en": "One of the soldiers put his foot right on him, but he kept quiet.",
+      "words": [
+        [
+          "一人",
+          "一人"
+        ],
+        "の",
+        [
+          "兵士",
+          "兵士"
+        ],
+        "がティンギを",
+        [
+          "踏みました",
+          "踏む"
+        ],
+        "がティンギは",
+        [
+          "じっと",
+          "じっと"
+        ],
+        "していました。"
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "audio": "11.mp3",
+      "text": "静かになるとティンギとおばあさんは森から出てきました。",
+      "en": "When it was safe, Tingi and his grandmother came out.",
+      "words": [
+        [
+          "静か",
+          "静か"
+        ],
+        "に",
+        [
+          "なる",
+          "なる"
+        ],
+        "とティンギと",
+        [
+          "おばあさん",
+          "おばあさん"
+        ],
+        "は",
+        [
+          "森",
+          "森"
+        ],
+        "から",
+        [
+          "出てきました",
+          "出てくる"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "12.jpg",
+      "audio": "12.mp3",
+      "text": "二人は音をたてないようそっと家に戻って行きました。",
+      "en": "They crept home very quietly.",
+      "words": [
+        [
+          "二人",
+          "二人"
+        ],
+        "は",
+        [
+          "音をたてない",
+          "音を立てる"
+        ],
+        "よう",
+        [
+          "そっと",
+          "そっと"
+        ],
+        [
+          "家",
+          "家"
+        ],
+        "に",
+        [
+          "戻って",
+          "戻る"
+        ],
+        [
+          "行きました",
+          "行く"
+        ],
+        "。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "ティンギは誰と一緒に暮らしていましたか。",
+      "promptEn": "Who did Tingi live with?",
+      "options": [
+        "おばあさん",
+        "お母さん",
+        "兵士たち"
+      ],
+      "optionsEn": [
+        "His grandmother",
+        "His mother",
+        "The soldiers"
+      ],
+      "answer": 0,
+      "why": {
+        "お母さん": "His mother is not in the story. The page says おばあさんと一緒に暮らしていました: \"lived with his grandmother.\"",
+        "兵士たち": "The soldiers came one day and took the cows. The page says おばあさんと一緒に暮らしていました: \"lived with his grandmother.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "兵士たちは何を連れて行きましたか。",
+      "promptEn": "What did the soldiers take away?",
+      "options": [
+        "牛たち",
+        "ティンギ",
+        "おばあさん"
+      ],
+      "optionsEn": [
+        "The cows",
+        "Tingi",
+        "Grandmother"
+      ],
+      "answer": 0,
+      "why": {
+        "ティンギ": "Tingi ran away and hid. The page says 牛たちを連れて行ってしまいました: \"took the cows away.\"",
+        "おばあさん": "Grandmother ran away with Tingi. The page says 牛たちを連れて行ってしまいました: \"took the cows away.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "二人は夜までどこに隠れていましたか。",
+      "promptEn": "Where did the two hide until night?",
+      "options": [
+        "森",
+        "家",
+        "学校"
+      ],
+      "optionsEn": [
+        "In the forest",
+        "At home",
+        "At school"
+      ],
+      "answer": 0,
+      "why": {
+        "家": "They only went home at the end. The page says 夜まで森に隠れていました: \"hid in the forest until night.\"",
+        "学校": "There is no school in the story. The page says 夜まで森に隠れていました: \"hid in the forest until night.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "おばあさんはティンギをどこに隠しましたか。",
+      "promptEn": "Where did Grandmother hide Tingi?",
+      "options": [
+        "木の葉の下",
+        "家の中",
+        "牛の後ろ"
+      ],
+      "optionsEn": [
+        "Under the leaves",
+        "In the house",
+        "Behind a cow"
+      ],
+      "answer": 0,
+      "why": {
+        "家の中": "They were in the forest, not at home. The page says 木の葉の下に隠しました: \"hid him under the leaves.\"",
+        "牛の後ろ": "The soldiers had already taken the cows. The page says 木の葉の下に隠しました: \"hid him under the leaves.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "兵士がティンギを踏んだ時、ティンギはどうしましたか。",
+      "promptEn": "What did Tingi do when a soldier stepped on him?",
+      "options": [
+        "じっとしていました。",
+        "走って逃げました。",
+        "泣きました。"
+      ],
+      "optionsEn": [
+        "He kept still.",
+        "He ran away.",
+        "He cried."
+      ],
+      "answer": 0,
+      "why": {
+        "走って逃げました。": "He ran away earlier, when the soldiers took the cows. Here the page says ティンギはじっとしていました: \"Tingi kept still.\"",
+        "泣きました。": "The page does not say he cried. It says ティンギはじっとしていました: \"Tingi kept still.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "ティンギとおばあさんはいつ森から出てきましたか。",
+      "promptEn": "When did Tingi and his grandmother come out of the forest?",
+      "options": [
+        "静かになった時",
+        "兵士たちが戻ってきた時",
+        "牛たちが戻ってきた時"
+      ],
+      "optionsEn": [
+        "When it became quiet",
+        "When the soldiers came back",
+        "When the cows came back"
+      ],
+      "answer": 0,
+      "why": {
+        "兵士たちが戻ってきた時": "When the soldiers came back, Grandmother hid Tingi. The page says 静かになると…森から出てきました: \"when it became quiet, they came out of the forest.\"",
+        "牛たちが戻ってきた時": "The cows do not come back in the story. The page says 静かになると…森から出てきました: \"when it became quiet, they came out of the forest.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "二人はどうやって家に戻りましたか。",
+      "promptEn": "How did the two go home?",
+      "options": [
+        "音をたてないで、そっと戻りました。",
+        "歌を歌いながら戻りました。",
+        "牛たちと一緒に戻りました。"
+      ],
+      "optionsEn": [
+        "They went back softly, without making a sound.",
+        "They went back singing.",
+        "They went back with the cows."
+      ],
+      "answer": 0,
+      "why": {
+        "歌を歌いながら戻りました。": "Singing would make a sound. The page says 音をたてないようそっと: \"softly, so as not to make a sound.\"",
+        "牛たちと一緒に戻りました。": "The soldiers took the cows. The page says 二人は…そっと家に戻って行きました: \"the two went home softly.\""
+      }
+    }
+  ]
+}
