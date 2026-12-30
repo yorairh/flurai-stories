@@ -1,0 +1,336 @@
+{
+  "id": 67,
+  "title": "料理",
+  "titleEn": "Cooking",
+  "jlpt": 5,
+  "source": "https://global-asp.github.io/storybooks-japan/stories/ja/0067",
+  "license": "CC BY NC 3.0",
+  "credits": {
+    "text": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+    "illustration": "Kathy Arbuckle, Ingrid Schechter",
+    "translation": "Masaki Kudo",
+    "narration": "Yumi Okano"
+  },
+  "cover": {
+    "image": "01.jpg",
+    "audio": "01.mp3"
+  },
+  "pages": [
+    {
+      "image": "02.jpg",
+      "audio": "02.mp3",
+      "text": "ジャガイモの皮をむいて。",
+      "en": "I peel the potatoes.",
+      "words": [
+        [
+          "ジャガイモ",
+          "ジャガイモ"
+        ],
+        "の",
+        [
+          "皮",
+          "皮"
+        ],
+        "を",
+        [
+          "むいて",
+          "剥く"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "audio": "03.mp3",
+      "text": "キャベツを切って。",
+      "en": "I chop a cabbage.",
+      "words": [
+        [
+          "キャベツ",
+          "キャベツ"
+        ],
+        "を",
+        [
+          "切って",
+          "切る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "audio": "04.mp3",
+      "text": "ニンジンをすりおろして。",
+      "en": "I grate the carrots.",
+      "words": [
+        [
+          "ニンジン",
+          "ニンジン"
+        ],
+        "を",
+        [
+          "すりおろして",
+          "すりおろす"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "audio": "05.mp3",
+      "text": "お豆を洗って。",
+      "en": "I wash the beans.",
+      "words": [
+        [
+          "お豆",
+          "豆"
+        ],
+        "を",
+        [
+          "洗って",
+          "洗う"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "audio": "06.mp3",
+      "text": "バターナッツをカットして。",
+      "en": "I cut the butternut.",
+      "words": [
+        "バターナッツを",
+        [
+          "カットして",
+          "カット"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "audio": "07.mp3",
+      "text": "ホウレン草をザクザク切って。",
+      "en": "I chop the spinach.",
+      "words": [
+        [
+          "ホウレン草",
+          "ホウレン草"
+        ],
+        "をザクザク",
+        [
+          "切って",
+          "切る"
+        ],
+        "。"
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "audio": "08.mp3",
+      "text": "タマネギは、ママが切ってくれたけれど。",
+      "en": "My mom chops the onions.",
+      "words": [
+        [
+          "タマネギ",
+          "タマネギ"
+        ],
+        "は、",
+        [
+          "ママ",
+          "ママ"
+        ],
+        "が",
+        [
+          "切って",
+          "切る"
+        ],
+        [
+          "くれた",
+          "くれる"
+        ],
+        "けれど。"
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "audio": "09.mp3",
+      "text": "ママが切ったら、ボクの目からは、涙がこぼれたよ。",
+      "en": "Onions make me cry when they are chopped.",
+      "words": [
+        [
+          "ママ",
+          "ママ"
+        ],
+        "が",
+        [
+          "切ったら",
+          "切る"
+        ],
+        "、",
+        [
+          "ボク",
+          "ボク"
+        ],
+        "の",
+        [
+          "目",
+          "目"
+        ],
+        "からは、",
+        [
+          "涙",
+          "涙"
+        ],
+        "が",
+        [
+          "こぼれた",
+          "こぼれる"
+        ],
+        "よ。"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "ボクはジャガイモをどうしましたか。",
+      "promptEn": "What did the boy do with the potatoes?",
+      "options": [
+        "皮をむきました。",
+        "洗いました。",
+        "すりおろしました。"
+      ],
+      "optionsEn": [
+        "He peeled them.",
+        "He washed them.",
+        "He grated them."
+      ],
+      "answer": 0,
+      "why": {
+        "洗いました。": "It is the beans that he washes. The page says ジャガイモの皮をむいて: \"I peel the potatoes.\"",
+        "すりおろしました。": "It is the carrots that he grates. The page says ジャガイモの皮をむいて: \"I peel the potatoes.\""
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "ボクはキャベツをどうしましたか。",
+      "promptEn": "What did the boy do with the cabbage?",
+      "options": [
+        "切りました。",
+        "洗いました。",
+        "皮をむきました。"
+      ],
+      "optionsEn": [
+        "He cut it.",
+        "He washed it.",
+        "He peeled it."
+      ],
+      "answer": 0,
+      "why": {
+        "洗いました。": "It is the beans that he washes. The page says キャベツを切って: \"I chop a cabbage.\"",
+        "皮をむきました。": "It is the potatoes that he peels. The page says キャベツを切って: \"I chop a cabbage.\""
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "ボクは何をすりおろしましたか。",
+      "promptEn": "What did the boy grate?",
+      "options": [
+        "ニンジン",
+        "ジャガイモ",
+        "キャベツ"
+      ],
+      "optionsEn": [
+        "The carrots",
+        "The potatoes",
+        "The cabbage"
+      ],
+      "answer": 0,
+      "why": {
+        "ジャガイモ": "He peels the potatoes. The page says ニンジンをすりおろして: \"I grate the carrots.\"",
+        "キャベツ": "He cuts the cabbage. The page says ニンジンをすりおろして: \"I grate the carrots.\""
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "ボクは何を洗いましたか。",
+      "promptEn": "What did the boy wash?",
+      "options": [
+        "お豆",
+        "ニンジン",
+        "ホウレン草"
+      ],
+      "optionsEn": [
+        "The beans",
+        "The carrots",
+        "The spinach"
+      ],
+      "answer": 0,
+      "why": {
+        "ニンジン": "He grates the carrots. The page says お豆を洗って: \"I wash the beans.\"",
+        "ホウレン草": "He chops the spinach. The page says お豆を洗って: \"I wash the beans.\""
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "ボクは何を切りましたか。",
+      "promptEn": "What did the boy chop?",
+      "options": [
+        "ホウレン草",
+        "お豆",
+        "タマネギ"
+      ],
+      "optionsEn": [
+        "The spinach",
+        "The beans",
+        "The onions"
+      ],
+      "answer": 0,
+      "why": {
+        "お豆": "He washes the beans. The page says ホウレン草をザクザク切って: \"I chop the spinach.\"",
+        "タマネギ": "It is his mom who cuts the onions. The page says ホウレン草をザクザク切って: \"I chop the spinach.\""
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "タマネギを切った人は誰ですか。",
+      "promptEn": "Who cut the onions?",
+      "options": [
+        "ママ",
+        "ボク"
+      ],
+      "optionsEn": [
+        "Mom",
+        "The boy"
+      ],
+      "answer": 0,
+      "why": {
+        "ボク": "The boy cuts other vegetables, but not the onions. The page says タマネギは、ママが切ってくれた: \"My mom chops the onions.\""
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "ママがタマネギを切ったら、ボクはどうなりましたか。",
+      "promptEn": "What happened to the boy when Mom cut the onions?",
+      "options": [
+        "涙がこぼれました。",
+        "寝ました。",
+        "手を切りました。"
+      ],
+      "optionsEn": [
+        "Tears fell from his eyes.",
+        "He fell asleep.",
+        "He cut his hand."
+      ],
+      "answer": 0,
+      "why": {
+        "寝ました。": "Nobody sleeps in the story. The page says ボクの目からは、涙がこぼれたよ: \"tears fell from my eyes.\"",
+        "手を切りました。": "Nobody gets hurt in the story. The page says ボクの目からは、涙がこぼれたよ: \"tears fell from my eyes.\""
+      }
+    }
+  ],
+  "readings": {
+    "ホウレン草": "ホウレン{草|そう}"
+  }
+}
